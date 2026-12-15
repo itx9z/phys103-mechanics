@@ -1,0 +1,49 @@
+@import "@fontsource-variable/alexandria";
+@import "@fontsource/ibm-plex-sans-arabic/400.css";
+@import "@fontsource/ibm-plex-sans-arabic/500.css";
+@import "@fontsource/ibm-plex-sans-arabic/600.css";
+@import "@fontsource/ibm-plex-sans-arabic/700.css";
+.app {
+  --display: "Alexandria Variable", Tahoma, sans-serif;
+  --body: "IBM Plex Sans Arabic", Tahoma, Arial, sans-serif;
+  --bg: #0b101a;
+  --panel: #111926;
+  --raised: #172130;
+  --text: #f7f8fb;
+  --sub: #a3afc0;
+  --copy: #d7dfeb;
+  --border: #253042;
+  --track: #273448;
+  --accent: #ffc14d;
+  --gold: #ffc14d;
+  --mint: #58daba;
+  --error: #ff8886;
+  --grid: #819fd310;
+  --guide: #637493;
+  --violet: #b09dff;
+  --blue: #78b8ff;
+  --hero: #101b2d;
+  --shadow: #0002;
+  color-scheme: dark;
+  --tint: color-mix(in srgb, var(--gold) 8%, transparent);
+}
+.app.light {
+  --bg: #f6f8fb;
+  --panel: #fff;
+  --raised: #eef2f7;
+  --text: #152238;
+  --sub: #53647b;
+  --copy: #283952;
+  --border: #dae0e9;
+  --track: #e0e6ef;
+  --gold: #955400;
+  --mint: #08735f;
+  --error: #b4273e;
+  --grid: #3752810f;
+  --guide: #72809a;
+  --violet: #6451b6;
+  --blue: #195fa8;
+  --hero: #e1eafa;
+  --shadow: #3546700a;
+  color-scheme: light;
+}
