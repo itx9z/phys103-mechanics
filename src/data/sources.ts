@@ -44,16 +44,6 @@ export const syllabus =
   "https://drive.google.com/file/d/1yo5fVXUkangL5g9NOjCzYniZZayuTWdT/view";
 export const training =
   "https://drive.google.com/drive/folders/14r5vye_P8sz9y0m8ric2FwuBNhvjQ_CR";
-const practiceLinks = [
-  "https://drive.google.com/drive/folders/1rDTx7yGOWqo6NTDevhQhnyUtdh5EQiua",
-  "https://drive.google.com/drive/folders/1mMHxhGtzVo22Uio9lwG2b4UNzthiTrrT",
-  "https://drive.google.com/drive/folders/16lyvQRmZdS46BiToPGzgQ13q87_0pQfV",
-  "https://drive.google.com/drive/folders/13RKuO35NnT1dcLwvi3JFSHnvS3yW1xEk",
-  "https://drive.google.com/drive/folders/1V0sNaikrOrEaKBvOVRy6hNYwX1VdBj4x",
-  "https://drive.google.com/file/d/13UKDMyFKxiUwxTw1QOpEd43C0KOI0y9Z/view",
-];
-export const trainingLink = (unit: number) =>
-  practiceLinks[Math.min(unit, 6) - 1];
 export const suggested = [
   [13, 15, 21, 25, 31],
   [

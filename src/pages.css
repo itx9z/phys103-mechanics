@@ -721,3 +721,75 @@ button:disabled {
     font-size: 0.95rem;
   }
 }
+.sabrBanner {
+  margin-top: 24px;
+}
+.sabrLayout {
+  display: grid;
+  grid-template-columns: minmax(240px, 1fr) minmax(0, 3fr);
+  gap: 20px;
+  align-items: start;
+}
+.sabrIndex {
+  padding: 16px;
+}
+.sabrIndex label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+.sabrIndex nav {
+  display: grid;
+  gap: 4px;
+  margin: 12px 0 0;
+}
+.sabrIndex nav a {
+  padding: 10px;
+  min-height: 44px;
+  border-radius: 8px;
+}
+.sabrIndex nav bdi {
+  color: var(--gold);
+  white-space: nowrap;
+}
+.sabrIndex nav svg {
+  margin-inline-start: auto;
+}
+.sabrIndex nav a[aria-current] {
+  background: var(--tint);
+}
+.sabrIndex nav a[aria-current]::after {
+  display: none;
+}
+.sabrViewerHead {
+  padding: 16px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.sabrViewerHead h2 {
+  margin: 0;
+}
+.sabrViewerHead p,
+.sabrViewer p.sabrViewerNote {
+  margin: 0;
+  color: var(--sub);
+  font-size: 0.94rem;
+}
+.sabrViewer p.sabrViewerNote {
+  padding: 12px 20px;
+}
+.sabrViewer iframe {
+  display: block;
+  width: 100%;
+  height: clamp(380px, 78vh, 920px);
+  background: var(--raised);
+  border: 0;
+}
+@media (max-width: 760px) {
+  .sabrLayout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

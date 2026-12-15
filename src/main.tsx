@@ -19,6 +19,7 @@ import { Home } from "./Home";
 import { ProfileContext, useRoute, useProfile, useStudent } from "./store";
 import { Reading, Review, Sources } from "./Study";
 import { Practice, Quiz } from "./Training";
+import { SabrLibrary } from "./Sabr";
 import "katex/dist/katex.min.css";
 import "./theme.css";
 import "./style.css";
@@ -166,7 +167,7 @@ function App() {
         </a>
         <Header
           page={
-            page === "lesson" ? "lessons" : page === "quiz" ? "practice" : page
+            page === "lesson" ? "lessons" : page === "quiz" || page === "sabr" ? "practice" : page
           }
         />
         {profile.warning && (
@@ -181,6 +182,8 @@ function App() {
             <Review tab={key} filter={Number(arg) || 0} />
           ) : page === "practice" ? (
             <Practice />
+          ) : page === "sabr" ? (
+            <SabrLibrary unit={Number(key)} section={arg} />
           ) : page === "quiz" ? (
             <Quiz mode={key} id={arg} />
           ) : page === "sources" ? (

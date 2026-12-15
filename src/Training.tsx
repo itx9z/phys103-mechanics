@@ -13,13 +13,12 @@ import {
   ChevronLeft,
   ClipboardList,
   AlertCircle,
-  ExternalLink,
 } from "lucide-react";
 import { Crumb, Text, pad } from "./Common";
 import { UnitIcon } from "./Home";
 import { units, lessons, questions } from "./data";
 import { course } from "./data/course";
-import { trainingLink, suggested } from "./data/sources";
+import { suggested } from "./data/sources";
 import { useStudent } from "./store";
 import type { Question } from "./data/parse";
 
@@ -207,15 +206,16 @@ export function Practice() {
               <ArrowLeft size={18} />
             </a>
           </section>
-          <a
-            className="muted ref"
-            href={trainingLink(unit)}
-            target="_blank"
-            rel="noreferrer"
-          >
-            <ExternalLink size={16} />
-            تدريبات سبر · {unit <= 5 ? "الفصل " + unit : "الفصول 6–10"}
-          </a>
+          <section className="banner blueprint sabrBanner">
+            <ClipboardList size={33} />
+            <div>
+              <h2>جميع أسئلة سبر</h2>
+              <p>تصفّح الأسئلة والرسوم حسب الفصل والقسم.</p>
+            </div>
+            <a className="secondary" href={`#sabr/${unit}`}>
+              افتح بنك سبر <ArrowLeft size={18} />
+            </a>
+          </section>
           <details className="suggested">
             <summary>مسائل الكتاب المقترحة للفصل {unit}</summary>
             <p dir="ltr">{suggested[unit - 1].join(", ")}</p>
