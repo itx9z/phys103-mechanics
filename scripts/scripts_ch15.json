@@ -1,0 +1,3980 @@
+[
+ {
+  "sec": "1.4",
+  "page": 7,
+  "tag": "M1-46-2",
+  "stem": "If the change of position x of a train is given by x = 1/2 at + bt (where a is the acceleration). The dimension of a is: 2 3",
+  "options": [
+   "LT -2",
+   "LT 3",
+   "LT-1",
+   "LT-3"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "1.4",
+  "page": 8,
+  "tag": "M1-46-1",
+  "stem": "Assume the equation used to describes a physical phenomenon has been given by A=k*B*D, where k is dimensionless, A in kg m /s , B in kg m/s , Using the dimensional analysis, the dimension of D is: 2 2 4 3",
+  "options": [
+   "MLT -1",
+   "ML T -1",
+   "MLT -2",
+   "ML T -2"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "1.4",
+  "page": 9,
+  "tag": "M1-45-2",
+  "stem": "The period P of a swinging pendulum depends only on the length of the pendulum L and the acceleration of gravity g. Which of the following formulas for P could be correct?",
+  "options": [
+   "P = 2𝝅√L/√G",
+   "P = 2𝝅 L/G",
+   "P = 2𝝅(L/G) 2",
+   "P = 2𝝅√G/√L"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "1.4",
+  "page": 10,
+  "tag": "M1-45-1",
+  "stem": "If the change of position X, of a car is given by: X= 1/2 at + bt (where a is the acceleration and b is constant). The dimensions of b are: 2 3",
+  "options": [
+   "LT -2",
+   "LT 3",
+   "LT-1",
+   "LT-3"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "1.4",
+  "page": 11,
+  "tag": "M1-44-3",
+  "stem": "If the velocity v is related to acceleration a and distance x by the following expression: v = 2ax The power p that makes this equation dimensionally consistent is: 2 p",
+  "options": [
+   "0",
+   "1",
+   "-1",
+   "2"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "1.4",
+  "page": 12,
+  "tag": "M1-44-1",
+  "stem": "In the following equation v= 2Bt + CRH, where v represents the velocity, t represents the time, and (B, C,R, and H) represent some physics quantities. What is the dimension of the physics quantity \"B\" that makes this equation correct from the dimension prospect?",
+  "options": [
+   "LT 3",
+   "LT -2",
+   "LT-1",
+   "LT-3"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "1.4",
+  "page": 13,
+  "tag": "M1-42-1",
+  "stem": "The acceleration a of a particle moving with uniform speed v in a circle of radius r is given by the expression a = k r v (k is dimensionless).Using the dimensional analysis, the values of n and m respectively are: n m",
+  "options": [
+   "1, -2",
+   "-1, 2",
+   "1, 2",
+   "2, 3"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "1.4",
+  "page": 14,
+  "tag": "M1-40-2",
+  "stem": "The equation for the change of position of a train is given by x = at + bt ,the dimensions of b are: 2 3",
+  "options": [
+   "T -3",
+   "LT -3",
+   "LT -2",
+   "LT -1"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "1.4",
+  "page": 15,
+  "tag": "M1-38-1",
+  "stem": "Assume the equation x = At +Bt + Ct describes the motion of an object, with x having the dimension of length and t having the dimension of time .A,B, and C are constants. The dimension of the constant B is: 3 2",
+  "options": [
+   "T -3",
+   "LT -3",
+   "LT -2",
+   "LT -1"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "1.4",
+  "page": 16,
+  "tag": "",
+  "stem": "Which of the following quantities has the same dimensions as the radial acceleration a =v /r? r 2",
+  "options": [
+   "mgt -1",
+   "mvt -1",
+   "mgh",
+   "vt -1"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "1.4",
+  "page": 17,
+  "tag": "M1-36-2",
+  "stem": "The dimension of 1/2 pv (Where p is the density and v is the speed)is 2",
+  "options": [
+   "M L T -1 5 2",
+   "MLT 2",
+   "ML T -1 -2",
+   "None are true"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "1.4",
+  "page": 18,
+  "tag": "M1-36-1",
+  "stem": "The equation for the final velocity of a train starting from rest is given by V = aV + bt. The dimension of b is f i",
+  "options": [
+   "L T 2",
+   "LT-3",
+   "LT-2",
+   "LT-1"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "1.4",
+  "page": 19,
+  "tag": "",
+  "stem": "From Hook s law, F = -kx, where F is the force with dimension of (MLT ), and x is spring extended length. The dimension of the spring constant k is: -2",
+  "options": [
+   "LT",
+   "MT",
+   "MT-2",
+   "LT-2"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "1.4",
+  "page": 21,
+  "tag": "F-37-2",
+  "stem": "The quantity with the same units as force times time, Ft, with dimensions MLT is: -1",
+  "options": [
+   "mvr",
+   "mv",
+   "mv r 2",
+   "ma"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "1.4",
+  "page": 22,
+  "tag": "F-37-1",
+  "stem": "Which of the following quantities has the same dimensions as kinetic energy, mv (Note: a & g: acceleration, m:mass, v:speed, t:time, x & h: distance) 2",
+  "options": [
+   "ma",
+   "mxv",
+   "mvt",
+   "mgh"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "1.5",
+  "page": 9,
+  "tag": "M1-38-1",
+  "stem": "The distance between two cities is 150mi. The number of kilometers between the two cities is:",
+  "options": [
+   "equal to 100",
+   "larger than 200",
+   "smaller than 100",
+   "None are true"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "2.1",
+  "page": 8,
+  "tag": "M1-38-1",
+  "stem": "Under which of the following conditions is the magnitude of the average velocity of a particle moving in one dimension smaller than the average speed over some time interval?",
+  "options": [
+   "A particle moves in the + x direction without reversing.",
+   "A particle moves in the - x direction without reversing",
+   "there are no conditions for which this is true",
+   "A particle moves in the + x direction then reverses the direction of its motion"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "2.1",
+  "page": 9,
+  "tag": "M1-41-1",
+  "stem": "A car travels 40 km at an average speed of 80 km/h and then travels 40 km at an average speed of 40 km/h, the average speed of the car for this 80 km trip is",
+  "options": [
+   "62 km/h",
+   "57 km/h",
+   "36 km/h",
+   "53 km/h"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "2.1",
+  "page": 10,
+  "tag": "M1-42-2",
+  "stem": "In one-dimensional motion, if an object moves from one place to another and then back to its original place, its average speed:",
+  "options": [
+   "is positive.",
+   "is negative.",
+   "is Zero",
+   "depends on the direction"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "2.1",
+  "page": 11,
+  "tag": "M1-44-3",
+  "stem": "A train moves slowly along a straight portion of track according to the graph of position vs time in the Figure. The average velocity of the train during the time interval from 4.0 s to 8.0 s of motion is:",
+  "options": [
+   "2.0 m/s",
+   "-2.5m/s",
+   "2.5 m/s",
+   "-2.0 m/s"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "2.1",
+  "page": 12,
+  "tag": "M1-45-1",
+  "stem": "A car travels in a straight line at 40 km/h for 1 hour and at 60 km/h for 2 hours. The average speed of the car during the whole trip is :",
+  "options": [
+   "192 m/s",
+   "14.8 m/s",
+   "53.3 m/s",
+   "29.6 m/s"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "2.1",
+  "page": 13,
+  "tag": "M1-46-1",
+  "stem": "A car travelled east 6 km in 3 min, then it reversed its direction and travelled 8 km in 5 min. what is the average velocity in (km/h)",
+  "options": [
+   "15",
+   "-105",
+   "105",
+   "-15"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "2.1",
+  "page": 14,
+  "tag": "M1-36-1",
+  "stem": "scalar quantity is completely specified by:",
+  "options": [
+   "Two values and has no direction",
+   "A single value and has no direction",
+   "A single value and a specified direction",
+   "One direction and two angles"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "2.1",
+  "page": 15,
+  "tag": "F-46-1",
+  "stem": "An object starts from point (A), goes (50 km) in a straight line to point (B), immediately turns around, and returns to (A). The time for this round trip is (2 hours). The average speed of the car for this round trip (in units of m/s) is:",
+  "options": [
+   "0",
+   "13.9",
+   "27.8",
+   "55.6"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "2.1",
+  "page": 16,
+  "tag": "",
+  "stem": "A railroad train travels forward along a straight track at 80 m/s for 1000 m and then travels at 50 m/s for the next 1000 m. The average velocity is:",
+  "options": [
+   "31.2 m/s",
+   "44.7m/s",
+   "56.3 m/s",
+   "61.5 m/s"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "2.1",
+  "page": 17,
+  "tag": "F-43-2",
+  "stem": "How far does a boy run in 1.5 hours if his average speed is 2.23 m/s?",
+  "options": [
+   "8 km",
+   "3 km",
+   "6 km",
+   "12 km"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "2.1",
+  "page": 18,
+  "tag": "F-40-2",
+  "stem": "A car moves 1.5 m in 1 s at a constant velocity. If it continues to move, how far will it travel in 5s?",
+  "options": [
+   "13.5m",
+   "7.5 m",
+   "15.5 m",
+   "8.8 m"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "2.1",
+  "page": 19,
+  "tag": "F-40-1",
+  "stem": "A car goes on a certain road with an average speed of 30 km/h and returns along the same road with an average speed of 50 km/h. The average speed for the round trip is:",
+  "options": [
+   "53.2 km/h",
+   "37.5 km/h",
+   "42.7km/h",
+   "32.1 km/h"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "2.2",
+  "page": 4,
+  "tag": "M1-45-2",
+  "stem": "A particle moves along the x axis according to the equation x = 5t - 4 t , where x is in 2 meters and t is in seconds. At t = 2 s, find its velocity.",
+  "options": [
+   "-4 m/s",
+   "-11m/s",
+   "4 m/s",
+   "-8 m/s"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "2.2",
+  "page": 5,
+  "tag": "M1-44-3",
+  "stem": "A particle moves along the x axis. Its position varies with time according to the expression x=(3.0-2.0t) where x is in meters and t is in seconds. Its instantaneous velocity at t = 2.0s is: 2",
+  "options": [
+   "2.0 m/s",
+   "-2.0m/s",
+   "4.0m/s",
+   "-4.0 m/s"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "2.3",
+  "page": 9,
+  "tag": "M1-40-1",
+  "stem": "Suppose a particle is moving in a straight line so that its position is given by the relationship x = (2.10 m/s )t + 2.8m. Find its instantaneous acceleration at 5 second. 2 3",
+  "options": [
+   "157.5m/s2",
+   "12.6 m/s2",
+   "262.5 m/s2",
+   "62.5 m/s2"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "2.3",
+  "page": 10,
+  "tag": "M1-40-1",
+  "stem": "The velocity of a particle moving along the x- axis varies in time according to the expression V =30-6t , the average acceleration in the time interval t = 0 to t = 2.0 s will x 2",
+  "options": [
+   "10 m/s2",
+   "13 m/s2",
+   "-12 m/s2",
+   "20 m/s2"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "2.3",
+  "page": 11,
+  "tag": "M1-41-1",
+  "stem": "Which of the following is true?",
+  "options": [
+   "If a car is traveling eastward, its accelerationis eastward",
+   "If a car is slowing down, its acceleration must be negative",
+   "A particle with constant acceleration can never stop and stay stopped",
+   "None of those"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "2.3",
+  "page": 12,
+  "tag": "M1-41-1",
+  "stem": "The velocity of a particle moving along the x axis varies in time according to the expression Vx= (100- 5t ) m/s, where t is in seconds. Find the average acceleration in the time interval t=2 s to t=5 s. 2",
+  "options": [
+   "-35 m/s2",
+   "17 m/s2",
+   "46 m/s2",
+   "-21m/s2"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "2.3",
+  "page": 13,
+  "tag": "M1-43-1",
+  "stem": "Considering the motion of a particle, which of the following quantities have always the same direction?",
+  "options": [
+   "displacement and velocity",
+   "velocity and acceleration",
+   "acceleration and displacement",
+   "all of the previous"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "2.3",
+  "page": 14,
+  "tag": "M1-43-1",
+  "stem": "object moves along the x-axis according to the expression x= 5+9t-7t , where x is in meters and t is in seconds. At t=4.0 sec, the acceleration of the object will be: 2",
+  "options": [
+   "2 ms-2",
+   "-5ms-2",
+   "7ms-2",
+   "-14 ms-2"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "2.3",
+  "page": 15,
+  "tag": "M1-45-2",
+  "stem": "Suppose an elevator is moving downward . It is slowing down as it approaches the ground level. Determine which velocity versus time graphs best describes the motion of the elevator.",
+  "options": [
+   "(III)",
+   "(IV)",
+   "(I)",
+   "(II)"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "2.3",
+  "page": 16,
+  "tag": "M1-45-2",
+  "stem": "If an object has negative velocity and negative acceleration with respect to an x axis (an east-west one- dimensional axis, taking east as a positive x-axis), one of the following is correct:",
+  "options": [
+   "Accelerating East",
+   "Braking West",
+   "Accelerating West",
+   "Braking East"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "2.3",
+  "page": 17,
+  "tag": "M1-46-1",
+  "stem": "The following graph represents the relation between acceleration (a) and time (t) in 1D motion. Which of the following velocities (v) could be correct? (assume v = 0) i",
+  "options": [
+   "3t2",
+   "-3t",
+   "3t",
+   "-3t2"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "2.3",
+  "page": 18,
+  "tag": "M1-46-2",
+  "stem": "the next graph represents the change in velocity (v) with time (t) of motorcycle along a straight path. Which of the following accelerations (a) could be correct?",
+  "options": [
+   "-5t",
+   "5t",
+   "-5",
+   "5"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "2.3",
+  "page": 19,
+  "tag": "M1-46-2",
+  "stem": "A car travelled north, and its initial speed was 100 km/h, then it reversed its direction and reached a final speed of 50 km/h. If the total time was 10 s, what is the average car acceleration in (m/s )2",
+  "options": [
+   "1.4",
+   "-1.4",
+   "4.2",
+   "-4.2"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "2.5",
+  "page": 15,
+  "tag": "M1-35-2",
+  "stem": "A motorist drives along a straight road at a constant speed of 36 m/s. One second after he passed a parked motorcycle police officer, the officer starts to accelerate uniformly at 3 m/s to overtake him. The time it takes the police officer to reach the motorist is: 2",
+  "options": [
+   "18 s",
+   "27 s",
+   "25 s",
+   "21 s"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "2.5",
+  "page": 16,
+  "tag": "M1-36-1",
+  "stem": "A car driver starts with a velocity of 60 km/h along a highway road and continues with the same velocity for 5 minutes before accelerating until reaching 120 km/h in 2 minutes and then continues with 120 km/h for 10 minutes. The total distance travelled by the car is:",
+  "options": [
+   "28 km",
+   "17 km",
+   "10 km",
+   "25 km"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "2.5",
+  "page": 17,
+  "tag": "M1-36-2",
+  "stem": "A jet plane lands with a speed of 100 m/s and it comes to rest with constant de- acceleration -5.00 m/s . From the instant the plane touches the runway, the time interval needed before it can come to rest is: 2",
+  "options": [
+   "20 s",
+   "8 s",
+   "22 s",
+   "10 s"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "2.5",
+  "page": 18,
+  "tag": "",
+  "stem": "A train is moving along a straight track with a constant acceleration. Its velocity changes from 40 m/s to 80 m/s in a distance of 200 m. The acceleration of the train during this time is:",
+  "options": [
+   "9.6 m/s2",
+   "6.9 m/s2",
+   "1.2 m/s2",
+   "12 m/s2"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "2.5",
+  "page": 19,
+  "tag": "M1-38-1",
+  "stem": "An airplane accelerates from rest down a runway at 3 m/s for 33 seconds until it 2 finally lifts off the ground. The distance traveled before taking off is:",
+  "options": [
+   "1310 m",
+   "1530 m",
+   "1740 m",
+   "1630 m"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "2.5",
+  "page": 20,
+  "tag": "M1-38-1",
+  "stem": "A race car accelerates uniformly from 15 m/s to 45 m/s in 5 seconds. The acceleration of the car and the distance traveled are:",
+  "options": [
+   "10 m/s ,90 m 2",
+   "6 m/s , 150 m 2",
+   "8 m/s , 124 m 2",
+   "10 m/s , 75 m 2"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "2.5",
+  "page": 21,
+  "tag": "M1-40-1",
+  "stem": "A truck covers 40.0 m in 8.50 s while smoothly slowing down to a final speed of 2.80 m/s. Find its original speed and its acceleration respectively",
+  "options": [
+   "12.21m/s, 2.20m/s2",
+   "6.61 m/s, - 0.45 m/s2",
+   "2.20 m/s, 16.6 m/s2",
+   "6.61 m/s, 2.20 m/s2"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "2.5",
+  "page": 22,
+  "tag": "M1-40-1",
+  "stem": "A race car can be slow down with a constant acceleration 11m/s .If the car going 55m/s, how many meters will travel before it stops 2",
+  "options": [
+   "100 m",
+   "138 m",
+   "275 m",
+   "214 m"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "2.5",
+  "page": 23,
+  "tag": "M1-40-1",
+  "stem": "A car, initially at rest, travels 20 m in 4 s along a straight line with constant acceleration. The acceleration of the car is:",
+  "options": [
+   "0.4m/s2",
+   "1.3m/s2",
+   "2.5m/s2",
+   "10.0m/s2"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "2.5",
+  "page": 24,
+  "tag": "M1-40-2",
+  "stem": "A snake accelerates from rest at 50 m/s in striking a person. How much time does it 2 take to reach a speed of 100 km/h?",
+  "options": [
+   "2 s",
+   "1 s",
+   "0.6 s",
+   "10 s"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "2.5",
+  "page": 25,
+  "tag": "M1-40-2",
+  "stem": "If an object has an initial velocity of 10 m/s in the x-direction and an acceleration of 2m/s . What will be its velocity after 10 seconds? 2",
+  "options": [
+   "30 m/s",
+   "0 m/s",
+   "-10 m/s",
+   "-20 m/s"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "2.5",
+  "page": 26,
+  "tag": "M1-40-2",
+  "stem": "An engineer is designing the runway for an airport for the planes; the acceleration rate is 3 m/s If the take-off speed for this plane will be 65 m/s. What is the length for the runway? 2.",
+  "options": [
+   "502.7 m",
+   "704 m",
+   "970.7 m",
+   "1117 m"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "2.5",
+  "page": 27,
+  "tag": "M1-41-1",
+  "stem": "person applies brake to stop his car. As he brakes, the velocity of his car decreases at a constant rate of 5 m/s . If the initial velocity is 20 m/s, the car's stopping distance is 2",
+  "options": [
+   "60 m",
+   "25 m",
+   "50 m",
+   "40 m"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "2.5",
+  "page": 28,
+  "tag": "M1-42-2",
+  "stem": "A car is traveling at a constant speed of 20 m/s. The driver of the car had to accelerate his speed by 3m/s once he passed a hidden police trap ( ),A police car starts from rest just as the speeder car passes it. What would be the acceleration of the police car to catch this speeder car in one minute? 2",
+  "options": [
+   "4.4 m/s2",
+   "2.5m/s2",
+   "5.2 m/s2",
+   "3.7m/s2"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "2.5",
+  "page": 29,
+  "tag": "M1-44-1",
+  "stem": "A car driver starts with a velocity of 30 km/h along a road and continues with the same velocity for 5 minutes before accelerating until reaching 60 km/h in 2 minutes and then continues with constant velocity of 60 km/h for 10 minutes. The total distance traveled is:",
+  "options": [
+   "14 km",
+   "7 km",
+   "28 km",
+   "17 km"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "2.5",
+  "page": 30,
+  "tag": "M1-44-1",
+  "stem": "A car initially moving with velocity 15 m/s, brakes at a constant rate of 3 m/s . How 2 far will it take to stop?",
+  "options": [
+   "37.5 m",
+   "25 m",
+   "50 m",
+   "105 m"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "2.5",
+  "page": 31,
+  "tag": "M1-44-3",
+  "stem": "A car starting from rest and accelerating at a maximum acceleration of a for a time t. What is the maximum distance that you can travel in time t?",
+  "options": [
+   "2 at2",
+   "1/2 at2",
+   "at",
+   "2 at"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "2.5",
+  "page": 32,
+  "tag": "M1-44-3",
+  "stem": "car starting from rest accelerates at a constant rate, and it has traveled 42.0 m in 4.00 s The acceleration of the car is:",
+  "options": [
+   "1.20 m/s2",
+   "2.40 m/s2",
+   "3.50 m/s2",
+   "5.25 m/s2"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "2.5",
+  "page": 33,
+  "tag": "M1-44-3",
+  "stem": "engineer of a train traveling at 22 m/s applies a brake when he passes an amber signal ( ) The next signal is one km down the track and the train reaches it 75 s later. Assuming a uniform acceleration, the speed of the train at the second signal will be :",
+  "options": [
+   "2.1m/s",
+   "9.8 m/s",
+   "4.8 m/s",
+   "6.8 m/s"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "2.5",
+  "page": 34,
+  "tag": "M1-45-1",
+  "stem": "A motor bike is moving at constant acceleration of 3 m/s . The time taken to change 2 the velocity of it from 20 km/h to 40 km/h is:",
+  "options": [
+   "7.58 s",
+   "2.78 s",
+   "1.85 s",
+   "10.42 s"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "2.5",
+  "page": 35,
+  "tag": "M1-45-2",
+  "stem": "A race car starting from rest accelerates at a constant rate of 4.50 m/s . What is the 2 velocity of the car after it has traveled 25 m?",
+  "options": [
+   "10.6 m/s",
+   "20 m/s",
+   "15 m/s",
+   "225 m/s"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "2.5",
+  "page": 36,
+  "tag": "M1-46-1",
+  "stem": "An airport runway is 200 m long. What is the maximum initial landing speed in m/s for an airplane, if the acceleration is assumed to be constant at 5.8 m/s and the airplane comes to stop at the end of the runway in m/s? 2",
+  "options": [
+   "24.5",
+   "34.1",
+   "48.2",
+   "17.3"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "2.5",
+  "page": 37,
+  "tag": "M1-46-2",
+  "stem": "An airplane initial landing speed is 50 m/s. If it stops in 500 m, then the accelerattion (assumed to be constant) in m/s is: 2",
+  "options": [
+   "- 7.5",
+   "10",
+   "- 2.5",
+   "5.0"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "2.5",
+  "page": 38,
+  "tag": "",
+  "stem": "jet plane accelerates on a runway from rest at 4 m/s . After 5 sec, the velocity of the 2 jet is:",
+  "options": [
+   "10 m/s",
+   "30 m/s",
+   "50 m/s",
+   "20 m/s"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "2.5",
+  "page": 39,
+  "tag": "F-43-2",
+  "stem": "A speed boat has a constant acceleration of 2 m/s . If the initial velocity of the boat is 2 6 m/s, its displacement after 8 sis?",
+  "options": [
+   "112 m",
+   "124 m",
+   "76 m",
+   "83 m"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "2.5",
+  "page": 40,
+  "tag": "F-40-2",
+  "stem": "An object moving on the x axis with a constant acceleration increases its x coordinate by 80 m in a time of 5.0 s and has a velocity of +20 m/s at the end of this time. Determine the acceleration of the object during this motion in m/s .2",
+  "options": [
+   "1.6",
+   "3.2",
+   "2.8",
+   "4.8"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "2.5",
+  "page": 41,
+  "tag": "F-39-2",
+  "stem": "A particle is moving along the x axis with constant acceleration from x = 2 m to x = 8 m during a 2.5 s time interval. The velocity of the particle at x = 8 m is 2.8 m/s, the acceleration during this time interval is:",
+  "options": [
+   "0.58 m/s2",
+   "0.97 m/s2",
+   "0.32 m/s2",
+   "0.64 m/s2"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "2.5",
+  "page": 42,
+  "tag": "F-37-2",
+  "stem": "A motorist traveling at 90 km/h, then applied the brakes for 5 s. If the deceleration was 3 m/s , then his final speed is: 2",
+  "options": [
+   "10 m/s",
+   "25 m/s",
+   "15 m/s",
+   "30 m/s"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "2.5",
+  "page": 43,
+  "tag": "F-37-1",
+  "stem": "A jet plane accelerates on a runway from rest at 6 mis. After 5 sec, the velocity of the jet is:",
+  "options": [
+   "10 m/s",
+   "30 m/s",
+   "3 m/s",
+   "25 m/s"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "2.5",
+  "page": 44,
+  "tag": "F-43-2",
+  "stem": "A speed boat has a constant acceleration of 2 m/s . If the initial velocity of the boat is 2 6 m/s, its displacement after 8 s is?",
+  "options": [
+   "112 m",
+   "124 m",
+   "76 m",
+   "83 m"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "2.6",
+  "page": 14,
+  "tag": "M1-35-2",
+  "stem": "An object is thrown vertically upward and is caught 2 s later by someone at 8 m above the ground. The initial velocity of the object is:",
+  "options": [
+   "17 m/s",
+   "16 m/s",
+   "12 m/s",
+   "14m/s"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "2.6",
+  "page": 15,
+  "tag": "M1-36-1",
+  "stem": "An arrow is thrown vertically upwards from the ground with an initial velocity of 60 m/sec. Ignoring the air resistance; the arrow will be at the maximum height at the following time:",
+  "options": [
+   "6.0 sec",
+   "12.0 sec",
+   "3.0 sec",
+   "9.0 sec"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "2.6",
+  "page": 16,
+  "tag": "M1-36-2",
+  "stem": "A basketball player jumps straight up, and spends 0.8 s in the air before coming back down to the ground. The total vertical distance travelled by the player is",
+  "options": [
+   "3.2 m",
+   "1.6 m",
+   "6.4 m",
+   "4.5 m"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "2.6",
+  "page": 17,
+  "tag": "M1-36-2",
+  "stem": "A ball is thrown straight up in the air. At the highest point, the ball's..",
+  "options": [
+   "velocity and acceleration are zero",
+   "velocity non zero but its acceleration is zero",
+   "velocity and acceleration are non zero",
+   "acceleration is non zero but velocity is zero"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "2.6",
+  "page": 18,
+  "tag": "M1-36-2",
+  "stem": "A rock is dropped from rest from the top of a very high rise building. Approximately how far does the rock travel in the first 7 seconds of its free-fall?",
+  "options": [
+   "350 m",
+   "123 m",
+   "176 m",
+   "240 m"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "2.6",
+  "page": 19,
+  "tag": "M1-36-2",
+  "stem": "A mass is dropped from a height h above the ground, and freely falls under the influence of gravity. Which of the following graphs is correct? Consider the \"up\" direction to be positive.",
+  "options": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "2.6",
+  "page": 20,
+  "tag": "",
+  "stem": "A stone is thrown from the top of a building (60 m high) downwards with an initial velocity of 20 m/s. The time taken to reach the ground is:",
+  "options": [
+   "3.5 s",
+   "1s",
+   "2 s",
+   "1.3 s"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "2.6",
+  "page": 21,
+  "tag": "",
+  "stem": "ball is thrown upwards. While the ball is in free fall, its acceleration",
+  "options": [
+   "remains constant",
+   "decreases",
+   "increases",
+   "increases and then decreases"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "2.6",
+  "page": 22,
+  "tag": "M1-38-1",
+  "stem": "ball is thrown vertically upward and is caught 3 s later by someone at 4 m above the ground while it is going in the upward direction. The initial velocity of the object is :",
+  "options": [
+   "16 m/s",
+   "12 m/s",
+   "8 m/s",
+   "6 m/s"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "2.6",
+  "page": 23,
+  "tag": "M1-38-1",
+  "stem": "A ball is thrown upward. While the ball is in free fall, does its speed:",
+  "options": [
+   "increase",
+   "decrease",
+   "remain constant",
+   "decrease and then increase"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "2.6",
+  "page": 24,
+  "tag": "M1-40-1",
+  "stem": "A ball is thrown directly downward, with an initial speed of 8.00 m/s, from a height of 30.0 m. After what time interval does the ball strike the ground. (consider the up direction is the positive)",
+  "options": [
+   "2.97 s",
+   "4.51 s",
+   "1.79 s",
+   "1.00 s"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "2.6",
+  "page": 25,
+  "tag": "M1-40-2",
+  "stem": "A kangaroo is capable of jumping to a height of 2.62 m. Determine the take-off speed of the kangaroo.",
+  "options": [
+   "5.5 m/s",
+   "7.17 m/s",
+   "10.31 m/s",
+   "14.14 m/s"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "2.6",
+  "page": 26,
+  "tag": "M1-40-2",
+  "stem": "A ball thrown vertically from the ground level is caught 1.9 s later when it is at its highest point by a boy on a balcony which is 18 m height. Determine the initial velocity of the ball.",
+  "options": [
+   "19 m/s",
+   "4.7 m/s",
+   "10 m/s",
+   "34 m/s"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "2.6",
+  "page": 27,
+  "tag": "M1-41-1",
+  "stem": "A ball was thrown to a height of 10 m vertically upwards. The acceleration of the ball while coming down was - 9.8 m/s . What was the acceleration of the ball while it was 2 going up?",
+  "options": [
+   "+4.9 m/s2",
+   "0",
+   "+9.8m/s2",
+   "-9.8 m/s2"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "2.6",
+  "page": 28,
+  "tag": "M1-42-2",
+  "stem": "A man wants to measure the depth of a well ( ) by using a small stone and a stopwatch, so he dropped the stone inside the well. His stopwatch measured 2.8 seconds when the stone clashed with the water surface. What is the depth of this well?",
+  "options": [
+   "47.3 m",
+   "32.2 m",
+   "38.4 m",
+   "55 m"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "2.6",
+  "page": 29,
+  "tag": "M1-43-1",
+  "stem": "A stone is thrown straight downward with an initial speed of 9.0 m/s from the roof of a 45.0 m tall building. The time taken by the stone to touch the ground is:",
+  "options": [
+   "1.8 s",
+   "2.25 s",
+   "3.32 s",
+   "4.9 s"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "2.6",
+  "page": 30,
+  "tag": "M1-44-1",
+  "stem": "If a ball is thrown upward, what are its velocity and acceleration at the highest point it reaches:",
+  "options": [
+   "v = 9.8Ĵ, a = 9.8ĵ",
+   "v = 0, a = -9.8Ĵ",
+   "v = - 9.8Ĵ, a = 0",
+   "Both 0"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "2.6",
+  "page": 31,
+  "tag": "M1-44-1",
+  "stem": "Ali throws a ball straight up to Omar ,who is standing on a balacony 3.8 m above Ali. When Omar catches the ball, it is still moving upward at a speed of 2.8 m/s. With what initial speed did Ali throw the ball ?",
+  "options": [
+   "7m/s",
+   "12.3 m/s",
+   "10.6 m/s",
+   "9.1m/s"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "2.6",
+  "page": 32,
+  "tag": "M1-44-3",
+  "stem": "A ball is thrown straight up. When the ball reached its maximum height, which of the following statements is false for the ball:",
+  "options": [
+   "its acceleration is not zero",
+   "its acceleration is zero",
+   "its final speed is zero",
+   "its initial speed is not zero"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "2.6",
+  "page": 33,
+  "tag": "M1-44-3",
+  "stem": "A stone is dropped from rest from the top of a tall building. After 3 s of free fall, its displacement from top of the building is:",
+  "options": [
+   "-44,1m",
+   "+54,2 m",
+   "-23.3 m",
+   "+38.2 m"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "2.6",
+  "page": 34,
+  "tag": "M1-44-3",
+  "stem": "A rocket rises vertically, from rest, with an acceleration of 3.2 m/s until it runs out of fuel at an altitude of 1200 m. After this point, its acceleration is that of gravity (downward). What maximum altitude does the rocket reach 2",
+  "options": [
+   "1592 m",
+   "1478 m",
+   "1688 m",
+   "1796 m"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "2.6",
+  "page": 35,
+  "tag": "M1-45-1",
+  "stem": "A box falls from an elevator that is ascending (moving upward) with velocity of 2 m/s. How long will it take the box to reach its maximum height?",
+  "options": [
+   "0.2 s",
+   "1.2 s",
+   "0.8 s",
+   "1.5 s"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "2.6",
+  "page": 36,
+  "tag": "M1-45-1",
+  "stem": "A ball is thrown vertically upward. It reaches its maximum height in 3 s. The maximum height achieved by the ball is:",
+  "options": [
+   "132 m",
+   "118 m",
+   "88 m",
+   "44 m"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "2.6",
+  "page": 37,
+  "tag": "M1-45-2",
+  "stem": "A stone is thrown straight upward with a speed of 20 m/s. It is caught on its way down at a point 5m above where it was thrown. How long did the trip take?",
+  "options": [
+   "3.8 s",
+   "1.9 s",
+   "0.8 s",
+   "1.5 s"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "2.6",
+  "page": 38,
+  "tag": "M1-45-2",
+  "stem": "A bag is dropped from a balloon that is 300 m above the ground and rising vertically at 13 m/s. For the bag, its speed 5 s after it is released is:",
+  "options": [
+   "27m/s",
+   "49 m/s",
+   "39 m/s",
+   "36 m/s"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "2.6",
+  "page": 39,
+  "tag": "M1-46-1",
+  "stem": "A stone is thrown from the top of building with an initial velocity of 20 m/s downward. The height of the building is 60 m above the ground. How much time elapses between the instant of release and the instant of impact with the ground?",
+  "options": [
+   "2 s",
+   "9 s",
+   "4 s",
+   "5 s"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "2.6",
+  "page": 40,
+  "tag": "M1-46-1",
+  "stem": "A stone is dropped from the rest from a top of tall building. After 3 s of free fall, its displacement from top of the building is:",
+  "options": [
+   "– 44.1 m",
+   "– 23.3 m",
+   "+ 54.2 m",
+   "+ 38.2 m"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "2.6",
+  "page": 41,
+  "tag": "M1-46-2",
+  "stem": "As a free-falling object speeds-up, what is happening to its acceleration due to gravity?",
+  "options": [
+   "decreases",
+   "none",
+   "increases",
+   "stays the same"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "2.6",
+  "page": 42,
+  "tag": "M1-46-2",
+  "stem": "A worker ascending at 7m/s in an open elevator 20 m above the ground accidently drops a stone. The velocity of the stone just before touching the ground is :",
+  "options": [
+   "-21 m/s",
+   "58 m/s",
+   "-14 m/s",
+   "18 m/s"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "2.6",
+  "page": 43,
+  "tag": "M1-46-2",
+  "stem": "freely falling body is found to be moving downwards at - 27.2 m/s at one instant. If it continues to fall, 1 second later the object would be moving with a downward velocity?",
+  "options": [
+   "27 m/s",
+   "-57m/s",
+   "-37 m/s",
+   "47m/s"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "2.6",
+  "page": 44,
+  "tag": "F-37-1",
+  "stem": "man inside a balloon moving upward at 9.6 mis. He drops a box from a height of 20 m above the ground. The velocity of the box just before touching the ground is:",
+  "options": [
+   "14 m/s",
+   "21 m/s",
+   "20 m/s",
+   "22 m/s"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "2.6",
+  "page": 45,
+  "tag": "F-46-1",
+  "stem": "A stone is released from rest from the edge of a building roof (190 m) above the ground. The speed of the stone (in units of m/s), just before striking the ground, is:",
+  "options": [
+   "43",
+   "120",
+   "61",
+   "190"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "2.6",
+  "page": 46,
+  "tag": "F-45-1",
+  "stem": "A stone is dropped from a high building. When the stone strikes the floor, its velocity is 20 m/s. The height of the building is:",
+  "options": [
+   "20.4 m",
+   "22 m",
+   "40m",
+   "44.8 m"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "2.6",
+  "page": 47,
+  "tag": "F-40-2",
+  "stem": "A rock is thrown straight downward from an unknown height above the ground with an initial speed of 10 m/s. It strikes the ground 3.0 s later. Determine the initial height of the rock above the ground.",
+  "options": [
+   "74 m",
+   "44 m",
+   "134 m",
+   "94 m"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "2.6",
+  "page": 48,
+  "tag": "F-39-2",
+  "stem": "If a ball is thrown straight upward with velocity v = 30 m/s to reach a maximum i height y, its velocity at the midway point is:",
+  "options": [
+   "25.25 m/s",
+   "11.11 m/s",
+   "31.31 m/s",
+   "21.21 m/s"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "2.6",
+  "page": 49,
+  "tag": "F-37-2",
+  "stem": "A ball is thrown up from the top of a building 35 m high with initial velocity of 15 m/s. the time at which the ball reaches its maximum height is:",
+  "options": [
+   "2.21 s",
+   "3.32 s",
+   "1.53 s",
+   "4.13 s"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "3.1",
+  "page": 7,
+  "tag": "M1-40-1",
+  "stem": "two points in the xy plane have Cartesian coordinates (2.00, -4.00) m and (-3.00, 3.00) m. Determine the distance between them and their polar coordinates.",
+  "options": [
+   "25m (2m,-37.9°) (9,-45°)",
+   "8.6m (4.47m,-63.4°) (4.24,-45°)",
+   "4.3m (3.32m, -26.6°) (18.9, -26.6°)",
+   "none are true"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "3.3",
+  "page": 6,
+  "tag": "M1-45-1",
+  "stem": "The magnitude of the sum of two vectors A and B is maximum:",
+  "options": [
+   "Angle between vectors A and B is 45o",
+   "when vectors A and B are in same direction",
+   "when vectors A and B in opposite direction",
+   "none are true"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "3.3",
+  "page": 7,
+  "tag": "M1-36-2",
+  "stem": "A hiker begins a trip by first walking 3.0 km to the west then walks 4.0 km in north direction, what is the magnitude and direction of his resultant displacement?",
+  "options": [
+   "5 Km, 53.2° from the north to the west",
+   "7 Km, 53.2° from the east to the north",
+   "25 Km, 63.80 from the east to the north",
+   "5 Km, 53.1° from west to north"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "3.3",
+  "page": 8,
+  "tag": "M1-38-1",
+  "stem": "vector B is added to vector A, under what conditions does the resultant vector A + B have magnitude A + B?",
+  "options": [
+   "A and Bare parallel and in opposite directions",
+   "A and Bare parallel and in the same direction",
+   "A and Bare perpendicular",
+   "A and B are anti-parallel"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "3.3",
+  "page": 9,
+  "tag": "M1-40-1",
+  "stem": "The diagram below shows 3 vectors which sum to zero, all of equal length. Which statement below is true?",
+  "options": [
+   "A + B = B - C",
+   "A - B = 2A - C",
+   "A - B = 2A + C",
+   "2A + 2B = 2C"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "3.3",
+  "page": 10,
+  "tag": "M1-40-1",
+  "stem": "Under what condition does the resultant vector A + B have magnitude A + B ?",
+  "options": [
+   "Vectors A and B are parallel and in opposite directions.",
+   "Vectors A and B are parallel and in the same direction.",
+   "Vectors A and B are perpendicular.",
+   "Under no condition"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "3.3",
+  "page": 12,
+  "tag": "M1-42-2",
+  "stem": "A + B = C and their magnitudes are given by A + B = C, then the vectors A and B are oriented:",
+  "options": [
+   "perpendicular relative to one other",
+   "parallel to each other (in the same direction)",
+   "antiparallel to each other (in opposite directions)",
+   "its can not be known"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "3.3",
+  "page": 13,
+  "tag": "M1-43-1",
+  "stem": "If the component of vector A along the direction of vector B is zero, what can you conclude about the two vectors?",
+  "options": [
+   "The two vectors are parallel to each other",
+   "The two vector makes 45° with each other",
+   "The two vectors are perpendicular to the x-axis",
+   "The two vectors are perpendicular to each other"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "3.3",
+  "page": 14,
+  "tag": "F-46-1",
+  "stem": "A pedestrian moves 6 km east and then 13 km north. The magnitude and direction of the resultant displacement vector are:",
+  "options": [
+   "14.3 km, 65.2°",
+   "7 km, 65.2°",
+   "19 km, 65.2)",
+   "7 km, 0°"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "3.3",
+  "page": 15,
+  "tag": "F-37-2",
+  "stem": "If two vectors, A=3i - X j and B=4i+3j are perpendicular to each other, The magnitude of A is:",
+  "options": [
+   "3",
+   "5",
+   "4",
+   "6"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "3.4",
+  "page": 18,
+  "tag": "M1-46-2",
+  "stem": "If A = and B = , in polar coordinates, what is the magnitude of the sum of these two vectors?",
+  "options": [
+   "12.5 m",
+   "9.3 m",
+   "10.2 m",
+   "11.9 m"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "3.4",
+  "page": 19,
+  "tag": "M1-44-1",
+  "stem": "If A = 12i-16j and B = -24i+20j, the magnitude of the vector C=2A - B is:",
+  "options": [
+   "42",
+   "64",
+   "60",
+   "71"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "3.4",
+  "page": 20,
+  "tag": "M1-36-1",
+  "stem": "vector B, when added to the vector C = 3i + 4j yields a resultant vector R which is in the positive y direction and has a magnitude equal to that of C. What is the magnitude of B?",
+  "options": [
+   "3.2",
+   "2,3",
+   "3,9",
+   "18 SEC 3.4"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "3.4",
+  "page": 21,
+  "tag": "M1-38-1",
+  "stem": "Vector A has y-component Ay =+ 11 m. A makes an angle of 32° counterclockwise from the + y axis. The x-component Ax and the magnitude of A are:",
+  "options": [
+   "- 8.1m, 15.3 m",
+   "6 m, 12.2 m",
+   "6.9 m, 4.3 m",
+   "- 6.9 m, 13 m SEC 3.4"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "3.4",
+  "page": 22,
+  "tag": "M1-40-1",
+  "stem": "if vector C is added to vector B , the result is -9i-8j. If B is subtracted from C, the result is 5i+4j. What is the direction of B?",
+  "options": [
+   "131°",
+   "221°",
+   "139°",
+   "236° SEC 3.4"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "3.4",
+  "page": 23,
+  "tag": "M1-40-2",
+  "stem": "A person walks in the following pattern: 3.1 km north, then 2.4 km west, and finally 5.2 km south Calculate the distance and direction (due to + x axis) of the person at the final point?",
+  "options": [
+   "3.2 km, 41°",
+   "2.3 km, 221°",
+   "3.2 km, 221°",
+   "0.3 km, 41°"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "3.4",
+  "page": 24,
+  "tag": "M1-40-2",
+  "stem": "A small airplane leaves an airport and reached 215 km away in a direction making an angle of 22° east of due north. What are the values of XY coordinates of the plane?",
+  "options": [
+   "18 km, 99 km",
+   "199 km, 81 km",
+   "81 km, 99 km",
+   "81 km, 199 km"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "3.4",
+  "page": 25,
+  "tag": "M1-42-1",
+  "stem": "The magnitude and direction of a vector having an x component of 6.75 units and a y component of -4.3 units can be approximated by:",
+  "options": [
+   "5 units, 323°",
+   "5 units, 37°",
+   "3 units, 44.5°",
+   "8 units, 327.5°"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "3.4",
+  "page": 26,
+  "tag": "M1-42-1",
+  "stem": "Vector A has y-component Ay =+9.6 m. The vector A makes an angle of 32° counterclockwise from the + y-axis. The x-component Ax and the magnitude of A are:",
+  "options": [
+   "4i m, 14.3 m",
+   "- 7i m, 13.7 m",
+   "-10i m, 18.4 m",
+   "- 6i m, 11.3 m"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "3.4",
+  "page": 27,
+  "tag": "M1-41-1",
+  "stem": "Starting from one point, a man walks 25 km in a direction 30° south of west and then walks 30 km toward the north to a terminal point. His resultant direction is:",
+  "options": [
+   "71° N of W",
+   "69° N of E",
+   "51° W of N",
+   "29° E of N"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "3.4",
+  "page": 28,
+  "tag": "M1-43-1",
+  "stem": "23-If A = A1 + A2 + A3 + A4, lAl = 5.0m, and the x-component of the resultant vector is IA l = 3.0 m, then what is the angle that the resultant vector A makes with the positive x-axis? x",
+  "options": [
+   "12.7°",
+   "53.1°",
+   "78.7°",
+   "60.0°"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "3.4",
+  "page": 29,
+  "tag": "M1-42-2",
+  "stem": "vector A has components Ax = 12 m and Ay = 5 m. The angle that vector A makes with the +x-axis is:",
+  "options": [
+   "22.6°",
+   "12.6°",
+   "32.6°",
+   "2.6°"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "3.4",
+  "page": 30,
+  "tag": "M1-43-1",
+  "stem": "IAI= 20.0 m, IBI= 40.0 m, and, ICI= 30.0 m, then what is the magnitude of the sum of these three vectors?",
+  "options": [
+   "56.4 m",
+   "25.7m",
+   "192.8 m",
+   "72.6 m"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "3.4",
+  "page": 31,
+  "tag": "M1-43-1",
+  "stem": "If A=2i+2j,and B=2i-4j ,then what is the angle that the sum vector (A + B ) makes with the positive x-axis?",
+  "options": [
+   "90°",
+   "-19°",
+   "-27 o",
+   "42°"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "3.4",
+  "page": 32,
+  "tag": "M1-44-1",
+  "stem": "If A = 12i-16j and B =-24i+20j are two vectors. The magnitude of the new vector C=2A-B is:",
+  "options": [
+   "30",
+   "84",
+   "71",
+   "63"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "3.4",
+  "page": 33,
+  "tag": "M1-44-1",
+  "stem": "Vector A directed with x-axis as shown in figure. If the magnitude of A is 3 cm. The y-component Ay of A is:",
+  "options": [
+   "3",
+   "0",
+   "7",
+   "9"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "3.4",
+  "page": 34,
+  "tag": "M1-44-1",
+  "stem": "Vector A has y-component Ay =+ 13 m. A makes an angle of 32° counterclockwise from the positive y-axis. The x-component Ax of A are:",
+  "options": [
+   "- 8.1m",
+   "6 m",
+   "8.1m",
+   "- 6 m"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "3.4",
+  "page": 35,
+  "tag": "M1-44-3",
+  "stem": "a man moves inside a forest by following these four consecutive displacements: 130 m North, 350 m northeast, 495 m west and 350 m southeast. His resultant displacement is:",
+  "options": [
+   "150 m",
+   "130 m",
+   "180 m",
+   "160 m"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "3.4",
+  "page": 36,
+  "tag": "M1-44-3",
+  "stem": "For which of the following vectors is the magnitude of the vector equal to one of the components of the vector?",
+  "options": [
+   "2 i+5j",
+   "-2j",
+   "2i-3j",
+   "4i"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "3.4",
+  "page": 37,
+  "tag": "M1-44-3",
+  "stem": "The magnitude, and diraction, for the vector A = -3.5i - 2.5j are receptively:",
+  "options": [
+   "6.2 & 120°",
+   "4.3 & 216°",
+   "6.2 & 160°",
+   "4.3 & 48°"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "3.4",
+  "page": 38,
+  "tag": "M1-45-1",
+  "stem": "Consider the vectors A = 3i -j and B = 7i - 11j. The vector C=A-2B is;",
+  "options": [
+   "-23i-11j",
+   "-23i+22j",
+   "-11i-11j",
+   "-11i+21j"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "3.4",
+  "page": 39,
+  "tag": "M1-45-1",
+  "stem": "The vector C has components (-1.5, -2.5). What is the value of the angle (in degrees) shown in the figure?",
+  "options": [
+   "71°",
+   "31°",
+   "34°",
+   "29°"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "3.4",
+  "page": 40,
+  "tag": "M1-45-2",
+  "stem": "Vector A has x and y components of - 8.7 cm and 15 cm, respectively; vector B has x and y components of 13.2 cm and -6.6 cm, respectively. If A-B+3C=0, the components of vector C are (in cm):",
+  "options": [
+   "3.2 i, -4.1j",
+   "-3.6 i, 5.1j",
+   "-6.7i, 4.1j",
+   "7.3i, -7.2j"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "3.4",
+  "page": 41,
+  "tag": "M1-45-2",
+  "stem": "two vectors a and b in the shown Figure have equal magnitudes of 10 m. The magnitude of their vector sum is:",
+  "options": [
+   "16.90 m",
+   "1.59 m",
+   "12.18 m",
+   "13.66 m"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "3.4",
+  "page": 42,
+  "tag": "M1-46-1",
+  "stem": "A boy walks from O to P in four straight lines as shown in the diagram. Let A = 50 m, B = C = 100 m and D = 70 m. D is parallel to the y-axis. The magnitude of the boy's displacement as he travels from 0 to P is:",
+  "options": [
+   "12.8 m",
+   "14.17 m",
+   "16.4 m",
+   "22.5 m"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "3.4",
+  "page": 43,
+  "tag": "M1-46-1",
+  "stem": "vector A has magnitude 8.0 and an x-component equal to (-5.0) and lies in the 3rd quadrant. What is its y-component?",
+  "options": [
+   "7.2",
+   "6.2",
+   "- 6.2",
+   "- 7.2"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "3.4",
+  "page": 44,
+  "tag": "M1-38-1",
+  "stem": "person drives a truck along a route shown in the figure. the magnitude and direction of the resultant displacement are:",
+  "options": [
+   "7.8 km, 38°",
+   "9.5 km, 30°",
+   "12.2 km, 23°",
+   "9.5 km, 44°"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "3.4",
+  "page": 45,
+  "tag": "F-44-1",
+  "stem": "the two vectors: A = (i - 3j), B = (-5i + 10j) m The direction of the resultant vector R = A + B with the positive (+) x-axis is:",
+  "options": [
+   "45°",
+   "60°",
+   "120°",
+   "280°"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "3.4",
+  "page": 46,
+  "tag": "F-44-1",
+  "stem": "The magnitude and direction , for the vector A = -3.5i - 2.5j are respectively:",
+  "options": [
+   "6.2, 120°",
+   "4.3, 216°",
+   "6.2, 160°",
+   "4.3, 48°"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "3.4",
+  "page": 47,
+  "tag": "F-43-2",
+  "stem": "A boy runs 145 m in a direction 20° east of north and then 105 m in a direction 35° south of east. The magnitude of his displacement is:",
+  "options": [
+   "176 m",
+   "95 m",
+   "165 m",
+   "155 m"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "3.4",
+  "page": 48,
+  "tag": "F-43-2",
+  "stem": "A displacement vector r has a magnitude of 175 m and points at an angle of 50° relative to the positive x-axis. The x and y components of this vector are respectively:",
+  "options": [
+   "145 m, 117 m",
+   "34 m, 56 m",
+   "101 m, 90 m",
+   "112 m, 134 m"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "3.4",
+  "page": 49,
+  "tag": "F-40-2",
+  "stem": "A man moves inside a forest and makes four consecutive displacements as follows: 133 m North, 215 m northeast, 304 m west and 215 m southeast. His resultant displacement is:",
+  "options": [
+   "173 m",
+   "113 m",
+   "83 m",
+   "133 m"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "3.4",
+  "page": 50,
+  "tag": "F-40-1",
+  "stem": "A particle undergoes the following consecutive displacements: 3.5 m south, 8.2 m northeast, and 15 m west. The resultant displacement and its direction are:",
+  "options": [
+   "10.51 m, 133°",
+   "9.48 m, 166°",
+   "8.38 m, 122°",
+   "5.32 m, 66°"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "3.4",
+  "page": 51,
+  "tag": "F-39-2",
+  "stem": "The direction of the resultant of these three forces is:",
+  "options": [
+   "35°",
+   "30°",
+   "40°",
+   "45° 30.0 N 20.0 N 20 30 65.0 N"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "3.4",
+  "page": 52,
+  "tag": "M1-40-1",
+  "stem": "Vectors A and B are shown in the figure. Vector C is given by C = B - A. The magnitude of vector A is 16.0 units, and the magnitude of vector B is 7.00 units. What is the magnitude of vector C?",
+  "options": [
+   "9.53",
+   "15.5",
+   "16.2",
+   "17.5"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "4.1",
+  "page": 7,
+  "tag": "M1-36-1",
+  "stem": "A person walks along a circular path of radius r = 5 m, around half of the circle. The magnitude of the displacement vector is:",
+  "options": [
+   "-2m",
+   "7.1m",
+   "5.5m",
+   "10m"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "4.1",
+  "page": 8,
+  "tag": "M1-36-2",
+  "stem": "The position of a particle is given by: r = 3t i +2t j where t is in seconds and r is in 2 meters. The magnitude of v(t) at t=7 sec in ms is: -1",
+  "options": [
+   "15.2",
+   "20.22",
+   "16.22",
+   "28.16"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "4.1",
+  "page": 9,
+  "tag": "",
+  "stem": "car is moving with a velocity of m/s in the x-y plane. The magnitude of its velocity after 10 s is:",
+  "options": [
+   "43 m/s",
+   "18 m/s",
+   "35 m/s",
+   "26m/s"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "4.2",
+  "page": 9,
+  "tag": "M1-46-2",
+  "stem": "particle moves in the xy-plane with a constant acceleration of 4 m/s at an angle of 30° above the positive x-axis. If the particle's initial position is (0, 0) and its initial velocity is (2 m/s, 3 m/s), what is its velocity vector after 3 seconds? 2",
+  "options": [
+   "(16.6 m/s, 13.8 m/s)",
+   "(12.4m/s, 9m/s)",
+   "(14.5m/s, 11.7m/s)",
+   "(15.3m/s, 12.2 m/s)"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "4.2",
+  "page": 10,
+  "tag": "M1-46-2",
+  "stem": "Two particles, A and B, start from the same point at the same time and move with constant accelerations. Particle A has an acceleration of 2 m/s in the positive x direction, while particle B has an acceleration of 3 m/s in the positive y-direction. Which particle will be farther from the origin after 5 seconds? 2 2",
+  "options": [
+   "Particle B",
+   "It depends on the initial velocities of the particles",
+   "Particle A",
+   "They will be at the same distance"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "4.2",
+  "page": 11,
+  "tag": "M1-42-1",
+  "stem": "A particle moves in the xy plane with a constant acceleration given by a = -4j m/s . At t = 0, its position and velocity are 10i m and (-2i +8j) m/s, respectively. The distance from the origin to the particle at t = 2 s is: 2",
+  "options": [
+   "18 m",
+   "27 m",
+   "12 m",
+   "10 m"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "4.2",
+  "page": 12,
+  "tag": "M1-42-2",
+  "stem": "At t = 0, a particle leaves the origin with a velocity of 9 m/s in the positive y direction and moves in the xy plane with a constant acceleration of a = (2i-4j) m/s At the instant the x coordinate of the particle is 16 m, then the velocity of the particle is: 2",
+  "options": [
+   "(8i-7j) m/s",
+   "(8i+7j) m/s",
+   "(7i-8j) m/s",
+   "(7i+8j) m/s"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "4.2",
+  "page": 13,
+  "tag": "M1-44-1",
+  "stem": "A particle starts from the origin at t = 0 with a velocity of 6.0i m/s and moves in the x-y plane with a constant acceleration of (-2.0i + 4.0j) m/s At the instant the particle achieves its maximum positive x coordinate, how far is it from the origin? 2",
+  "options": [
+   "45.5 m",
+   "36.4 m",
+   "27.8 m",
+   "20.1m"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "4.2",
+  "page": 14,
+  "tag": "M1-44-3",
+  "stem": "A particle moves in the xy plane, starting from the origin at t = 0 with an initial velocity having an x component of 18 m/s and a y component of -12 m/s. The particle experiences an acceleration in the x direction, given by ax = 3.0 m/s . Calculate the speed of the particle at t = 5.0 s 2",
+  "options": [
+   "35 m/s",
+   "29 m/s",
+   "23 m/s",
+   "15 m/s"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "4.2",
+  "page": 15,
+  "tag": "M1-45-2",
+  "stem": "A particle moves in the xy plane with a constant acceleration given by A = -4j m/s . At 2 t = 0, its position and velocity are 10i m and (-4i + 8j) m/s respectively. What is the 2 distance from the origin to the particle at t = 2 s?",
+  "options": [
+   "8.24 m",
+   "6.22 m",
+   "5.56 m",
+   "10.82 m"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "4.2",
+  "page": 16,
+  "tag": "M1-46-1",
+  "stem": "A particle moves in the xy-plane with a constant acceleration of 2.0 m/s in the positive 2 X-direction. If the particle's initial position is (0, 0) and its initial velocity is v = 3 i + 4 j, what is its position vector after 2.0 seconds (in m)?",
+  "options": [
+   "r = 7 i + 8 j",
+   "r = 10 i + 12 j",
+   "r = 7 i + 12 j",
+   "r = 10 i + 8 j"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "4.2",
+  "page": 17,
+  "tag": "",
+  "stem": "At t = 0, a particle leaves the origin with a velocity of 9 m/s in the positive y direction and moves in the xy plane with a constant acceleration of (2i - 4j) m/s . At the instant the 2 x coordinate of the particle is 11.2 m, the speed of the particle is:",
+  "options": [
+   "8 m/s",
+   "10m/s",
+   "6 m/s",
+   "4 m/s"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "4.2",
+  "page": 18,
+  "tag": "M1-36-1",
+  "stem": "A particle starts from the origin at t= 0 with a velocity of (16i-12j) m/s and moves in the x-y plane with a constant acceleration of a = (3.0i-6.0j) m/s . What is the speed of the 2 particle at t = 2.0 s?",
+  "options": [
+   "52 m/s",
+   "39 m/s",
+   "46 m/s",
+   "33 m/s"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "4.2",
+  "page": 19,
+  "tag": "M1-36-2",
+  "stem": "Example of two dimension motion is :",
+  "options": [
+   "A car moving on a straight high way",
+   "An athlete running on a 100 m long straight runway",
+   "Under no air resistance, a ball dropped from the top of building.",
+   "A bag dropped from an aircraft flying horizontally"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "4.2",
+  "page": 20,
+  "tag": "",
+  "stem": "At t = 0, a particle leaves the origin with a velocity of 5 m/s in the positive y direction. Its acceleration is given by a = (3 i - 2 j) m/s . At the instant the particle reaches its 2 maximum y coordinate how far is the particle from the origin?",
+  "options": [
+   "11 m",
+   "14 m",
+   "17 m",
+   "7 m"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "4.2",
+  "page": 21,
+  "tag": "F-43-2",
+  "stem": "The x components of a spacecraft's initial velocity and acceleration are v = 22 m/s, ox and a = 24 m/s respectively. The corresponding y components are V = 14 m/s, and a = x 2 oy y 12 m/s . At time t = 7s, the magnitude of the spacecraft's final velocity is: 2",
+  "options": [
+   "123 m/s",
+   "214 m/s",
+   "76 m/s",
+   "274 m/s"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "4.2",
+  "page": 22,
+  "tag": "F-40-2",
+  "stem": "At t = 0, a particle leaves the origin with a velocity of 7 i m/s and moves in the xy plane with a constant acceleration of (3i - 2j) m/s . At the instant the x coordinate of the 2 particle is 20 m, what is the speed of the particle?",
+  "options": [
+   "13.6 m/s",
+   "16.2 m/s",
+   "12.5m/s",
+   "14.7m/s"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "4.2",
+  "page": 23,
+  "tag": "F-39-2",
+  "stem": "At t = 0, a particle moving in the xy plane with constant acceleration and has a velocity of v =(5i-3j) m/s at the origin. At t = 3 s, its velocity is given by v = (8i + 2j) m/s. i f The magnitude of the particle acceleration is:",
+  "options": [
+   "2.84 m/s2",
+   "3.24 m/s2",
+   "1.14 m/s2",
+   "1.94 m/s2"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "4.2",
+  "page": 24,
+  "tag": "F-37-2",
+  "stem": "A particle starts from the origin at t = 0 with a velocity of (16i - 12j) m/s and moves in the xy plane with a constant acceleration of a = (3i-6j) m/s . The speed of the particle at t = 2 s is: 2",
+  "options": [
+   "52 m/s",
+   "39 m/s",
+   "46 m/s",
+   "33 m/s"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "4.2",
+  "page": 25,
+  "tag": "F-37-1",
+  "stem": "At t = 0, a particle leaves the origin with a velocity of 5 m is in the positive y direction. Its acceleration is given by a = (5i- 2 j) m/s At the instant the particle reaches its 2 maximum y coordinate how far is the particle from the origin?",
+  "options": [
+   "11m",
+   "14m",
+   "17m",
+   "7m"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "4.3",
+  "page": 17,
+  "tag": "M1-46-2",
+  "stem": "A projectile is launched with an initial velocity of 20 m/s at an angle of 30° above the horizontal. What is the maximum height reached by the projectile?",
+  "options": [
+   "15.5 m",
+   "21.3 m",
+   "11.1m",
+   "5.1m"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "4.3",
+  "page": 18,
+  "tag": "M1-46-2",
+  "stem": "A firefighter, at a distance d = 50 m from a burning building, directs a stream of water from a fire hose at an angle = 30° above the horizontal (as in the Figure). If the initial speed of the water stream is 40 m/s, the height at which the water strike the building is:",
+  "options": [
+   "24.3 m",
+   "18.7m",
+   "5.6m",
+   "31.2 m"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "4.3",
+  "page": 19,
+  "tag": "M1-40-2",
+  "stem": "A motorcycle rider slides off the edge of a cliff. His velocity is horizontal, with a magnitude 9 m/s. Find the motorcycle's distance after 0.5 s it leaves the edge of the cliff.",
+  "options": [
+   "3.3 m",
+   "-1.2 m",
+   "5.6m",
+   "4.7 m"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "4.3",
+  "page": 20,
+  "tag": "M1-42-1",
+  "stem": "A player hits a tennis ball into the air with an initial velocity of 32 m/s at 35° from the vertical. How fast is the ball moving at the highest point in its trajectory if air resistance is negligible?",
+  "options": [
+   "18.4 m/s",
+   "21.8 m/s",
+   "16.2 m/s",
+   "12.6 m/s"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "4.3",
+  "page": 21,
+  "tag": "M1-42-2",
+  "stem": "As a projectile thrown upward moves in its parabolic path, its horizontal velocity component:",
+  "options": [
+   "increase",
+   "decrease",
+   "increase and then decrease",
+   "remain constant"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "4.3",
+  "page": 22,
+  "tag": "M1-42-2",
+  "stem": "A man was trapped on the top of a burning building (building A in the Figure). To avoid death, he decided to run and jump horizontally to a safe building (building B). The safe building was 6.5 m horizontally away and 3 m lower. The minimum initial speed that allows the man to survive and reach the other building safely is:",
+  "options": [
+   "4.9 m/s",
+   "7.1 m/s",
+   "8.3 m/s",
+   "12.6 m/s"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "4.3",
+  "page": 23,
+  "tag": "M1-43-1",
+  "stem": "Two projectiles are launched at 100 m/s, the angle of elevation for the first being 30° and for the second 60°. Which of the following statements is correct?",
+  "options": [
+   "The projectiles do not have the same acceleration while in flight.",
+   "Both projectiles have the same range.",
+   "The first projectile has the lower speed at maximum altitude.",
+   "The second projectile has the lower range."
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "4.3",
+  "page": 24,
+  "tag": "M1-43-1",
+  "stem": "A ball is launched from ground level at 18.0 m/s at an angle of 36° above the horizontal. How far does it go before it is at ground level again?",
+  "options": [
+   "14 m",
+   "31 m",
+   "22 m",
+   "86 m"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "4.3",
+  "page": 25,
+  "tag": "M1-44-1",
+  "stem": "The initial speed of a cannon ball is 0.30 km/s. If the ball is to strike a target that is at a horizontal distance of 3.0 km from the cannon, what is the time of flight for the ball?",
+  "options": [
+   "23.3 s",
+   "18.5s",
+   "10.1s",
+   "8.1s"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "4.3",
+  "page": 26,
+  "tag": "M1-44-1",
+  "stem": "rock is projected from the edge of the top of a building with an initial velocity of 12.2 m/s at an angle of 53° above the horizontal. The rock strikes the ground a horizontal distance of 25 m from the base of the building. Assume that the ground is level and that the side of the building is vertical. How tall is the building ?:",
+  "options": [
+   "15.5m",
+   "18.3m",
+   "23.5m",
+   "8.1s"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "4.3",
+  "page": 27,
+  "tag": "M1-44-1",
+  "stem": "A projectile is thrown upward follow the parabolic path. At what position of the path the velocity and acceleration vectors are perpendicular to each other?",
+  "options": [
+   "no where",
+   "launching point",
+   "while hitting the ground",
+   "at the maximum height"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "4.3",
+  "page": 29,
+  "tag": "M1-45-2",
+  "stem": "Which of the following is NOT an example of accelerated motion:",
+  "options": [
+   "Vertical component of projectile",
+   "None of these examples",
+   "Circular motion",
+   "Horizontal component of projectile"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "4.3",
+  "page": 30,
+  "tag": "M1-45-2",
+  "stem": "A ball is thrown horizontally from the top of a 20 m high hill. It strikes the ground at an angle of 45°. What was its initial horizontal velocity?",
+  "options": [
+   "40.8 m/s",
+   "19.8 m/s",
+   "28.8m/s",
+   "32.8 m/s"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "4.3",
+  "page": 31,
+  "tag": "M1-46-1",
+  "stem": "A projectile is launched horizontally from a cliff with a speed of 20 m/s. If the cliff is 50 m high, how far horizontally will the projectile travel before hitting the ground?",
+  "options": [
+   "112 m",
+   "77.5 m",
+   "63.9 m",
+   "213 m"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "4.3",
+  "page": 32,
+  "tag": "M1-46-1",
+  "stem": "A rifle is aimed horizontally at the center of a large target 100 m away. The bullet deviates from its horizontal path due to its weight. If the time to hit the target is 4 seconds, the magnitude of the velocity of the bullet when it's hit the target is:",
+  "options": [
+   "25.6m/s",
+   "12.4 m/s",
+   "32.8 m/s",
+   "46.5 m/s"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "4.3",
+  "page": 33,
+  "tag": "M1-35-2",
+  "stem": "A rock is projected from the edge of the top of a building with an initial velocity of 12.2 m/s at an angle of 53° above the horizontal. The rock strikes the ground a horizontal distance of 23 m from the base of the building. The height of the building is:",
+  "options": [
+   "24.8 m",
+   "18.5m",
+   "15.7m",
+   "21.5 m"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "4.3",
+  "page": 34,
+  "tag": "M1-36-1",
+  "stem": "A projectile is thrown from the top of a building with an initial velocity of 30 m/s in the horizontal direction. If the top of the building is 30 m above the ground, how fast (speed) will the projectile be moving just before it strikes the ground?",
+  "options": [
+   "35 m/s",
+   "39 m/s",
+   "31 m/s",
+   "43m/s"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "4.3",
+  "page": 35,
+  "tag": "M1-36-1",
+  "stem": "In a projectile motion what would be the launching angle at which the horizontal range is maximum.",
+  "options": [
+   "15°",
+   "30°",
+   "45°",
+   "60°"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "4.3",
+  "page": 37,
+  "tag": "M1-36-2",
+  "stem": "A particle thrown upward moves in its parabolic path. At what point along its path are the velocity and acceleration vectors for the particle perpendicular to each other.",
+  "options": [
+   "the launching point",
+   "the landing point",
+   "the highest point",
+   "no where"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "4.3",
+  "page": 38,
+  "tag": "M1-36-2",
+  "stem": "projectile projected with velocity 30m/s so that the horizontal range is 60 m. (Take g =10 m/s ). The angle of projection is: 2",
+  "options": [
+   "15°",
+   "21°",
+   "32°",
+   "39°"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "4.3",
+  "page": 39,
+  "tag": "M1-38-1",
+  "stem": "Suppose you are driving in an open top car. The car is moving to the right at a constant velocity (as shown in the figure), you point a gun straight upward and fire it. In the absence of air resistance, the bullet will land:",
+  "options": [
+   "in the gun barrel (اﻟﻔﻮﻫﺔ)",
+   "ahead of you",
+   "none of those",
+   "behind you"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "4.3",
+  "page": 40,
+  "tag": "M1-36-2",
+  "stem": "A football player kicks a ball at an angle of 30° with an initial speed of 60 m/s. Assume that the ball travels in a vertical plane, the time at which the ball reaches the highest point is:",
+  "options": [
+   "2.7s",
+   "3.1s",
+   "3.6 s",
+   "4.0 s"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "4.3",
+  "page": 41,
+  "tag": "M1-44-3",
+  "stem": "A skier leaves the ramp of a ski jump with a velocity of 10 m/s, 15° above the horizontal, as in Figure. The slope is inclined at 50°, and air resistance is negligible. The distance from the ramp to where the jumper lands is:",
+  "options": [
+   "34.9 m",
+   "62.3 m",
+   "71.6 m",
+   "43.2 m"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "4.3",
+  "page": 42,
+  "tag": "",
+  "stem": "A ball is thrown with a speed of 5 m/s at an angle of 30° to the horizontal. The maximum height the ball can reach is:",
+  "options": [
+   "0.31 m",
+   "1.5m",
+   "0.80 m",
+   "2.1m"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "4.3",
+  "page": 43,
+  "tag": "",
+  "stem": "Suppose you are running forwards with constant velocity and you wish to throw a ball such that you can catch it as it comes back down. In what direction should you throw the ball relative to you?",
+  "options": [
+   "in the horizontal direction",
+   "at an angle 45° above the horizontal",
+   "straight upwards",
+   "at an angle 30° above the horizontal"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "4.3",
+  "page": 44,
+  "tag": "M1-38-1",
+  "stem": "An archer shoots an arrow horizontally from a top of a tower of height 78.4 m. The arrow hits the ground at a horizontal distance of 100 m from the bottom of the tower. The speed of the arrow just before it hits the ground is:",
+  "options": [
+   "56.0 m/s",
+   "39.6 m/s",
+   "47.4 m/s",
+   "46.5 m/s"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "4.3",
+  "page": 45,
+  "tag": "M1-44-3",
+  "stem": "The airplane, shown in the Figure, is in level flight at an altitude of 0.50 km and a speed of 150 km/h. At what distance d should it release a heavy bomb to hit the target X?",
+  "options": [
+   "307 m",
+   "295 m",
+   "152 m",
+   "421 m"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "4.3",
+  "page": 46,
+  "tag": "M1-45-1",
+  "stem": "The maximum range of a projectile (R ) occurs when it is launched at an angle of max 45.0°, R will be given then by: max",
+  "options": [
+   "2v /g 2 i",
+   "v /2g i 2",
+   "v /g i 2",
+   "v/g i"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "4.3",
+  "page": 47,
+  "tag": "",
+  "stem": "The initial speed of a cannon ball is 0.2 km/s. If the ball is to strike a target that is at a horizontal distance of 3 km from the cannon, the minimum time of flight for the ball is:",
+  "options": [
+   "14.3 s",
+   "15.1s",
+   "16.3 s",
+   "10.3 s"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "4.3",
+  "page": 48,
+  "tag": "F-46-1",
+  "stem": "ignoring air resistance, the horizontal component of projectile's velocity:",
+  "options": [
+   "remain constant.",
+   "is zero.",
+   "continuously increase.",
+   "continuously decrease."
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "4.3",
+  "page": 49,
+  "tag": "F-46-1",
+  "stem": "If the speed of projectile at its maximum height is half its initial speed. The angle of projectile is:",
+  "options": [
+   "15°",
+   "45°",
+   "25°",
+   "60°"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "4.3",
+  "page": 50,
+  "tag": "F-46-1",
+  "stem": "A projectile is fired from ground level with an initial velocity that has a vertical component of 20 m/s and horizontal component of 30 m/s. Then, the distance from launching to landing points is:",
+  "options": [
+   "60.1 m",
+   "40.5m",
+   "122.4 m",
+   "80.9 m"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "4.3",
+  "page": 51,
+  "tag": "F-44-1",
+  "stem": "The magnitude of the velocity of a projectile at its maximum height is equal to:",
+  "options": [
+   "The x component of its initial velocity.",
+   "The y component of its initial velocity.",
+   "Its initial velocity.",
+   "Zero"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "4.3",
+  "page": 52,
+  "tag": "F-44-1",
+  "stem": "A rescue plane travelling horizontally at 40 m/s dropped a package which landed on the ground 200 m in front of the point of release. What is the height of the plane from the point of release to the ground?",
+  "options": [
+   "122.5m",
+   "200.6 m",
+   "50.5 m",
+   "12.6 m"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "4.3",
+  "page": 53,
+  "tag": "F-43-2",
+  "stem": "A football player kicks a ball at an angle = 40° above the horizontal axis. If the initial speed of the ball is 22 m/s, the maximum height that the ball reach is:",
+  "options": [
+   "25 m",
+   "20 m",
+   "10 m",
+   "15 m"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "4.3",
+  "page": 54,
+  "tag": "F-40-2",
+  "stem": "An astronaut on a strange planet finds that he can jump a maximum horizontal distance of 15 m. If his initial speed is 3 m/s, what is the free-fall acceleration on the planet in m/s ? 2",
+  "options": [
+   "3.3",
+   "2.4",
+   "4.3",
+   "0.6"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "4.3",
+  "page": 55,
+  "tag": "F-40-1",
+  "stem": "A plane is traveling horizontally at 30 m/s and 100 m above the ground. If the plane drops a package, where does the package strike the ground relative to the point at which it is released?",
+  "options": [
+   "196.5 m",
+   "135.5 m",
+   "180.8 m",
+   "311.2 m 100 m"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "4.3",
+  "page": 56,
+  "tag": "F-39-2",
+  "stem": "Two projectiles are launched at 100 m/s, the angle of elevation for the first being 20°and for the second 70°. Which of the following statements is correct?",
+  "options": [
+   "The projectiles do not have the same acceleration while in flight.",
+   "The first projectile has the lower speed at maximum altitude.",
+   "Both projectiles have the same range.",
+   "The first projectile has the lower range."
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "4.3",
+  "page": 57,
+  "tag": "F-37-2",
+  "stem": "A rock is projected from the edge of the top of a building with an initial velocity of 12.2 m/s at an angle of 53° above the horizontal. The rock strikes the ground a horizontal distance of 25 m from the base of the building. The height of the building is:",
+  "options": [
+   "18.9 m",
+   "25.3 m",
+   "29.6 m",
+   "23.6 m"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "4.3",
+  "page": 58,
+  "tag": "F-37-1",
+  "stem": "The initial speed of a cannon ball is 0.2 km/s. If the ball is to strike a target that is at a horizontal distance of 2.5 km from the cannon, the minimum time of flight for the ball is:",
+  "options": [
+   "14.3 s",
+   "15.1s",
+   "16.3 s",
+   "13.2 s"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "4.4",
+  "page": 8,
+  "tag": "M1-46-2",
+  "stem": "A race car moving with a constant speed of 60 m/s completes one lap around a circular track in 50 s. What is the magnitude of the acceleration of the race car in m/s ? 2",
+  "options": [
+   "7.5",
+   "2.5",
+   "3.4",
+   "5.4"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "4.4",
+  "page": 9,
+  "tag": "M1-40-2",
+  "stem": "A jet is flying at 134.1 m/s and then makes a turn along a circular path. What is the radius of the circle to produce a centripetal acceleration of 1g (m/s )? 2",
+  "options": [
+   "1.8 km",
+   "0.55 km",
+   "9.8 km",
+   "13.7 km"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "4.4",
+  "page": 10,
+  "tag": "M1-40-2",
+  "stem": "If an object travels at a constant speed in a circular path, the acceleration of the object:",
+  "options": [
+   "Increases by decreasing the radius of the circle.",
+   "In the same direction as the velocity of the object.",
+   "Decreases by decreasing the radius of the circle.",
+   "Zero."
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "4.4",
+  "page": 11,
+  "tag": "M1-42-1",
+  "stem": "A particle moves in a circular path of radius r with speed v. It then increases its speed to 2v while traveling along the same circular path. By what factor has the period (T: time for one revolution) of the particle changed?",
+  "options": [
+   "5",
+   "0.25",
+   "2",
+   "0.5"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "4.4",
+  "page": 12,
+  "tag": "M1-42-1",
+  "stem": "If a satellite moves with constant speed in a perfectly circular orbit around the earth, what is the direction of the acceleration of the satellite?",
+  "options": [
+   "in the forward direction",
+   "in the backward direction",
+   "outward away from the earth",
+   "inward toward the earth"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "4.4",
+  "page": 13,
+  "tag": "M1-43-1",
+  "stem": "An object moving at a constant speed requires 6.0 sec to go once around a circle with a diameter of 4.0 m. What is the magnitude of the centripetal acceleration of the particle during this time?",
+  "options": [
+   "2.2 m/s2",
+   "3.3 m/s2",
+   "3.9 m/s2",
+   "4.4 m/s2"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "4.4",
+  "page": 14,
+  "tag": "M1-43-1",
+  "stem": "A car travels around an oval racetrack at constant speed. The car is accelerating:",
+  "options": [
+   "at all points except B and D",
+   "at all points except A and C",
+   "everywere",
+   "nowere"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "4.4",
+  "page": 16,
+  "tag": "M1-45-2",
+  "stem": "A particle moves along a path with constant magnitude and changes in direction of the vector velocity. In which of the following cases are its acceleration and velocity vectors perpendicular everywhere along the path?",
+  "options": [
+   "the path is a parabola",
+   "the path is straight",
+   "the path is circular",
+   "never"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "4.4",
+  "page": 17,
+  "tag": "M1-46-1",
+  "stem": "A particle moves at a constant speed in a circular path with a radius of 2.06 cm. If the particle makes four revolutions each second, what is the magnitude of its acceleration in m/s ? 2",
+  "options": [
+   "20",
+   "18",
+   "13",
+   "14"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "4.4",
+  "page": 18,
+  "tag": "M1-36-1",
+  "stem": "The false statement in case of a uniform circular motion is",
+  "options": [
+   "The velocity is changing",
+   "The acceleration is constant",
+   "Velocity vector and acceleration vector are perpendicular",
+   "Acceleration is radial or centripetal"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "4.4",
+  "page": 19,
+  "tag": "M1-36-2",
+  "stem": "The example, where the velocity is changing while the speed remains constant is",
+  "options": [
+   "uniform motion in straight line",
+   "it is impossible",
+   "projectile motion",
+   "uniform circular motion"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "4.4",
+  "page": 20,
+  "tag": "M1-36-2",
+  "stem": "A particle moves in a circular path of radius r with speed v. it then increases its speed to 3v while travelling along the same circular path. The centripetal acceleration of the particle has changed by a factor of",
+  "options": [
+   "0.25",
+   "0.5",
+   "2",
+   "9"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "4.4",
+  "page": 22,
+  "tag": "F-44-1",
+  "stem": "A satellite moving in a circular orbit 2000 km above earth. The earth radius is 6.4x10 m and the orbital speed of the satellite is 611 m/s. The centripetal acceleration of the satellite in m/s is: 6 2",
+  "options": [
+   "0.044",
+   "0.2",
+   "0.06",
+   "7.3"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "4.5",
+  "page": 5,
+  "tag": "M1-45-1",
+  "stem": "The tangential acceleration is affected by changes in:",
+  "options": [
+   "direction",
+   "distance",
+   "timc",
+   "specd"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "4.5",
+  "page": 6,
+  "tag": "M1-46-2",
+  "stem": "The speed of a particle moving in a circle 2 m in radius increases at the constant rate of 4.4 m/s .At an instant when the magnitude of the total acceleration is 6 m/s , what is the speed of the particle? 2 2",
+  "options": [
+   "1.4 m/s",
+   "4.2 m/s",
+   "2.9 m/s",
+   "3.8 m/s"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "4.5",
+  "page": 7,
+  "tag": "M1-42-1",
+  "stem": "A car moves at a constant acceleration of 0.6 m/s parallel to a roadway. The car passes over a rise in the roadway, the top of the rise is shaped like a circle of radius 20 m. At the moment the car is at the top of the rise its speed is 4 m/s, the magnitude of the total acceleration in m/s is: 2 2",
+  "options": [
+   "2",
+   "1",
+   "4",
+   "5"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "4.5",
+  "page": 9,
+  "tag": "M1-43-1",
+  "stem": "A particle moves along a circular path having a radius of 2.0 m. At an instant when the speed of the particle is equal to 3.0 m/s and changing at the rate of 5.0 m/s , what is the magnitude of the total acceleration of the particle in m/s ? 2 2",
+  "options": [
+   "9.5",
+   "6.0",
+   "5.4",
+   "6.7"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "4.5",
+  "page": 11,
+  "tag": "M1-44-1",
+  "stem": "A particle is moving in a circle with 2.0 m in radius. If the tangential acceleration is 4.4 m/s and the total acceleration is 6.0 m/s , then the speed of the particle is: 2 2",
+  "options": [
+   "6.2 m/s",
+   "1.1m/s",
+   "2.9 m/s",
+   "3.5m/s"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "4.5",
+  "page": 12,
+  "tag": "M1-44-3",
+  "stem": "A car is moving in a horizontally circular path of radius equal to 25 m. If the car has a tangential acceleration of 2 m/s , and its velocity at this moment is 10 m/s then its total acceleration in m/s is: 2 2",
+  "options": [
+   "3.4",
+   "5.4",
+   "4.5",
+   "2.5"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "4.5",
+  "page": 13,
+  "tag": "M1-38-1",
+  "stem": "A particle is moving clockwise in a circle of radius 2.5 m with acceleration a= 10 m/s (see the figure). The speed of the particle and its tangential acceleration respectively are: 2",
+  "options": [
+   "4.7 m/s, 5 m/s2",
+   "6.6 m/s, 10 m/s2",
+   "4.7 m/s, 3.4 m/s2",
+   "5.7 m/s, 8.7 m/s2"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "5.1",
+  "page": 14,
+  "tag": "M2-37-2",
+  "stem": "A thrown stone hits a window, but does not break it. Instead, it reverses its direction and ends up on the ground below the window. In this case:",
+  "options": [
+   "The force of the stone on the glass > the force of the glass on the stone.",
+   "The force of the stone on the glass = the force of the glass on the stone.",
+   "The force of the stone on the glass < the force of the glass on the stone.",
+   "The force of the stone on the glass ≤ the force of the glass on the stone."
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "5.1",
+  "page": 15,
+  "tag": "M2-35-1",
+  "stem": "An object rests upon an inclined plane. If the angle of incline is increased, then the normal force",
+  "options": [
+   "increases",
+   "decreases",
+   "remains constant",
+   "equals weight"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "5.1",
+  "page": 16,
+  "tag": "M2-46-2",
+  "stem": "A student is pushing a book with a force F against a vertical wall. If the book mass is m, the magnitude of the normal force from the wall on the book is:",
+  "options": [
+   "F",
+   "F + mg",
+   "F - mg",
+   "mgt"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "5.1",
+  "page": 17,
+  "tag": "M2-36-1",
+  "stem": "According to the law of inertia, if the net force acting on a moving object is zero, the object will:",
+  "options": [
+   "continue moving with constant velocity",
+   "change the direction of its motion",
+   "accelerate uniformly",
+   "slow down and stop"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "5.1",
+  "page": 18,
+  "tag": "M2-46-1",
+  "stem": "What happens to an object at rest according to Newton's First Law?",
+  "options": [
+   "It remains at rest unless acted upon by an external force.",
+   "It starts moving on its own after some time.",
+   "It accelerates in the absence of force.",
+   "It moves with constant speed."
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "5.1",
+  "page": 19,
+  "tag": "M2-45-2",
+  "stem": "The apparent weight of a fish in an elevator is greatest when the elevator:",
+  "options": [
+   "moves upward at constant velocity",
+   "moves downward at constant velocity",
+   "accelerates downward",
+   "accelerates upward"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "5.1",
+  "page": 20,
+  "tag": "M2-45-2",
+  "stem": "If the only forces acting on a 2 kg mass are F = (3i-8j) N and F2 = (5i+3j) N, what is the magnitude of the acceleration of the particle in m/s ? 2",
+  "options": [
+   "4.7",
+   "6.3",
+   "8.2",
+   "7.7"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "5.1",
+  "page": 21,
+  "tag": "M2-40-2",
+  "stem": "Which of the following statements is most correct ?",
+  "options": [
+   "It is possible for an object to have motion in the absence of forces on the object.",
+   "It is possible to have forces on an object in the absence of motion of the object.",
+   "Neither A nor B is correct.",
+   "Both A and B are correct."
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "5.1",
+  "page": 22,
+  "tag": "M2-41-1",
+  "stem": "The forces F1 and F2 act on a 5.00 kg object in fig F1 = 20N, F2 = 15N find the acceleration and direction:",
+  "options": [
+   "30.4m/s , 25 3 2 °",
+   "6.1m/s , 25.3 2 O",
+   "30.4m/s , 64.7 2 °",
+   "None SEC 5.1 - 5.6"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "5.1",
+  "page": 23,
+  "tag": "M2-45-1",
+  "stem": "A student whose weight is 600 N is standing on the ground. The force the ground exerts on him is:",
+  "options": [
+   "More than 600 N",
+   "Less than 600 N",
+   "Equal to 600 N",
+   "None of these SEC 5.1 - 5.6"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "5.1",
+  "page": 24,
+  "tag": "M2-45-1",
+  "stem": "As shown in the figure, two forces act on an 8 kg mass. If F1 = 18 N and F2 = 12 N, the acceleration magnitude of the mass is:",
+  "options": [
+   "13.04 m/s2",
+   "26.15 m/s2",
+   "3.26 m/s2",
+   "6.52 m/s2 SEC 5.1 - 5.6"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "5.1",
+  "page": 25,
+  "tag": "",
+  "stem": "A race car travels 40 m/s around a banked (45° with the horizontal) circular (radius = 0.20 km) track. The magnitude of the resultant force on the 60 kg driver is:",
+  "options": [
+   "680 N",
+   "640 N",
+   "420 N",
+   "480 N SEC 5.1 - 5.6"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "5.1",
+  "page": 26,
+  "tag": "",
+  "stem": "A pilot of mass 75 kg flying in a vertical circle is weightless at the top of the circle. If his speed at the top of the circle is 60 m/s, the radius of the circle is:",
+  "options": [
+   "218.1m",
+   "255.1m",
+   "367.3 m",
+   "394.2 m SEC 5.1 - 5.6"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "5.1",
+  "page": 27,
+  "tag": "",
+  "stem": "A 1.5 kg has a velocity of 5j m/s at t = 0, It is accelerated at a constant rate for five seconds after which it has a velocity of (6i + 12j) m/s. What is the magnitude of the resultant force acting on the object during this time interval?",
+  "options": [
+   "2.77 N",
+   "4.61 N",
+   "1.92 N",
+   "5.35 N SEC 5.1 - 5.6"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "5.1",
+  "page": 28,
+  "tag": "M2-41-1",
+  "stem": "you push an object, initially at rest, across a frictionless floor with constant force for time interval t, resulting in a final speed of v for the object. You repeat the experiment, but with a force that is twice as large. What time interval in now required to reach the same final speed v?",
+  "options": [
+   "4t",
+   "2t",
+   "t/2",
+   "None SEC 5.1 - 5.6"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "5.1",
+  "page": 29,
+  "tag": "",
+  "stem": "Suppose a truck loaded with sand accelerates along a highway. If the driving force on the truck remains constant, what happens to the truck's acceleration if its trailer leaks sand at a constant rate through a hole in its bottom?",
+  "options": [
+   "remains constant",
+   "increases",
+   "decreases",
+   "depends on friction SEC 5.1 - 5.6"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "5.1",
+  "page": 30,
+  "tag": "",
+  "stem": "......... measures an object's tendency to resist changing its motion.",
+  "options": [
+   "air resistance",
+   "gravity",
+   "reference motion",
+   "inertia SEC 5.1 - 5.6"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "5.1",
+  "page": 31,
+  "tag": "F-46-1",
+  "stem": "In Newton's third law, the action and the reaction:",
+  "options": [
+   "Have the same direction and act on the same body.",
+   "Have opposite directions and act on two different bodies.",
+   "Have opposite directions and act on the same body.",
+   "Have the same direction and act on two different bodies. SEC 5.1 - 5.6"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "5.1",
+  "page": 32,
+  "tag": "F-45-1",
+  "stem": "block of mass m rests on the floor of an elevator that is moving upward at constant speed. What is the relationship between the force due to gravity and the normal force on the block?",
+  "options": [
+   "N > mg",
+   "N = mg",
+   "N< mg",
+   "N= 0 SEC 5.1 - 5.6"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "5.1",
+  "page": 33,
+  "tag": "F-45-1",
+  "stem": "A 3 kg object is moving in a plane, with its x and y coordinates given by x = 5t - 1 and y = 3t + 2, where x and y are in meters and t is in seconds. Find the magnitude of the net force acting on this object at t = 2 s: 2 3",
+  "options": [
+   "105 N",
+   "108 N",
+   "116 N",
+   "112 N SEC 5.1 - 5.6"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "5.1",
+  "page": 34,
+  "tag": "F-44-1",
+  "stem": "A 3 kg object undergoes an acceleration given by a = 1.86i + 5j m/s Find the resultant 2 magnitude of the force:",
+  "options": [
+   "zero",
+   "7.5N",
+   "22 N",
+   "16 N SEC 5.1 - 5.6"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "5.1",
+  "page": 35,
+  "tag": "F-44-1",
+  "stem": "If an object moves with a varying velocity, this phenomenon is correlated to Newton's .... Law:",
+  "options": [
+   "first",
+   "second",
+   "third",
+   "none SEC 5.1 - 5.6"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "5.1",
+  "page": 36,
+  "tag": "F-37-2",
+  "stem": "An object moving at a constant velocity must:",
+  "options": [
+   "have not any force of gravity on it",
+   "have a net force on it.",
+   "have zero net force on it",
+   "None SEC 5.1 - 5.6"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "5.1",
+  "page": 37,
+  "tag": "F-37-2",
+  "stem": "A net force F acts on a mass m and produces an acceleration a. The acceleration results if a net force 5 F acts on mass 6 m is:",
+  "options": [
+   "30a",
+   "0.83a",
+   "6a",
+   "5a SEC 5.1 - 5.6"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "5.1",
+  "page": 38,
+  "tag": "F-44-1",
+  "stem": "A 3 kg object is moving in a plane, with its x and y coordinates given by x = 5t - 1 and y = 3t + 2, where x and y are in meters and t is in seconds. Find the magnitude of the net force acting on this object at t = 3 s: 2 3",
+  "options": [
+   "105 N",
+   "108 N",
+   "165 N",
+   "112 N SEC 5.1 - 5.6"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "5.7",
+  "page": 16,
+  "tag": "M2-37-2",
+  "stem": "In the figure, if F = 8 N and M = 1kg, and the pulley and all surfaces are frictionless. The tension in the connecting string is:",
+  "options": [
+   "4.1 N",
+   "3.5 N",
+   "3.8 N",
+   "3.1N SEC 5.7"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "5.7",
+  "page": 17,
+  "tag": "M2-37-2",
+  "stem": "block M is connected by two strings as shown in the figure. If M = 2 kg, the tension in string 1 is:",
+  "options": [
+   "34 N",
+   "3.5 N",
+   "11 N",
+   "3.1N SEC 5.7"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "5.7",
+  "page": 18,
+  "tag": "M2-35-1",
+  "stem": "Two masses connected through the Atwood machine system (as shown in the figure) have an acceleration 1/3 g, where g is the earth gravitational acceleration. The relation exists between the two masses is:",
+  "options": [
+   "m1=m2",
+   "m1= 4m2",
+   "m1=0.5m2",
+   "m1=2m2 SEC 5.7"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "5.7",
+  "page": 19,
+  "tag": "M2-46-2",
+  "stem": "A 25 kg box is pushed across a frictionless horizontal floor with a force of 20 N, directed 20° below the horizontal. The acceleration of the box in m/s is: 2",
+  "options": [
+   "0.95",
+   "0.2",
+   "0.75",
+   "1.7 SEC 5.7"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "5.7",
+  "page": 20,
+  "tag": "M2-46-2",
+  "stem": "A truck is pulling a 3000 kg cargo by a cable as shown in the figure. If the cable is rated for a maximum tension of 1500 N, what is the maximum acceleration before the cable breaks in m/s (ignore the friction forces)? 2",
+  "options": [
+   "0.5",
+   "2",
+   "1500",
+   "4.5x106 SEC 5.7"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "5.7",
+  "page": 21,
+  "tag": "M2-46-2",
+  "stem": "A system of two masses is shown in the figure. What is the acceleration of the system (m1 = 3 kg, m2 =6 kg, angle = 30° in m/s (ignore friction forces)? 2",
+  "options": [
+   "9.8",
+   "2.4",
+   "5.7",
+   "0 SEC 5.7"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "5.7",
+  "page": 22,
+  "tag": "M2-36-1",
+  "stem": "In the Atwood machine shown in the figure m1=2.0 kg and m2= 4.0 kg. If we ignore friction and the mass of the pulley and string, the tension in the string is:",
+  "options": [
+   "20.5 N",
+   "40.7 N",
+   "30.6 N",
+   "26.7 N SEC 5.7"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "5.7",
+  "page": 23,
+  "tag": "M2-40-2",
+  "stem": "F = 4 Nand m = 2 kg, what is the magnitude of the acceleration in m/s for the block shown where the surface is frictionless 2",
+  "options": [
+   "5.3",
+   "4.4",
+   "3.5",
+   "6.2 SEC 5.7"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "5.7",
+  "page": 24,
+  "tag": "M2-40-2",
+  "stem": "a = 40°, B = 60°, and m = 4 kg, determine the tension in string 1.",
+  "options": [
+   "15 N",
+   "22 N",
+   "17 N",
+   "20 N SEC 5.7"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "5.7",
+  "page": 25,
+  "tag": "M2-40-2",
+  "stem": "A 3 kg block slides on a frictionless 20° inclined plane. A force of 16 N acting parallel to the incline and up the incline is applied to the block. What is the acceleration of the block in m/s ? 2",
+  "options": [
+   "2 down the incline",
+   "3.9 up the incline",
+   "2 up the incline",
+   "3.92 down the incline SEC 5.7"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "5.7",
+  "page": 26,
+  "tag": "M2-46-1",
+  "stem": "1500 kg car is sliding down a frictionless incline with a 30° slope. Simultaneously, a force of 250 N pulls the car upward at an angle of 20° above the inclined surface. The car starts from rest. Calculate the distance the car travels along the incline after 12 seconds.",
+  "options": [
+   "341.3 m",
+   "285.6m",
+   "405.5 m",
+   "0.58 m SEC 5.7"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "5.7",
+  "page": 27,
+  "tag": "M2-45-2",
+  "stem": "The Figure shows a box of mass m2 = 1.0 kg on a frictionless plane inclined at angle = 30° It is connected by a cord of negligible mass to a box of mass m1 = 3.0 kg on a horizontal frictionless surface. The pulley is frictionless and massless. If the magnitude of horizontal force is 2.3 N, what is the tension T in the connecting cord?",
+  "options": [
+   "1.8 N",
+   "3.1 N",
+   "4.3 N",
+   "7.9 N SEC 5.7"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "5.7",
+  "page": 28,
+  "tag": "M2-36-1",
+  "stem": "Two bodies, of masses m1 = 6 kg and m2 = 12 kg, are attached through a massless string (stretched over a massless pulley; see figure). All surfaces are frictionless. The tension in the string is:",
+  "options": [
+   "70 N",
+   "100 N",
+   "57N",
+   "7.9 N SEC 5.7"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "5.7",
+  "page": 29,
+  "tag": "M2-36-2",
+  "stem": "Assuming that all surfaces are frictionless, if F = 10 N and M = 2 kg, the tension in the connecting string would be",
+  "options": [
+   "16 N",
+   "30 N",
+   "10 N",
+   "20 N SEC 5.7"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "5.7",
+  "page": 30,
+  "tag": "M2-40-2",
+  "stem": "passenger of mass m 72.2 kg stands stationary on a platform scale in an elevator box as in Fig. What does the scale read in m/s if the elevator accelerates upward at 3.20 m/s and downward at 3.20 m/s ? 2 2 2",
+  "options": [
+   "9.8, -9.8",
+   "939, - 939",
+   "939, 477",
+   "none are true SEC 5.7"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "5.7",
+  "page": 31,
+  "tag": "M2-41-1",
+  "stem": "two object of mass 2kg and 5kg are connected by a string which passes over a small smooth pulley the tension in the string will be?",
+  "options": [
+   "28N",
+   "11N",
+   "14N",
+   "none are true SEC 5.7"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "5.7",
+  "page": 32,
+  "tag": "M2-45-1",
+  "stem": "An elevator has a mass of 1200 kg. It accelerates downward at 4 m/s . The force T 2 exerted by the cable on the elevator is:",
+  "options": [
+   "16500 N",
+   "6960 N",
+   "4140 N",
+   "1740 N SEC 5.7"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "5.7",
+  "page": 33,
+  "tag": "",
+  "stem": "In the figure, the pulley and all surfaces are frictionless. If M = 2.2 kg, the tension in the connecting string is:",
+  "options": [
+   "28N",
+   "11N",
+   "14N",
+   "none are true SEC 5.7"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "5.7",
+  "page": 34,
+  "tag": "F-37-1",
+  "stem": "Two blocks are connected by a string and pulley as shown. Assuming that the string and pulley are massless, the magnitude of the acceleration of each block",
+  "options": [
+   "0.049 m/s2",
+   "0.020 m/s2",
+   "0.98 m/s2",
+   "0.0098 m/s2 SEC 5.7"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "5.7",
+  "page": 35,
+  "tag": "F-44-1",
+  "stem": "5 kg object placed on a frictionless, horizontal table is connected to a string that passes over a pulley and then is fastened to a hanging 9 kg object, as in the Figure. The acceleration of the two objects in m/s is:",
+  "options": [
+   "1.30",
+   "6.3",
+   "5.4",
+   "3.6 SEC 5.7"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "5.7",
+  "page": 36,
+  "tag": "F-40-1",
+  "stem": "An object of mass m = 3 kg moves along a frictionless inclined plane (Angle=30°) under the influence of a force F = 10 N as shown in figure. The acceleration of the mass is:",
+  "options": [
+   "0.1 m/s2",
+   "0.5 m/s2",
+   "1 m/s2",
+   "1.3 m/s2 SEC 5.7"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "5.7",
+  "page": 37,
+  "tag": "F-40-1",
+  "stem": "You are standing on a scale in an elevator that is accelerating downward at a constant rate of 1m/s Your mass is 100kg. You look at the scale to determine your weight, it reads: 2",
+  "options": [
+   "680 N",
+   "880 N",
+   "980 N",
+   "1080 N SEC 5.7"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "5.7",
+  "page": 38,
+  "tag": "F-39-2",
+  "stem": "A block of weight 49 N is pulled up on a smooth incline of angle 25o with a force of 40 N that makes 30° with the incline. What is the acceleration of the block?",
+  "options": [
+   "3.72 m/s2",
+   "21.74 m/s2",
+   "11.19 m/s2",
+   "2.79 m/s2 SEC 5.7"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "5.7",
+  "page": 39,
+  "tag": "F-39-2",
+  "stem": "A 10-kg sign is held by two ropes as shown in the figure. The tension on rope A is:",
+  "options": [
+   "65.4 N",
+   "73.7N",
+   "77.3 N",
+   "87.9 N SEC 5.7"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "5.7",
+  "page": 40,
+  "tag": "F-39-2",
+  "stem": "The horizontal surface on which the block slides is frictionless. If F = 20 N and M = 5 kg, the magnitude of the resulting acceleration of the block is:",
+  "options": [
+   "3.2m/s2",
+   "6.2 m/s2",
+   "5.3 m/s2",
+   "7.5m/s2 SEC 5.7"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "5.7",
+  "page": 41,
+  "tag": "M2-38-1",
+  "stem": "In the figure, if F = 30 N and M = 1.5 kg, the tension in the string connecting M and 2M is: (Assuming that all surfaces are frictionless)",
+  "options": [
+   "23.1N",
+   "19.8 N",
+   "16.5 N",
+   "27.1N SEC 5.7"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "5.7",
+  "page": 42,
+  "tag": "M2-38-1",
+  "stem": "As shown in the figure, a block slides down a frictionless plane having an inclination of 0 = 20\". If the block starts from rest at the top and the length of the incline is 2 m, the acceleration of the block when it reaches the bottom of the incline is:",
+  "options": [
+   "3.35 m/s2",
+   "4.14 m/s2",
+   "5.43 m/s2",
+   "1.23 m/s2 SEC 5.7"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "5.8",
+  "page": 12,
+  "tag": "M2-37-2",
+  "stem": "A 4 kg block slides down a 35° incline at a constant speed when a 16 N force is applied acting up and parallel to the incline. The coefficient of kinetic friction between the block and the surface of the incline is:",
+  "options": [
+   "0.25",
+   "0.30",
+   "none are true",
+   "0.20 K S U"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "5.8",
+  "page": 13,
+  "tag": "M2-37-2",
+  "stem": "The frictional force of the floor on a large suitcase is least when the suitcase is:",
+  "options": [
+   "Pushed by a force parallel to the floor.",
+   "Pulled by a force directed at an angle above the floor.",
+   "none",
+   "Dragged by a force parallel to the floor. K S U"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "5.8",
+  "page": 14,
+  "tag": "M2-37-2",
+  "stem": "A block is pushed across a horizontal surface by the force shown in the figure. If the coefficient of kinetic friction between the block and the surface is 0.3, F = 20 N, 0= 30°, and M= 3 kg, the magnitude of the acceleration of the block in m/s2 is:",
+  "options": [
+   "2.8",
+   "5.4",
+   "1.8",
+   "2.3 K S U"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "5.8",
+  "page": 15,
+  "tag": "M2-35-1",
+  "stem": "A box slides down an inclined plane that makes an angle of 30° with the horizontal. If the coefficient of kinetic friction is 0.22, the acceleration of the box in m/s2 is :",
+  "options": [
+   "15.5",
+   "3.1",
+   "0.22",
+   "4.7 K S U"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "5.8",
+  "page": 16,
+  "tag": "M2-35-1",
+  "stem": "2 kg block slides on a rough horizontal surface. A force (P=6 N) is applied to the block as shown in the figure. If the magnitude of the block's acceleration is 1.2 m/s2, the coefficient of kinetic friction between the block and the surface is:",
+  "options": [
+   "0.12",
+   "0.42",
+   "0.51",
+   "4.7 K S U"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "5.8",
+  "page": 17,
+  "tag": "M2-46-2",
+  "stem": "A car is sliding down through incline road 30° above the horizontal with constant speed, the coefficient of kinetic friction of the road is:",
+  "options": [
+   "5",
+   "0.86",
+   "0.58",
+   "0.35 K S U"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "5.8",
+  "page": 18,
+  "tag": "M2-46-2",
+  "stem": "car has a weight of 10 kN traveling up through incline road 30° above the horizontal, the coefficient of friction force of the road is uk = 0.2, how much force the car need to maintain its constant speed:",
+  "options": [
+   "13.7 kN",
+   "7 kN",
+   "5 kN",
+   "6.7 kN K S U"
+  ],
+  "ans": 2
+ },
+ {
+  "sec": "5.8",
+  "page": 19,
+  "tag": "M2-41-1",
+  "stem": "a block weighing 80N rests on a plane inclined at 30° to the horizontal. The coefficients of static and kinetic friction are 0.2 and 0.1 respectively. What is the minimum magnitude of the force F parallel to the plane that will prevent the block from slipping?",
+  "options": [
+   "50 N",
+   "26 N",
+   "5 N",
+   "34 N K S U"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "5.8",
+  "page": 20,
+  "tag": "M2-38-1",
+  "stem": "A 2 kg block slides on a rough horizontal surface. A force (P = 7N) is applied tot the block as shown in the figure. If the magnitude of the block's acceleration is 1.2 m/s , the magnitude of the force of friction acting on the block is: 2",
+  "options": [
+   "6.2 N",
+   "1.4 N",
+   "2.8 N",
+   "3.7N SEC 5.8"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "5.8",
+  "page": 21,
+  "tag": "M2-36-1",
+  "stem": "Rank the magnitude of the frictional force of the surface (from largest to smallest) in the following 3 situations: masses of all blocks are the same .",
+  "options": [
+   "3,2,1",
+   "1,3,2",
+   "1,2,3",
+   "all equal 10 N 10 N 10N K S U"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "5.8",
+  "page": 22,
+  "tag": "M2-40-2",
+  "stem": "The block shown is pulled across the horizontal surface at a constant speed by the force shown. If M = 5 kg, F = 14 N and Angle = 35°, what is coefficient of kinetic friction between the block and the horizontal surface.",
+  "options": [
+   "0.44",
+   "0.38",
+   "0.28",
+   "0.33 K S U"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "5.8",
+  "page": 23,
+  "tag": "M2-46-1",
+  "stem": "Two blocks connected by a rope of negligible mass are being dragged by a horizontal force F as shown in the figure. Suppose that F =60 N, m1 =10 kg, m2 =20 kg, and the coefficient of kinetic friction between each block and the surface is 0.100. The tension T on the rope is:",
+  "options": [
+   "20.0 N",
+   "59.0 N",
+   "40.4 N",
+   "10.2 N K S U"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "5.8",
+  "page": 24,
+  "tag": "M2-46-1",
+  "stem": "A 10 kg hanging weight is connected by a string over a pulley to a 4 kg block that is sliding on a flat table as shown in the figure. If the coefficient of kinetic friction is 0.200, find the tension in the string. Disregard any pulley mass or friction in the pulley.",
+  "options": [
+   "25.7N",
+   "72.3 N",
+   "90.2 N",
+   "33.6 N K S U"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "5.8",
+  "page": 25,
+  "tag": "M2-45-2",
+  "stem": "When you drag a box along the floor by a force that is parallel to the floor, the magnitude of the force of friction:",
+  "options": [
+   "increases when the velocity increases",
+   "decreases when the force parallel to the floor increases",
+   "is independent of velocity or acceleration",
+   "is proportional to the acceleration K S U"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "5.8",
+  "page": 26,
+  "tag": "M2-41-1",
+  "stem": "a block of mass 10 kg lies on a horizontal table = The block is at rest. The only forces acting on the block are the force due to gravity and the normal force from the table what is the magnitude of friction force?",
+  "options": [
+   "98",
+   "10",
+   "50",
+   "0 K S U"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "5.8",
+  "page": 27,
+  "tag": "M2-45-1",
+  "stem": "A 4 kg block, as in the figure, starts from rest at the top of a rough incline (Angle= 36°). If the frictional force acting on the block is 10 N, the coefficient of kinetic friction between the block and the plane is:",
+  "options": [
+   "0.315",
+   "0.945",
+   "0.158",
+   "0.631 K S U"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "5.8",
+  "page": 28,
+  "tag": "M2-45-1",
+  "stem": "When the three blocks, as in Figure, are released from rest, they accelerate with a magnitude of 0.5 m/s2. Block 1 has mass M, block 2 has 2M, and block 3 has 3M. What is the coefficient of kinetic friction between block 2 and the table?",
+  "options": [
+   "0.18",
+   "0.37",
+   "0.25",
+   "0.84 K S U"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "5.8",
+  "page": 29,
+  "tag": "",
+  "stem": "A 12 kg box rests on a horizontal surface and a boy pulls it with a force makes 30 ° below the horizontal. If the coefficient of static friction is 0.4, the minimum magnitude of the force needed to start the box moving is:",
+  "options": [
+   "83 N",
+   "18 N",
+   "71 N",
+   "47 N K S U"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "5.8",
+  "page": 30,
+  "tag": "F-46-1",
+  "stem": "A 5 kg block is left at rest on the top of a rough incline surface with angle = 30°. If the block slides down with an acceleration of 2 m/s2 , the frictional force acting on the block is:",
+  "options": [
+   "5.4 N",
+   "17.6 N",
+   "14.5 N",
+   "9.4 N K S U"
+  ],
+  "ans": 1
+ },
+ {
+  "sec": "5.8",
+  "page": 31,
+  "tag": "F-45-1",
+  "stem": "shown in Figure, a force of 400 N pushes a 25 kg box. Starting from rest, the box achieves a velocity of 2 m/s in a time of 4 s. The coefficient of kinetic friction between box and floor is:",
+  "options": [
+   "0.22",
+   "0.36",
+   "0.52",
+   "0.44 K S U"
+  ],
+  "ans": 3
+ },
+ {
+  "sec": "5.8",
+  "page": 32,
+  "tag": "F-45-1",
+  "stem": "200 N box is to be pulled up a 30 \"incline at constant speed. How large a force parallel to the incline is needed if coefficient of kinetic friction is 0.2 ?",
+  "options": [
+   "82.2 N",
+   "118.5 N",
+   "134.6 N",
+   "100.8 N K S U"
+  ],
+  "ans": 0
+ },
+ {
+  "sec": "5.8",
+  "page": 33,
+  "tag": "F-44-1",
+  "stem": "A box is pushed up an inclined plane at (angle=30°) with an initial speed of (4.9 m/s) then it was released to move freely. If the kinetic friction coefficient is (0.13). The distance it will cover before it stops is:",
+  "options": [
+   "2m",
+   "5m",
+   "4.5 m",
+   "3.9 m K S U"
+  ],
+  "ans": 0
+ }
+]

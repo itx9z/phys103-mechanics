@@ -1,25 +1,31 @@
 {
-  "name": "phys103-mechanics",
-  "version": "1.0.0",
-  "description": "",
-  "scripts": {
-    "test": "node --experimental-strip-types --test --test-isolation=none tests/*.test.mjs",
-    "dev": "vite",
-    "build": "tsc --noEmit && vite build",
-    "preview": "vite preview",
-    "offline": "npm run build && node scripts/offline.mjs"
-  },
+  "name": "madar-phys103",
+  "private": true,
+  "version": "0.0.0",
   "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "oxlint",
+    "preview": "vite preview"
+  },
   "dependencies": {
-    "@fontsource-variable/alexandria": "^5.3.1",
     "@fontsource/ibm-plex-sans-arabic": "^5.3.1",
-    "@types/react": "^19.3.4",
-    "@types/react-dom": "^19.3.0",
+    "@fontsource/readex-pro": "^5.3.1",
+    "@types/katex": "^0.16.8",
     "katex": "^0.19.1",
     "lucide-react": "^1.92.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "typescript": "^7.0.2",
-    "vite": "^8.4.4"
+    "react-router-dom": "^7.18.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "oxlint": "^1.97.0",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.3"
   }
 }

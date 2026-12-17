@@ -1,0 +1,3395 @@
+[
+ {
+  "ch": 6,
+  "n": 1,
+  "page": 2,
+  "stem": "The force responsible for holding a car on an unbanked curve (on level) road is:",
+  "options": [
+   "The vertical component of the normal force",
+   "The horizontal component of the normal force",
+   "The car weight",
+   "The frictional force"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 6,
+  "n": 2,
+  "page": 2,
+  "stem": "For a moving car that will not have to rely on the friction to negotiate a banked curved road (of radius 100 m) safely at a speed of 16 m/s, the banking angle should be:",
+  "options": [
+   "28.7°",
+   "20.1°",
+   "18.1°",
+   "14.6°"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 6,
+  "n": 3,
+  "page": 2,
+  "stem": "The amusement park ride shown in the figure consists of a cylindrical room that rotates about its vertical axis. When the rotation is fast enough, a person against the wall can pick his feet up off the floor and remain \"stuck\" to the wall without falling. What is the direction of the normal force exerted on the person in the above events?",
+  "options": [
+   "Up",
+   "Down",
+   "inside",
+   "outside"
+  ],
+  "ans": 2
+ },
+ {
+  "ch": 6,
+  "n": 4,
+  "page": 3,
+  "stem": "A split curved highway has a number of curved lanes for traffic in one direction. The radius for the inside of the curve is half the radius for the outside. One car, car A, travels on the inside while another car of equal mass, car B, travels at equal speed on the outside of the curve. Which statement about resultant forces on the cars is correct:",
+  "options": [
+   "The force on A is half the force on B",
+   "The force on B is four times the force on A",
+   "The force on A is four times the force on B",
+   "The force on B is half the force on A"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 6,
+  "n": 5,
+  "page": 3,
+  "stem": "A car moving at speed of 15 m/s negotiates a frictionless curved road. Such a ramp is usually banked; this means the roadway is tilted toward the inside of the curve. Suppose the radius of the curve is 50 m. At what angle should the curve be banked?",
+  "options": [
+   "24.7",
+   "11.5",
+   "28.6",
+   "15,7"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 6,
+  "n": 6,
+  "page": 3,
+  "stem": "a truck 2000kg moving on a flat horizontal road negotiates a curve. If the radius of the curve is 40m and the coefficient if static friction is 0.6. what will be the maximum speed of the truck that it can make a successful turn?",
+  "options": [
+   "156.8 m/s",
+   "15.33m/s",
+   "30.2m/s",
+   "60 m/s"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 6,
+  "n": 7,
+  "page": 4,
+  "stem": "A race car travels 40 m/s around a banked (45° with the horizontal) circular (radius = 0.2 km) track. Find the magnitude of the resultant force on the 80 kg driver of this car?",
+  "options": [
+   "680 N",
+   "640 N",
+   "720 N",
+   "760 N"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 6,
+  "n": 8,
+  "page": 4,
+  "stem": "sports car is rounding a flat curve with radius r =230 m. If the coefficient of static friction between tires and road is 0.9. What is the maximum speed, at which the driver can take the curve without sliding?",
+  "options": [
+   "45 m/s",
+   "2 km/s",
+   "100 m/s",
+   "10 km/s"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 6,
+  "n": 9,
+  "page": 4,
+  "stem": "When a car goes around a circular curve on a level road:",
+  "options": [
+   "no frictional force is needed because the car simply follows the road.",
+   "the frictional force of the road on the car increases when the car's speed increases.",
+   "the frictional force of the road on the car increases when the car's speed decreases.",
+   "the frictional force of the road on the car increases when the car moves to the outside of the curve."
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 6,
+  "n": 10,
+  "page": 5,
+  "stem": "The minimum radius at which an airplane flying at 400 m/s can make a U-turn if its centripetal acceleration is not to exceed 4g is:",
+  "options": [
+   "2.3 km",
+   "6.4 km",
+   "4.1 km",
+   "1.5 km"
+  ],
+  "ans": 2
+ },
+ {
+  "ch": 6,
+  "n": 11,
+  "page": 5,
+  "stem": "A 2 kg mass attached to the end of a string 2 m long is whirled in a vertical circle. The tension in the string is 52 N when the stone at the bottom of the circle. Then, the stone's speed is:",
+  "options": [
+   "5.7 m/s",
+   "5.3 m/s",
+   "4.9 m/s",
+   "4 m/s"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 6,
+  "n": 12,
+  "page": 5,
+  "stem": "A car enters a roundabout with a radius r= 50m. If the coefficient of static friction of the road is 0.2, the maximum velocity the car can attain before skidding is:",
+  "options": [
+   "7 m/s",
+   "10 m/s",
+   "12 m/s",
+   "15 m/s"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 6,
+  "n": 13,
+  "page": 6,
+  "stem": "A particle moves in a circular path of radius r=2m with constant velocity. The particle completes one full cycle in 6 s. The radial acceleration of this particle in m/s is: 2",
+  "options": [
+   "1.2",
+   "1.8",
+   "2.2",
+   "3.2"
+  ],
+  "ans": 2
+ },
+ {
+  "ch": 6,
+  "n": 14,
+  "page": 6,
+  "stem": "When a car moves with constant velocity on a rough circular path with radius R, the static friction force :",
+  "options": [
+   "increases as the velocity decreases",
+   "increases as the velocity increases.",
+   "will remain the same as the velocity changes.",
+   "has no effect on the car motion"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 6,
+  "n": 15,
+  "page": 6,
+  "stem": "A small object is suspended from a string of length 2 m. The object revolves with constant speed on a horizontal circle (conical pendulum) as the string makes an angle =30° with the vertical (as shown in the figure). The object speed is:",
+  "options": [
+   "1.7 m/s",
+   "2.2 m/s",
+   "2.9 m/s",
+   "2.4 m/s"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 6,
+  "n": 16,
+  "page": 7,
+  "stem": "You are riding a Ferris wheel (as shown in the figure) that is rotating with constant speed in vertical plane. The direction of your centriptal acceleration when you are at the top of the wheel is",
+  "options": [
+   "upward",
+   "downward",
+   "to the left",
+   "impossible to determine"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 6,
+  "n": 17,
+  "page": 7,
+  "stem": "A race car travels with constant speed of 20 m/s around a banked (45° with the horizontal) circuler (radius =0.2 km) track. The magnitude of the resultant force on the 80 kg driver of this car is:",
+  "options": [
+   "0.16 kN",
+   "0.64 kN",
+   "0.82 kN",
+   "1.1 kN"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 6,
+  "n": 18,
+  "page": 7,
+  "stem": "On a frictionless banked curved road, which has a radius of 50.0 meters and a banking angle of 15°? The maximum possible speed without slipping for a car moving on it is:",
+  "options": [
+   "13.0 m/s",
+   "11.6 m/s",
+   "8.0 m/s",
+   "15.0 m/s"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 6,
+  "n": 19,
+  "page": 8,
+  "stem": "The maximum speed of a car moving in a curve is independent of",
+  "options": [
+   "the radius of the curve.",
+   "the coefficient of friction between the car and the road",
+   "the mass of the car",
+   "the banking angle of the curve"
+  ],
+  "ans": 2
+ },
+ {
+  "ch": 6,
+  "n": 20,
+  "page": 8,
+  "stem": "A car moving on a flat, horizontal circular road of radius 35 m. If the coefficient of static friction between the tires and pavement is 0.5, the maximum speed can the car has is:",
+  "options": [
+   "21.7 m/s",
+   "13.2 m/s",
+   "11.8 m/s",
+   "14.5 m/s"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 6,
+  "n": 21,
+  "page": 8,
+  "stem": "A bicyclist is making a turn along an arc of a circle with radius 20 m, at a speed of 5 m/s. If the combined mass of the cyclist plus the bike is 60 kg, how great a static friction force must the road be able to exert on the tires?",
+  "options": [
+   "50 N",
+   "75 N",
+   "85 N",
+   "95 N"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 6,
+  "n": 22,
+  "page": 9,
+  "stem": "An engineer is designing a curved off-ramp for a freeway. Since the off-ramp is curved, he wants to bank it to make it less likely that motorists going too fast will wipe out. If the radius of the curve is r = 80 m, how great should the banking angle, 0, be so that for a car going at a speed v = 20 m/s, no static friction force whatsoever is required to allow the car to make the curve?",
+  "options": [
+   "18°",
+   "20°",
+   "24°",
+   "27°"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 6,
+  "n": 23,
+  "page": 9,
+  "stem": "A 1000 kg car follows a curved path and the centripetal force is 10000 N. If the car is moving at a constant speed of 30 m/s, what is the radius of the curve?",
+  "options": [
+   "90 m",
+   "150 m",
+   "300 m",
+   "500 m"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 6,
+  "n": 24,
+  "page": 9,
+  "stem": "The same centripetal force is being applied to two masses, M1 and M2, which are traveling at the same speed along two curved paths with radiuses R1 and R2, respectively. If R1 = 2 R2 then the relation between masses is:",
+  "options": [
+   "M1=4M2",
+   "M1= 2M2",
+   "MI= 1/2 M2",
+   "MI= 1/4 M2"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 6,
+  "n": 25,
+  "page": 10,
+  "stem": "the maximum force that a 0.5 meter wire can sustain before breaking is 135 N. If a boy attached a stone to the end of this string and by his other hand he whirls the attached stone horizontally in a circle with speed of 15 m/s. What is the maximum mass of this stone?",
+  "options": [
+   "0.1 kg",
+   "4 kg",
+   "1.5 kg",
+   "0.3 kg"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 6,
+  "n": 26,
+  "page": 10,
+  "stem": "A coin is placed in a rotating table with static friction coefficient of 0.15. Vertical When the coin reaches the speed of 0.86 m/s it slides out . At what distance (r) was the coin from the axis of the rotating table before it slides?",
+  "options": [
+   "1 m",
+   "1.5 m",
+   "0.5 m",
+   "0.75 m"
+  ],
+  "ans": 2
+ },
+ {
+  "ch": 6,
+  "n": 28,
+  "page": 11,
+  "stem": "If a flying pilot feels weightless as he passes over the top of a vertical circular path of radius 4940 m, his speed at that position is:",
+  "options": [
+   "155 m/s",
+   "222 m/s",
+   "494 m/s",
+   "343 m/s"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 6,
+  "n": 30,
+  "page": 11,
+  "stem": "You are riding on a Ferris wheel that is rotating with a constant speed. The car in which you are riding always maintains its correct upward orientation (it doesn't invert). What is the direction of the normal force exerted by the seat on you when you are at the top of the wheel?",
+  "options": [
+   "upward",
+   "downward",
+   "to the right",
+   "to the left"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 6,
+  "n": 31,
+  "page": 12,
+  "stem": "A car travels around an unbanked highway curve (radius 0.15 km) at a constant speed of 25 m/s. The magnitude of the resultant force acting on the driver, who weighs 0.8 kN is:",
+  "options": [
+   "0.000 kN",
+   "0.340 kN",
+   "0.255 kN",
+   "0.292 kN"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 6,
+  "n": 32,
+  "page": 12,
+  "stem": "A car of mass 1200 kg is taking a flat turn with a radius of 40 m. If the coefficient of static friction between the tires and the road is 0.3, what is the maximum speed the car can travel without skidding?",
+  "options": [
+   "8 m/s",
+   "10.8 m/s",
+   "12 m/s",
+   "13.2 m/s"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 6,
+  "n": 33,
+  "page": 12,
+  "stem": "A van is moving at a speed of 13.1 m/s on a horizontal flat path negotiates a curve. If the radius of the curve is 35 m, then the coefficient of static friction between the tires and the path that the car can make turn successfully is:",
+  "options": [
+   "0.25",
+   "0.50",
+   "0.03",
+   "0.3"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 6,
+  "n": 34,
+  "page": 13,
+  "stem": "On a rainy day the car begins to skid on the curve when its speed reaches 20 m/s. What is the coefficient of static friction if the radius of the curve is 45 m:",
+  "options": [
+   "0.05",
+   "0.91",
+   "0.18",
+   "0.29"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 6,
+  "n": 36,
+  "page": 13,
+  "stem": "A car goes around horizontal curve road with constant speed 14 m/s, the total force on the driver has magnitude 100 N. If the speed of the car is 28 m/s, then the total force on the driver will be:",
+  "options": [
+   "200 N",
+   "400 N",
+   "40 N",
+   "10 N"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 6,
+  "n": 37,
+  "page": 14,
+  "stem": "The pilot of an airplane executes a constant-speed loop-the-loop maneuver in a vertical circle (as in the figure). The speed of the airplane is 225 m/s, and the radius of the circle is 2.7 km. If the pilot s true weight is 700 N, his apparent weight at the lowest point is:",
+  "options": [
+   "5 kN",
+   "4 kN",
+   "3 kN",
+   "2 kN"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 6,
+  "n": 38,
+  "page": 14,
+  "stem": "A 30 kg child rides on a circus Ferris wheel that takes her around a vertical circular path with a radius of 20 m every 22 s. What is the magnitude of the resultant force on the child at the highest point on this trajectory?",
+  "options": [
+   "49 N",
+   "25 N",
+   "39N",
+   "26 N"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 6,
+  "n": 39,
+  "page": 14,
+  "stem": "A conical pendulum is made from a mass of 0.2 kg which moves in a circle of radius 0.4 m at a constant speed. The string makes an angle of 30° with the vertical. The speed of the mass is:",
+  "options": [
+   "1.1 m/s",
+   "2.2 m/s",
+   "1.5 m/s",
+   "2.8 m/s"
+  ],
+  "ans": 2
+ },
+ {
+  "ch": 6,
+  "n": 40,
+  "page": 15,
+  "stem": "The pilot of an airplane executes a constant-speed loop-the-loop maneuver in a vertical circle. The speed of the airplane is 440 ft/s, and the radius of the circle is 1200 ft. If the pilot's true weight is 160 lb, the pilot's apparent weight at the lowest point is: (take g = 32 ft/s ) 2",
+  "options": [
+   "544 lb",
+   "437 lb",
+   "762 lb",
+   "967 lb"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 6,
+  "n": 42,
+  "page": 15,
+  "stem": "A 1500 kg car is moving on a flat, horizontal road negotiates a curve of radius 40 m, If the car speed is 13.1 m/s, the coefficient of static friction between the tires and the pavement is:",
+  "options": [
+   "0.53",
+   "0.44",
+   "0.35",
+   "0.62"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 6,
+  "n": 43,
+  "page": 16,
+  "stem": "A split curved highway has a number of curved lanes for traffic in one direction The radius for the inside of the curve is half the radius for the outside. One car, car A, travels on the inside while another car of equal mass, car B, travels at equal speed on the outside of the curve. Which statement about resultant forces on the cars is true?",
+  "options": [
+   "the force on A is half the force on B.",
+   "the force on A is four times the force on B.",
+   "The force on B is half the force on A.",
+   "The force on B is four times the force on A."
+  ],
+  "ans": 2
+ },
+ {
+  "ch": 7,
+  "n": 1,
+  "page": 18,
+  "stem": "A 6 kg block initially at rest is pulled to the right along a horizontal frictionless surface by a constant horizontal force of 10 N. The speed of the block after it moved 3 meter is:",
+  "options": [
+   "5.13 m/s",
+   "7.22 m/s",
+   "4.73 m/s",
+   "3.16 m/s"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 7,
+  "n": 2,
+  "page": 18,
+  "stem": "A bullet of mass 5 g was fired horizontally with a speed of 600 m/s to penetrate a wall for a depth of 4 cm. The average frictional force that stopped the pullet is:",
+  "options": [
+   "11.5 kN",
+   "33.2 kN",
+   "22.5 kN",
+   "42.2 kN"
+  ],
+  "ans": 2
+ },
+ {
+  "ch": 7,
+  "n": 3,
+  "page": 18,
+  "stem": "the scalar (dot) product of two vectors is negative, it means that",
+  "options": [
+   "the angle between the vectors is less than 90 degrees.",
+   "the angle between the vectors is 90 degrees.",
+   "the angle between the vectors is greater than 270 degrees.",
+   "the angle between the vectors is between 90 and 180 degrees."
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 7,
+  "n": 4,
+  "page": 19,
+  "stem": "Two students lift the same heavy box to the same height using the same vertical path but with different time periods. Assuming the box initial and final speed are zero in each case, the student with the longer time period did less:",
+  "options": [
+   "work",
+   "force",
+   "power",
+   "displacement"
+  ],
+  "ans": 2
+ },
+ {
+  "ch": 7,
+  "n": 5,
+  "page": 19,
+  "stem": "A spring is stretched to 15 cm; the spring's force and displacement are plotted as shown in the next graph. What is the work done by the spring?",
+  "options": [
+   "45 J",
+   "-22.5 J",
+   "22.5 J",
+   "-45 J"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 7,
+  "n": 6,
+  "page": 19,
+  "stem": "A car speed is 30 m/s. If it brakes and slides a distance d to stop, what is d? (the kinetic coefficient of friction between tiers and pavement is 0.5)",
+  "options": [
+   "129 m",
+   "38 m",
+   "65 m",
+   "92 m"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 7,
+  "n": 7,
+  "page": 20,
+  "stem": "A pearson is pulling a box with force F = 120 N, as shown in the figure. If the pearson's power is 200 W at a specific instant, what is the speed v of the box at this instant?",
+  "options": [
+   "3.3 m/s",
+   "4.5 m/s",
+   "5.1 m/s",
+   "2.7 m/s"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 7,
+  "n": 8,
+  "page": 20,
+  "stem": "A dart is loaded into a spring-loaded toy dart gun by pushing the spring in by a distance d. For the next loading, the spring is compressed a distance 2d. How much work is required to load the second dart compared to that required to load the first?",
+  "options": [
+   "four times as much",
+   "two times as much",
+   "the same",
+   "half as much"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 7,
+  "n": 9,
+  "page": 20,
+  "stem": "A force F=(6i+2j) N acts on a particle that undergoes a displacement r=(3i+j) m. The angle between F and r is:",
+  "options": [
+   "125.8°",
+   "143.1°",
+   "165°",
+   "0°"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 7,
+  "n": 10,
+  "page": 21,
+  "stem": "A 5 kg block is pulled over a rough horizontal surface by a constant force of 18 N acting at an angle of 21° above the horizontal. If the speed of the block increases from 4 m/s to 8 m/s in a displacement of 11 m, the work done by the friction force during this displacement is:",
+  "options": [
+   "25 J",
+   "- 48 J",
+   "-65 J",
+   "36 J"
+  ],
+  "ans": 2
+ },
+ {
+  "ch": 7,
+  "n": 11,
+  "page": 21,
+  "stem": "A man weighs 650 N climbs a 15 m vertical rope at a constant speed in 13 seconds. What is his power output?",
+  "options": [
+   "696 W",
+   "750 W",
+   "621 W",
+   "554 W"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 7,
+  "n": 12,
+  "page": 21,
+  "stem": "A man with a mass of 100 kg runs up the stairs of 25 m inclined an angle 30° to the horizontal in one minute at constant speed. His average power is:",
+  "options": [
+   "110 W",
+   "204 W",
+   "300 W",
+   "175 W"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 7,
+  "n": 13,
+  "page": 22,
+  "stem": "A football player kicks the ball in the ground from position A = (3i + 4]) m to position B=(4i+6j) m by a force of F =(10i+20j)N. What is the work done by him",
+  "options": [
+   "11J",
+   "120 J",
+   "-28J",
+   "50 J"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 7,
+  "n": 14,
+  "page": 22,
+  "stem": "A student of mass 100 kg runs up the stairs of 25 m, inclined an angle of 30° to the horizontal in 1 minutes at constant speed. His average power is at least:",
+  "options": [
+   "208 W",
+   "108 W",
+   "300 W",
+   "75 W"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 7,
+  "n": 15,
+  "page": 22,
+  "stem": "A Motor lifts a 500 kg load vertically at a constant speed of 3 m/s. What is the power output of the motor?",
+  "options": [
+   "12.5 kW",
+   "14.7 kW",
+   "15 kW",
+   "16 kW"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 7,
+  "n": 16,
+  "page": 23,
+  "stem": "the electric motor of a model train accelerate the train from rest to 0.620m/s in 21.0 ms. The total mass of the train is 875 g. find the average power delivered to the train during the acceleration,",
+  "options": [
+   "16 W",
+   "8.0 W",
+   "1000 W",
+   "800 W"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 7,
+  "n": 18,
+  "page": 23,
+  "stem": "a proton of mass m = 1.67 x 10 kg is being accelerated along a straight line at 3.6 X 10 m/s in a machine. If the proton has initial speed of 2.4 X 10 m/s and travels 3.5cm, what then is its speed and change in its kinetic energy? -27 15 2 7",
+  "options": [
+   "4.2 X 10 m/s, 8.2 X 10 J 7 -13",
+   "2.9 X10 m/s , 2.1 X 10 J 7 13",
+   "9.4 X 10 m/s, 8.2 X 10 J 6 -12",
+   "None of these"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 7,
+  "n": 19,
+  "page": 24,
+  "stem": "A particle moving to the left is slowed down by a force F pushing it to the right. The work done by the force F on the particle is:",
+  "options": [
+   "Positive",
+   "Negative",
+   "Zero",
+   "Both positive and negative"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 7,
+  "n": 20,
+  "page": 24,
+  "stem": "As a 6.0 kg object moves from (2i+ 5j) m to (6i-2j) m, the constant resultant force acting on it is equal to (i-2j ) N. If the speed of the object at the initial position is 4.0 m/s, what is its kinetic energy at its final position?",
+  "options": [
+   "47 J",
+   "66 J",
+   "53 J",
+   "70 J"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 7,
+  "n": 21,
+  "page": 24,
+  "stem": "A block slides on a rough horizontal surface from point A to point B. A force (magnitude P=4.0 N) acts on the block between A and B, as shown. Points A and B are 2.0 m apart. If the kinetic energies of the block at A and B are 5.0 J and 4.0 J, respectively, how much work is done on the block by the force of friction as the block moves from A to B?",
+  "options": [
+   "7.1 J",
+   "-7.1 J",
+   "8.1 J",
+   "-8.1 J"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 7,
+  "n": 22,
+  "page": 25,
+  "stem": "A kilo-watt-hour is a unit of",
+  "options": [
+   "power",
+   "force",
+   "acceleration",
+   "energy"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 7,
+  "n": 23,
+  "page": 25,
+  "stem": "A person is lifting a 4.0-kg object from the bottom of a well at a constant speed of 2.0 m/s for 5.0 s. Work done by the person is",
+  "options": [
+   "0.39 kJ",
+   "0.20 kJ",
+   "0.49 kJ",
+   "0.27 kJ"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 7,
+  "n": 24,
+  "page": 25,
+  "stem": "When a particle of mass ' m ' goes around a full horizontal circle of radius r; work done by all forces is",
+  "options": [
+   "Negative",
+   "Positive",
+   "Zero",
+   "mv /r 2"
+  ],
+  "ans": 2
+ },
+ {
+  "ch": 7,
+  "n": 25,
+  "page": 26,
+  "stem": "A spring is pushed two times, in the first time it was compressed a distance d and in the second time it was compressed a distance 2d. The work required to compress the spring the second time compared to that required to compress it the first time is:",
+  "options": [
+   "4 times",
+   "9 times",
+   "the same",
+   "16 times"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 7,
+  "n": 26,
+  "page": 26,
+  "stem": "An object with a mass 2 kg is moving on a frictionless surface with an initial velocity Vi=6i-2j m/s. After a time t its velocity becomes Vf= 10i+ 5j m/s. The kinetic energy of this object after the time t:",
+  "options": [
+   "remains the same",
+   "doubles",
+   "increases by 85 J",
+   "cannot be found"
+  ],
+  "ans": 2
+ },
+ {
+  "ch": 7,
+  "n": 27,
+  "page": 26,
+  "stem": "To stretch a spring on a frictionless surface for 25 cm you need a work of 2 J. The force required to do this stretching is:",
+  "options": [
+   "8N",
+   "16N",
+   "24",
+   "30 N"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 7,
+  "n": 29,
+  "page": 27,
+  "stem": "object moving along the x axis is acted upon a force Fx that varies with position as shown. How much work is done by this force as the object moves from x = 2 m to x = 8 m?",
+  "options": [
+   "-10 J",
+   "10 J",
+   "30 J",
+   "-30 J"
+  ],
+  "ans": 2
+ },
+ {
+  "ch": 7,
+  "n": 31,
+  "page": 28,
+  "stem": "A 2.5 kg object falls vertically downward. The work done by the force of gravity exerts on the object as it falls 80 cm is:",
+  "options": [
+   "30J",
+   "25 J",
+   "15J",
+   "20 J"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 7,
+  "n": 32,
+  "page": 28,
+  "stem": "When a 4 kg object is hung vertically on a certain light spring that obeys Hooke's law, the .. spring stretches 2.5 cm. If the 4 kg object is removed and a 1.5 kg block is hung on the spring, then the spring will stretch",
+  "options": [
+   "2.32 cm",
+   "1.25 cm",
+   "0.94 cm",
+   "0.63 cm"
+  ],
+  "ans": 2
+ },
+ {
+  "ch": 7,
+  "n": 33,
+  "page": 28,
+  "stem": "A 6 kg block initially at rest is pulled to the right by a constant force of 12 N along a horizontal rough surface of U = 0.15. The speed of the block after it has moved 3 m is: K",
+  "options": [
+   "3.1 m/s",
+   "0.87 m/s",
+   "1.4 m/s",
+   "1.7 m/s"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 7,
+  "n": 34,
+  "page": 29,
+  "stem": "If a 600 N Marine in basic training climbs a 10 m vertical rope at a constant speed in 8 s, his power output is:",
+  "options": [
+   "500 W",
+   "750 W",
+   "600 W",
+   "1000 W"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 7,
+  "n": 35,
+  "page": 29,
+  "stem": "a coin slides over a frictionless plane and across an xy coordinate system from the origin point with xy coordinates (3.0m,4.0m) while a constant force of magnitude 2.ON acts on it and is directed at a counterclockwise angle of 100° from the positive direction of the x axis. How much work is done by the force on the coin during the displacement>",
+  "options": [
+   "11.5J",
+   "10.2J",
+   "6.8J",
+   "2.2J"
+  ],
+  "ans": 2
+ },
+ {
+  "ch": 7,
+  "n": 36,
+  "page": 29,
+  "stem": "A block of mass 20 kg is pulled up a rough incline. The pulling force is 200 N parallel to the incline, which makes an angle of 30° with the horizontal. The coefficient of kinetic friction is 0.100, and the block is pulled 10 m. The change in kinetic energy of the crate (in unit of J) is:",
+  "options": [
+   "250",
+   "450",
+   "610",
+   "850"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 7,
+  "n": 37,
+  "page": 30,
+  "stem": "A 5 kg block is attached to a spring of force constant 600 N/m. The block is pulled 5 cm to the right of equilibrium and released from rest. Find the coefficient of friction between the block and the surface if the speed of the block as it passes through equilibrium is 0.5 m/s.",
+  "options": [
+   "0.051",
+   "0.125",
+   "0.245",
+   "0.331"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 7,
+  "n": 38,
+  "page": 30,
+  "stem": "An older model car accelerates from rest to a speed v in 15 seconds. A newer, more powerful sports car accelerates from rest to 3v in the same time period. If the mass of both cars is the same, find the ratio of the power of the newer car to that of the older car?",
+  "options": [
+   "6",
+   "9",
+   "4",
+   "1 39- 80 kg boy slides down an icy hill at initial velocity 1.0 m/s. After 2 s, he reached the bottom at velocity 2.0 m/s. How much power does that require?"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 7,
+  "n": 41,
+  "page": 31,
+  "stem": "box with a mass m is pushed for a distance L on a rough horizontal surface, with coefficient of kinetic friction then pulled back again to its original position. The total work done by the force of friction is:",
+  "options": [
+   "u mgL k",
+   "-u mgL k",
+   "2 u mgL k",
+   "-2 u mgL k"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 7,
+  "n": 42,
+  "page": 31,
+  "stem": "A 5 kg block is pulled over a rough horizontal surface by a constant force of 20 N at an angle 20° above the horizontal. If the speed of the block increases from 4 m/s to 8 m/s in a displacement of 12 m, the magnitude of the work done in joules by the friction force during this displacement is:",
+  "options": [
+   "82.1 J",
+   "105.5 J",
+   "120.8 J",
+   "225.5 J"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 7,
+  "n": 43,
+  "page": 32,
+  "stem": "A man on a bicycle has a total mass of 90 kg. The power required for the cyclist to maintain a constant speed of 30 km/h up an incline of 10° above the horizontal is:",
+  "options": [
+   "153 W",
+   "357 W",
+   "1276 W",
+   "4590 W"
+  ],
+  "ans": 2
+ },
+ {
+  "ch": 7,
+  "n": 44,
+  "page": 32,
+  "stem": "A car is traveling at 22.4 m/s on a horizontal highway. If the coefficient of static friction between road and tires on a rainy day is 0.1, the minimum distance in which the car will stop is:",
+  "options": [
+   "511 m",
+   "90 m",
+   "323 m",
+   "251 m"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 7,
+  "n": 45,
+  "page": 32,
+  "stem": "An elevator has a mass of 1000 kg and carries a load of 800 kg. If a constant frictional force of 2000 N retards its motion upward, the required power delivered by the motor to lift the elevator at a constant speed of 3.00 m/s is:",
+  "options": [
+   "60 kW",
+   "44 kW",
+   "100 kW",
+   "150 kW"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 7,
+  "n": 46,
+  "page": 33,
+  "stem": "force acting on an object moving along the x axis is given by Fx = (14x -3x2) N, where x is in m. The work done by this force as the object moves from x =- 1 m to x =+2 m is:",
+  "options": [
+   "-28J",
+   "28 J",
+   "40 J",
+   "12 J"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 7,
+  "n": 48,
+  "page": 33,
+  "stem": "A force F =(6i-2j) N acts on a particle that undergoes a displacement r = (3i+j) m. The work done by the force on the particle is:",
+  "options": [
+   "4 J",
+   "8 J",
+   "12 J",
+   "16 J"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 7,
+  "n": 49,
+  "page": 34,
+  "stem": "A 10 kg block at rest is pulled across a rough horizontal surface with a constant force of 50 N. The coefficient of kinetic friction between the block and the surface is 0.30. The speed of the block after it has been pulled a distance of 5 m (in m/s):",
+  "options": [
+   "2.42",
+   "4.54",
+   "7.07",
+   "29.4"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 7,
+  "n": 50,
+  "page": 34,
+  "stem": "A 5 kg concrete block is connected by a rope to a motor. The block is being pulled upward with acceleration of 1.20 m/s . A constant friction force of 2 N opposes its upward motion. If the speed of the block is 2 m/s, the power of the motor is (in watt): 2",
+  "options": [
+   "102",
+   "106",
+   "110",
+   "114"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 7,
+  "n": 51,
+  "page": 34,
+  "stem": "A 1200 kg car moving on a horizontal surface has speed v = 36 km/h, when it strikes a horizontal spring and is brought to rest in a distance of 2 m. What is the spring constant k ?",
+  "options": [
+   "32 kN/m",
+   "31 kN/m",
+   "35 kN/m",
+   "30 kN/m"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 7,
+  "n": 52,
+  "page": 35,
+  "stem": "a certain light spring that attached with on object of 4.00kg is hung vertically, then the spring stretches 2.50 cm. if the 4.00kg object is removed, how far will the spring stretch if another block of 1.50kg is hung on it?",
+  "options": [
+   "0.06cm",
+   "0.34cm",
+   "0.63cm",
+   "0.94cm"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 7,
+  "n": 53,
+  "page": 35,
+  "stem": "A 5 kg object is pulled along a horizontal surface at a constant speed by a 15 N force acting 20° above the horizontal. How much work is done by this force as the object moves 6 m?",
+  "options": [
+   "85 J",
+   "105 J",
+   "71 J",
+   "42 J"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 7,
+  "n": 54,
+  "page": 35,
+  "stem": "Ball A has half the mass and 8 times the kinetic energy of ball B. The speed ratio of ball B to ball A is:",
+  "options": [
+   "1",
+   "0.5",
+   "0.75",
+   "0.25"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 7,
+  "n": 55,
+  "page": 36,
+  "stem": "A dart is loaded into a spring-loaded toy dart gun by pushing the spring in by a distance d. For the next loading, the spring is compressed a distance d/2. the dart would gain kinetic energy compared to the first one (k2/k1)?",
+  "options": [
+   "half as much",
+   "one-fourth as much",
+   "two times as much",
+   "the same"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 7,
+  "n": 56,
+  "page": 36,
+  "stem": "A box with m = 2 kg moves to the left on a horizontal frictionless surface with velocity y = 6 m/s collides with a spring that has spring constant of k = 2000 N/m. Using work- kinetic energy theorem, If the spring is compressed for a distance 15 cm then the velocity of the box becomes:",
+  "options": [
+   "2.5 m/s",
+   "5.1 m/s",
+   "3.7 m/s",
+   "6.3 m/s"
+  ],
+  "ans": 2
+ },
+ {
+  "ch": 7,
+  "n": 57,
+  "page": 36,
+  "stem": "during a storm a crate is sliding across a frictionless parking through a displacement d = -(3.0)mi while a steady wind pushes against the crate with force F (2.0N)i +(-6.0N) j How much work does this force do on the crate during the displacement?",
+  "options": [
+   "(-6.0i+18.0j) J",
+   "- 6.0J",
+   "(12.0j) J",
+   "(-24.0i) J"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 7,
+  "n": 58,
+  "page": 37,
+  "stem": "When a box of mass m is pulled a distance d along a rough horizontal surface with coefficient of kinetic friction , then pulled back along the same path to its original position, the work done by friction is:",
+  "options": [
+   "Zero",
+   "- u mgd k",
+   "+ u mgd k",
+   "-2u mgd k"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 7,
+  "n": 59,
+  "page": 37,
+  "stem": "A certain uniform spring has spring constant k. Now the spring is cut in half with a spring constant k' for each half. The relationship between k and k' is:",
+  "options": [
+   "k= k'",
+   "k = 2k'",
+   "k'=2k",
+   "k'=4k"
+  ],
+  "ans": 2
+ },
+ {
+  "ch": 7,
+  "n": 60,
+  "page": 37,
+  "stem": "A skier of mass 70 kg is pulled up a slope by a motor driven cable. If a motor is used to pull him a distance of 60 m up a 30° slope (assumed frictionless) at a constant speed of 2 m/s, the required power delivered by the motor is:",
+  "options": [
+   "320 W",
+   "575 W",
+   "511 W",
+   "686 W"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 7,
+  "n": 61,
+  "page": 38,
+  "stem": "A 40 kg box initially at rest is pushed 5 m along a rough, horizontal floor with a constant applied horizontal force of 130 N. If the coefficient of friction between the box and the floor is 0.3, find the change in the kinetic energy of the box is:",
+  "options": [
+   "34 J",
+   "27 J",
+   "45 J",
+   "62 J"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 7,
+  "n": 62,
+  "page": 38,
+  "stem": "A force F =2x+5 acts on a particle, during the displacement of the particle from x =0 m to x = 2 m, the work done by the force is:",
+  "options": [
+   "14 J",
+   "4 J",
+   "6 J",
+   "16 J"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 7,
+  "n": 63,
+  "page": 38,
+  "stem": "A constant force of 15 N in the negative y direction acts on a particle as it moves from the origin to the point (3i + 3j – 1k) m. The work done by the given force during this displacement is:",
+  "options": [
+   "+ 45 J",
+   "– 30 J",
+   "+ 30 J",
+   "– 45 J"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 7,
+  "n": 64,
+  "page": 39,
+  "stem": "The force an ideal spring exerts on an object is given by Fx = –kx, where x measures the displacement of the object from its equilibrium (x = 0) position. If k = 60 N/m, the work done by this force as the object moves from x = – 0.2 m to x = 0 is:",
+  "options": [
+   "+ 1.2 J",
+   "– 1.2 J",
+   "+ 2.7 J",
+   "– 2.7 J"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 7,
+  "n": 65,
+  "page": 39,
+  "stem": "Equal amounts of work are performed on two bodies, A and B, initially at rest, and of masses M and 2M respectively. The relation between their speeds immediately after the work has been done on them is:",
+  "options": [
+   "",
+   "",
+   "",
+   ""
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 7,
+  "n": 66,
+  "page": 39,
+  "stem": "Four forces are applied on a body as it makes a displacement x (see the figure). Which forces will result in a positive work:",
+  "options": [
+   "F1 & F2",
+   "F2 & F3",
+   "F3 & F4",
+   "F4 & F5"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 7,
+  "n": 67,
+  "page": 40,
+  "stem": "When the work done on a system is positive, it indicates that:",
+  "options": [
+   "Energy is transferred from the system.",
+   "Energy is transferred to the system.",
+   "No energy transfer occurs.",
+   "The system remains unchanged."
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 7,
+  "n": 68,
+  "page": 40,
+  "stem": "In the following Figure (if the force is in newtons and the displacement is in meters), the total work done is equal:",
+  "options": [
+   "800 J",
+   "600 J",
+   "400 J",
+   "80 J"
+  ],
+  "ans": 2
+ },
+ {
+  "ch": 7,
+  "n": 69,
+  "page": 40,
+  "stem": "Consider an object of mass 2 kg moved by an external force in a rough surface with coefficient of kinetic friction 0.5 to a distance 15 m. What is the work done by the friction force?",
+  "options": [
+   "105 J",
+   "264 J",
+   "- 300 J",
+   "- 147 J"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 7,
+  "n": 70,
+  "page": 41,
+  "stem": "A 650 kg elevator starts from rest. It moves upward for 3 s with constant acceleration until it reaches its cruising speed of 1.75 m/s. The average power of the elevator motor during this period is:",
+  "options": [
+   "6489 W",
+   "2023 W",
+   "5894 W",
+   "3745 W"
+  ],
+  "ans": 2
+ },
+ {
+  "ch": 7,
+  "n": 71,
+  "page": 41,
+  "stem": "An archer pulls his bowstring back 0.6 m by exerting a force that increases uniformly from zero to 230 N. The work done by the archer to pull the bow is:",
+  "options": [
+   "46 J",
+   "69 J",
+   "23 J",
+   "92 J"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 7,
+  "n": 72,
+  "page": 41,
+  "stem": "In the figure, the work done by a force F = 45 N to pull the suitcase at an angle = 50° for a distance s = 75 m is:",
+  "options": [
+   "2.17 kJ",
+   "3.52 kJ",
+   "4.11 kJ",
+   "1.71 kJ"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 7,
+  "n": 73,
+  "page": 42,
+  "stem": "One bullet has twice the mass of a second bullet. If both are fired so that they have the same speed, which of the following statements is true?",
+  "options": [
+   "The 1st bullet has twice the kinetic energy than that of the 2nd one",
+   "The 2nd bullet has twice the kinetic energy than that of the 1st one",
+   "The 1st bullet has 0.5 times the kinetic energy than that of the 2nd one",
+   "None are true"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 7,
+  "n": 74,
+  "page": 42,
+  "stem": "If you push a 40 kg box at a constant speed of 1.4 m/s across a horizontal floor of μk = 0.25, the rate of energy dissipation by the frictional force is:",
+  "options": [
+   "34 W",
+   "98 W",
+   "137 W",
+   "173 W"
+  ],
+  "ans": 2
+ },
+ {
+  "ch": 7,
+  "n": 75,
+  "page": 42,
+  "stem": "If a person lifts a 20 kg bucket from a well and does a 6 kJ of work, the depth of the well is: (assume the speed of the bucket is constant)",
+  "options": [
+   "30.6 m",
+   "22.3 m",
+   "15.5 m",
+   "7.8 m"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 7,
+  "n": 76,
+  "page": 43,
+  "stem": "The force of an ideal spring exerts on an object is given by Fx = –kx, where x measures the displacement of the object from its equilibrium (x = 0) position. If k = 60 N/m, the work done by this force as the object moves from x = – 0.2 m to x = 0 is:",
+  "options": [
+   "1.9 J",
+   "- 4.4 J",
+   "1.2 J",
+   "-2.7 J"
+  ],
+  "ans": 2
+ },
+ {
+  "ch": 7,
+  "n": 77,
+  "page": 43,
+  "stem": "A boy pushes a box with a horizontal force of 77 N. If the box moves horizontally a total distance 42 m in 3 min with a constant speed, what is the average power generated by the child?",
+  "options": [
+   "22 W",
+   "15 W",
+   "27 W",
+   "18 W"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 7,
+  "n": 78,
+  "page": 43,
+  "stem": "At one instant a 2 kg particle has a speed of 10 m/s. At a later instant, it has a speed of 15 m/s. The work done on the particle by all the forces acting on it is:",
+  "options": [
+   "225 J",
+   "95 J",
+   "105 J",
+   "125 J"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 7,
+  "n": 79,
+  "page": 44,
+  "stem": "A force F = 2x + 5 acts on a particle, during the displacement of the particle from x =0 m to x = 2 m, the work done by the force is:",
+  "options": [
+   "21 J",
+   "14 J",
+   "18 J",
+   "8 J"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 7,
+  "n": 80,
+  "page": 44,
+  "stem": "A 3 kg block is dragged over a rough horizontal surface by a constant force of 16 N acting at an angle of 37° above the horizontal as shown. The speed of the block increases from 4 m/s to 6 m/s in a displacement of 5 m. The work done by the friction force during this displacement is:",
+  "options": [
+   "30 J",
+   "-64 J",
+   "-94 J",
+   "-34 J"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 7,
+  "n": 81,
+  "page": 44,
+  "stem": "A graph of the force on an object is shown in figure. Determine the amount of work done by this force on the object that moves from x= 0 m to x= 6 m.",
+  "options": [
+   "31 J",
+   "19 J",
+   "22 J",
+   "27 J"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 7,
+  "n": 82,
+  "page": 45,
+  "stem": "A man pushes a 40 kg box with a horizontal force on a horizontal floor of kinetic friction coefficient μk=0.25, the power required to maintain a speed of 1.4 m/s is:",
+  "options": [
+   "137 W",
+   "20 W",
+   "122 W",
+   "120 W"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 7,
+  "n": 83,
+  "page": 45,
+  "stem": "A 2 kg particle has an initial velocity of (5i - 4j) m/s. Sometime later, its velocity is (7i - 3j) m/s. The work done by the resultant force during this time interval is:",
+  "options": [
+   "20 J",
+   "17 J",
+   "15 J",
+   "23 J"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 7,
+  "n": 84,
+  "page": 45,
+  "stem": "One bullet has twice the mass of a second bullet. If both are fired so that they have the same speed, which of the following statements is true?",
+  "options": [
+   "The 1 bullet has twice the kinctic energy than that of the 24 one",
+   "The 2 bullet has twice the kinetic energy than that of the 1\" one",
+   "The 15 bullet has 0.5 times the kinetic encrgy than that of the 2\" one",
+   "The 2d bullet has 0.25 times the kinetic energy than that of the 1\" one"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 7,
+  "n": 85,
+  "page": 46,
+  "stem": "A 650 kg elevator starts from rest. It moves upward for 3 s with constant acceleration until it reaches its cruising speed of 1.75 m/s. The average power of the elevator motor during this period is:",
+  "options": [
+   "28.9 hp",
+   "20.23 hp",
+   "7.92 hp",
+   "37.5 hp"
+  ],
+  "ans": 2
+ },
+ {
+  "ch": 7,
+  "n": 86,
+  "page": 46,
+  "stem": "An archer pulls his bowstring back 0.6 m by exerting a force that increases uniformly from zero to 230 N. The work done by the archer to pull the bow is:",
+  "options": [
+   "46 J",
+   "69 J",
+   "23 J",
+   "92 J"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 7,
+  "n": 87,
+  "page": 46,
+  "stem": "A child pulls a cart with a horizontal force of 77 N. If the cart moves horizontally a total distance 42 m in 3 min, what is the average power generated by the child?",
+  "options": [
+   "22 W",
+   "15 W",
+   "27 W",
+   "18 W"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 7,
+  "n": 88,
+  "page": 47,
+  "stem": "A constant force of 20 N in the negative y direction acts on a particle as it moves from the origin to the point (3i + 3j - 1k) m. The work done by the given force during this displacement is:",
+  "options": [
+   "+45J",
+   "-30 J",
+   "+30J",
+   "-60J"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 7,
+  "n": 90,
+  "page": 47,
+  "stem": "At one instant a 2 kg particle has a speed of 15 m/s. At a later instant, it has a speed of 20 m/s. The work done on the particle by all the forces acting on it is:",
+  "options": [
+   "225 J",
+   "95J",
+   "105 J",
+   "175 J"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 7,
+  "n": 91,
+  "page": 48,
+  "stem": "A force of 12 N is applied on a box at an angle of 20° with the horizontal. The work done by this force as the box moves a horizontal distance of 5 m is:",
+  "options": [
+   "22.3 J",
+   "33.8J",
+   "56.4 J",
+   "78.9 J"
+  ],
+  "ans": 2
+ },
+ {
+  "ch": 7,
+  "n": 92,
+  "page": 48,
+  "stem": "What is the spring constant k of a spring that delivers a power of 50 W when released from a compression of 7.5 cm in 1 second?",
+  "options": [
+   "8.9 x 10 N/m 3",
+   "1.9 x 10 N/m 4",
+   "2.7 x 10 N/m 4",
+   "8.6 x 10 N/m 3"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 8,
+  "n": 1,
+  "page": 50,
+  "stem": "A box with m= 2 kg moves to the right on a frictionless surface with velocity V=6 m/s, collide with a spring (k= 2000N/m). If the spring is compressed for a distance 15 cm, the velocity of the box becomes:",
+  "options": [
+   "2.5 m/s",
+   "3.67 m/s",
+   "5.42 m/s",
+   "6.34 m/s"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 8,
+  "n": 2,
+  "page": 50,
+  "stem": "In the figure shown, if the ramp AB is frictionless, with height (h) of 30m, while the distance BC is rough with u =0.5. Then the velocity at the bottom at b and the distance L necessary for the block to stop are respectively: k",
+  "options": [
+   "24.3 m/s & 60 m",
+   "60 m/s & 24.5 m",
+   "30 m/s & 80 m",
+   "40 m/s & 75 m"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 8,
+  "n": 3,
+  "page": 50,
+  "stem": "A boy with mass of 50 kg on a sled slides from rest down a hill of height 30m & up another. Coming to stop 10 m above his lowest point, the mechanical energy he lost is:",
+  "options": [
+   "-2600 J.",
+   "-5400 J",
+   "-6800 J",
+   "9800 J"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 8,
+  "n": 4,
+  "page": 51,
+  "stem": "In an isolated system, which of the following is a correct statement of the quantity that is conserved?",
+  "options": [
+   "kinetic energy",
+   "potential energy",
+   "kinetic energy plus potential energy",
+   "both kinetic energy and potential energy"
+  ],
+  "ans": 2
+ },
+ {
+  "ch": 8,
+  "n": 5,
+  "page": 51,
+  "stem": "Two objects are connected by a light string passing over a light frictionless pulley as shown in the figure. The object of mass 5 kg is released from rest. The speed of the 3kg object at the moment the 5 kg is 1m above the ground is:",
+  "options": [
+   "3.13 m/s",
+   "3.83 m/s",
+   "2.21 m/s",
+   "1.25 m/s 6- 2.0-kg mass is thrown vertically upward from ground level with an initial speed of 30 m/s. The mass rises to a maximum height of 35 m above the ground level, How much work is done on the mass by air resistance between the point of projection and the point of maximum height?"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 8,
+  "n": 7,
+  "page": 52,
+  "stem": "The true statement is:",
+  "options": [
+   "work done by conservative force round the trip (closed path) is zero",
+   "work done by conservative force depends on the actual path.",
+   "both of the above",
+   "friction force is a conservative force"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 8,
+  "n": 8,
+  "page": 52,
+  "stem": "A spring is stretched from its equilibrium position by 4 cm and has a potential energy equal to 100 J. If we stretch the same spring by 2 cm from its equilibrium position how much is its potential energy?",
+  "options": [
+   "200 J",
+   "25 J",
+   "16 J",
+   "50 J"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 8,
+  "n": 9,
+  "page": 52,
+  "stem": "The potential energy is the energy an object has due to:",
+  "options": [
+   "its position or condition",
+   "its velocity",
+   "its composition",
+   "its atomic structure"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 8,
+  "n": 10,
+  "page": 53,
+  "stem": "The coefficient of friction between the 3 kg block and the surface, as in the figure, is 0.4. The system starts from rest. What is the speed of the 5 kg ball when it has fallen 1.50 m?",
+  "options": [
+   "5.22 m/s",
+   "8.90 m/s",
+   "3.74 m/s",
+   "1.18 m/s"
+  ],
+  "ans": 2
+ },
+ {
+  "ch": 8,
+  "n": 11,
+  "page": 53,
+  "stem": "A child takes a ride on a frictionless curved slide of height 6 m. if the child starts from rest at the top, the speed of the child at the bottom is:",
+  "options": [
+   "10.95 m/s",
+   "12.65 m/s",
+   "11.83 m/s",
+   "8.94 m/s"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 8,
+  "n": 12,
+  "page": 53,
+  "stem": "A block of mass 0.25 kg is placed on top of a light vertical spring of force constant 5000 N/m and pushed downward, so that the spring is compressed by 0.1 m. After the block is released from rest it travels upward and then leaves the spring. The maximum height above the point of release does it rise is:",
+  "options": [
+   "12 m",
+   "19.6 m",
+   "14.4m",
+   "10 m"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 8,
+  "n": 13,
+  "page": 54,
+  "stem": "A 2.00-kg block is attached to a spring of force constant 500 N/m as in Figure. The block is pulled 5.00 cm to the right of equilibrium and released from rest. Find the speed of the block as it passes through equilibrium if the horizontal surface is frictionless",
+  "options": [
+   "0.95 m/s",
+   "0.08 m/s",
+   "0.791 m/s",
+   "0.542 m/s"
+  ],
+  "ans": 2
+ },
+ {
+  "ch": 8,
+  "n": 14,
+  "page": 54,
+  "stem": "A 2 kg block slides down a frictionless incline from point A to point B. A force (magnitude P= 3 N) acts on the block between A and B, as shown. If the distance between A and B is 2 m and the kinetic energy of the block at A is 10 J, what is the kinetic energy of the block at B?",
+  "options": [
+   "27 J",
+   "20 J",
+   "24 J",
+   "17 J"
+  ],
+  "ans": 2
+ },
+ {
+  "ch": 8,
+  "n": 15,
+  "page": 54,
+  "stem": "A 1.5 kg object is held 1.20 m above a relaxed massless vertical spring with a spring constant of 460 N/m. The object is dropped onto the spring and compresses it. A constant air resistance force of 0.7 N acts on the object during its motion. The spring is compressed by:",
+  "options": [
+   "0.30 m",
+   "0.62 m",
+   "0.44 m",
+   "0.37 m"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 8,
+  "n": 16,
+  "page": 55,
+  "stem": "A 2kg-block situated on a rough incline is connected to a spring of negligible mass with spring constant 80 N/m. The pulley is frictionless. The block is released from rest when the spring is unstretched. The block moves 20.0 cm down the incline before coming to rest. The coefficient of kinetic friction between the block and the incline is:",
+  "options": [
+   "0.155",
+   "0.115",
+   "0.179",
+   "0. 242"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 8,
+  "n": 17,
+  "page": 55,
+  "stem": "When a ball rises vertically to a height h and returns to its original point of projection, the work done by the gravitational force is:",
+  "options": [
+   "Zero",
+   "- mgh",
+   "+ mgh",
+   "-2mgh"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 8,
+  "n": 18,
+  "page": 55,
+  "stem": "block is given an initial velocity of 5.00 m/s up a frictionless Angle = 20.0° incline as shown. How far up the incline does the block slide before coming to rest?",
+  "options": [
+   "1.50 m",
+   "5. 54 m",
+   "3.73 m",
+   "2.50 m"
+  ],
+  "ans": 2
+ },
+ {
+  "ch": 8,
+  "n": 19,
+  "page": 56,
+  "stem": "Which of the following is a conservative force? (All refer to a car on a slope.)",
+  "options": [
+   "The force you exert on the car pushing it uphill.",
+   "The force exerted by rain drops falling on the car.",
+   "The frictional force of the road on the car.",
+   "The gravitational force acting on the car."
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 8,
+  "n": 20,
+  "page": 56,
+  "stem": "For a ball falling from rest down a 3h tall building, by reaching the level C, the ratio of its kinetic energy to its total mechanical energy is:",
+  "options": [
+   "1/2",
+   "1/3",
+   "1/4",
+   "2/3"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 8,
+  "n": 21,
+  "page": 56,
+  "stem": "A ball is pushed from point P and it reaches point D, at what point the ball will have maximum speed?",
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "ans": 2
+ },
+ {
+  "ch": 8,
+  "n": 22,
+  "page": 57,
+  "stem": "When a spring is stretched by 2 cm, the energy stored is 100 J. If it is stretched further by 2 cm, its energy increases by:",
+  "options": [
+   "100 J",
+   "200 J",
+   "300 J",
+   "400 J"
+  ],
+  "ans": 2
+ },
+ {
+  "ch": 8,
+  "n": 24,
+  "page": 57,
+  "stem": "A 70 kg diver steps off a 10 m tower and drops straight down into the water. If he comes to rest 5 m beneath the surface of the water, determine the average resistance force exerted by the water on the diver.",
+  "options": [
+   "1.12 KN",
+   "2.06 KN",
+   "0.69 KN",
+   "3.18 KN"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 8,
+  "n": 25,
+  "page": 58,
+  "stem": "The coefficient of friction between the 3 kg block and the surface is 0.4. The system starts from rest. What is the speed of the 5 kg ball when it has fallen 1.5 m?",
+  "options": [
+   "7.4 m/s",
+   "11.3 m/s",
+   "2.3 m/s",
+   "3.74 m/s"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 8,
+  "n": 26,
+  "page": 58,
+  "stem": "The two masses in the figure are released from rest. After the 3 kg mass has fallen 1.5 m, it is moving with a speed of 3.8 m/s. The work done during this time interval by the frictional force on the 2 kg mass is:",
+  "options": [
+   "-12 J",
+   "-17 J",
+   "-20 J",
+   "-8 J"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 8,
+  "n": 27,
+  "page": 58,
+  "stem": "A spring (k = 600 N/m) is placed in a vertical position with its lower end supported by a horizontal surface. A 2 kg block that is initially 0.4 m above the upper end of the spring is dropped from rest onto the spring. The kinetic energy of the block at the instant it has fallen 0.5 m (compressing the spring 0.1 m) is:",
+  "options": [
+   "5.3 J",
+   "6.3 J",
+   "5.8 J",
+   "6.8 J"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 8,
+  "n": 28,
+  "page": 59,
+  "stem": "When a ball rises vertically to a height h and returns to its original point of projection, the work done by the gravitational force is",
+  "options": [
+   "+mgh",
+   "0",
+   "-mgh",
+   "-2mgh"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 8,
+  "n": 31,
+  "page": 60,
+  "stem": "A spring (k = 600 N/m) is placed in a vertical position with its lower end supported by a horizontal surface. The upper end is depressed 20 cm, and a 4 kg block is placed on top of the depressed spring, but not attached to the spring. The system is then released from rest. How far above the point of release will the block rise:",
+  "options": [
+   "1.45 m",
+   "0.86 m",
+   "0.31 m",
+   "0.72 m"
+  ],
+  "ans": 2
+ },
+ {
+  "ch": 8,
+  "n": 32,
+  "page": 60,
+  "stem": "The coefficient of friction between the 3 kg block and the surface in the figure is 0.4. The system starts from rest. What is the speed of the 5 kg ball when it has fallen 2.5 m?",
+  "options": [
+   "3.74 m/s",
+   "1.76 m/s",
+   "4.82 m/s",
+   "2.28 m/s"
+  ],
+  "ans": 2
+ },
+ {
+  "ch": 8,
+  "n": 33,
+  "page": 60,
+  "stem": "A boy of mass 66 kg rides his skateboard at a local skate park. He starts from rest at the top of the track as seen in the figure and begins a descent down the frictionless track, what is his speed when he reaches at point B:",
+  "options": [
+   "12.5 m/s",
+   "7.4 m/s",
+   "9.3 m/s",
+   "14.6 m/s"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 8,
+  "n": 34,
+  "page": 61,
+  "stem": "A block of mass 2 kg and velocity 2 m/s slide from point A (8 m high) to B in the horizontal surface. If the horizontal surface has friction coefficient 0.4, find the distance it travels horizontally before it stops:",
+  "options": [
+   "23.3 m",
+   "12.4 m",
+   "14.3 m",
+   "20.5 m"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 8,
+  "n": 35,
+  "page": 61,
+  "stem": "A 10 kg block is released from rest at 100 m above the ground. When it has fallen 50 m, its kinetic energy is:",
+  "options": [
+   "9800 J",
+   "4900 J",
+   "4200 J",
+   "3600 J"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 8,
+  "n": 36,
+  "page": 61,
+  "stem": "The block is sliding on the frictionless horizontal surface as shown in the figure. The maximum compression caused by the block in the spring (spring constant k = 20 kN/m) is 10 cm. The speed of the block before it touches the spring is:",
+  "options": [
+   "50 m/s",
+   "10 m/s",
+   "20 m/s",
+   "30 m/s"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 8,
+  "n": 37,
+  "page": 62,
+  "stem": "A child of mass m (25 kg) rides on an irregularly curved slide of height h (2 m) as shown in the figure. A force of kinetic friction act on the child. The child starts from rest at the top when it reaches to the bottom; his velocity is 4 m/s. The mechanical energy lose by the system is:",
+  "options": [
+   "290 J",
+   "535 J",
+   "388 J",
+   "168 J"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 8,
+  "n": 38,
+  "page": 62,
+  "stem": "A box of 10 kg initially at rest is dropped from a helicopter 250 m above the ground. If work done by air resistance is 3000 J, what its final speed in m/s (just before it hits the ground)?",
+  "options": [
+   "66",
+   "62",
+   "70",
+   "74"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 8,
+  "n": 39,
+  "page": 62,
+  "stem": "An object is moving with a speed of 20 m/s at position A on the track shown in the figure. This track is friction free, and there is no appreciable air resistance. What is the speed of the object at point C?",
+  "options": [
+   "0 m/s",
+   "10.8 m/s",
+   "34 m/s",
+   "20 m/s"
+  ],
+  "ans": 2
+ },
+ {
+  "ch": 8,
+  "n": 40,
+  "page": 63,
+  "stem": "A 10.0-kg block is released from point A (in Figure). The track is frictionless except for the portion between points B and C , which has a length of 6.00 m. The block travels down the track, hits a spring of force constant 2250 N/m, and compresses the spring 0.300 m from its equilibrium position before coming to rest momentarily. Determine the coefficient of kinetic friction between the block and the rough surface between B and C?",
+  "options": [
+   "1.6",
+   "0.97",
+   "0.16",
+   "0.33"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 8,
+  "n": 41,
+  "page": 63,
+  "stem": "If the potential energy of an object of mass m is given by U (x) = -mgx + kx The force F associated with this potential energy function is: 2",
+  "options": [
+   "−kx + mg",
+   "kx − mg",
+   "kx + mg",
+   "−kx − mg"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 8,
+  "n": 42,
+  "page": 63,
+  "stem": "A 50 kg box initially at rest is pushed 3 m along a rough horizontal floor with a constant applied horizontal force of 120 N. If the coefficient of friction between the box and the floor is 0.2, the increase in internal energy in the box-floor system due to friction is:",
+  "options": [
+   "119 J",
+   "238 J",
+   "294 J",
+   "388 J"
+  ],
+  "ans": 2
+ },
+ {
+  "ch": 8,
+  "n": 43,
+  "page": 64,
+  "stem": "A stone of mass m sits on top a hill of height h. As it moves downhill, which of the following potential energy is true in the half way down the hill?",
+  "options": [
+   "U = mgh",
+   "U = mgh",
+   "mgh",
+   "None"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 8,
+  "n": 44,
+  "page": 64,
+  "stem": "A ball with a mass of 2 kg is dropped from the top of a building that is 30 m high. What is the approximate velocity of the ball when it is 10 m above the ground?",
+  "options": [
+   "25 m/s",
+   "14 m/s",
+   "20 m/s",
+   "30 m/s"
+  ],
+  "ans": 2
+ },
+ {
+  "ch": 8,
+  "n": 45,
+  "page": 64,
+  "stem": "a 45 kg boy slides from rest at the top of a rough slide of height 3 m to ground level (as in the Figure). When at ground level he is traveling at 5 m/s. How much work was done by non- conservative forces on the boy from the friction of the slide?",
+  "options": [
+   "562 J",
+   "- 761 J",
+   "- 1324 J",
+   "zero"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 8,
+  "n": 46,
+  "page": 65,
+  "stem": "A block slides across a rough horizontal table top. The work done by friction changes:",
+  "options": [
+   "Only the kinetic energy.",
+   "Only the potential energy",
+   "Only the kinetic and potential energy",
+   "Only the kinetic and internal energy."
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 8,
+  "n": 47,
+  "page": 65,
+  "stem": "The block shown is released from rest when the spring is stretched a distance d. If k = 50 N/m, m = 0.50 kg, d = 10 cm, and the coefficient of kinetic friction between the block and the horizontal surface is equal to 0.25. Determine the speed of the block when it first passes through the position for which the spring is unstretched:",
+  "options": [
+   "71 cm/s",
+   "92 cm/s",
+   "61 cm/s",
+   "82 cm/s"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 8,
+  "n": 48,
+  "page": 65,
+  "stem": "A spring (k = 600 N/m) is placed in a vertical position with its lower end supported by a horizontal surface. The upper end is compressed 20 cm, and a 4 kg block is placed on top of the compressed spring. The system is then released from rest. How far above the point of release will the block rise:",
+  "options": [
+   "46 cm",
+   "31 cm",
+   "41 cm",
+   "20 cm"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 8,
+  "n": 49,
+  "page": 66,
+  "stem": "A simple pendulum consists of a 2 kg mass attached to a string. It is released from rest at \"X\" as shown. Neglecting all resistances, the speed at the lowest point \"Y\" is about:",
+  "options": [
+   "0.9 m/s",
+   "6 m/s",
+   "18 m/s",
+   "29 m/s"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 8,
+  "n": 50,
+  "page": 66,
+  "stem": "A single conservative force F = (3i + 5j) N acts on a 4 kg particle. If the particle moves from the origin to the point having the vector position r = (2i - 3j) m. what is the change in the potential energy?",
+  "options": [
+   "19 J",
+   "9 J",
+   "-9 J",
+   "-19 J"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 8,
+  "n": 51,
+  "page": 66,
+  "stem": "A 2 kg block is thrown upward from a point 20 m above Earth s surface. At what height above Earth's surface will the gravitational potential energy of the Earth block system have increased by 500 J? (Neglecting air resistance)",
+  "options": [
+   "5.8m",
+   "25m",
+   "35.1m",
+   "45.5 m"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 8,
+  "n": 52,
+  "page": 67,
+  "stem": "A 2 kg block slides down a frictionless incline from point A to point B. A force (magnitude P = 3 N) acts on the block between A and B, as shown. Points A and B are 2 m apart. If the kinetic energy of the block at A is 10 J, what is the kinetic energy of the block at B:",
+  "options": [
+   "34.6 J",
+   "26.4 J",
+   "23.6 J",
+   "19.2 J"
+  ],
+  "ans": 2
+ },
+ {
+  "ch": 8,
+  "n": 53,
+  "page": 67,
+  "stem": "A person of mass 90 kg starts from rest to slide down a rough hill of 50 m high. The person's speed at the bottom of the hill is 20 m/s. The work done by the frictional force is:",
+  "options": [
+   "17640 J",
+   "-14400 J",
+   "13.2x10 J 5",
+   "-26.1 kJ"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 8,
+  "n": 54,
+  "page": 67,
+  "stem": "A container with a mass of m is lifted above the ground level to a height h and then returned back to the ground level. The work done by the gravitational force is:",
+  "options": [
+   "-mgh",
+   "zero",
+   "mgh",
+   "–mgh/2"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 8,
+  "n": 56,
+  "page": 68,
+  "stem": "A skier starts from rest at the top of a frictionless incline (θ = 20°) of height h = 30 m (as in the figure). The speed of the skier at the bottom of the incline is:",
+  "options": [
+   "17.1 m/s",
+   "24.2 m/s",
+   "7.6 m/s",
+   "32.3 m/s"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 8,
+  "n": 57,
+  "page": 68,
+  "stem": "A block of mass 2 kg is kept at rest as it compresses a horizontal spring (k=100 N/m) a distance x =10 cm. As the block is released, it travels 0.25 m on a rough horizontal surface before stopping. The coefficient of kinetic friction between surface and block is:",
+  "options": [
+   "0.2",
+   "0.4",
+   "0.1",
+   "0.3"
+  ],
+  "ans": 2
+ },
+ {
+  "ch": 8,
+  "n": 58,
+  "page": 69,
+  "stem": "A 20 kg cannon ball is fired from a cannon with muzzle ( ) speed of 1000 m/s at an angle of 45° with the horizontal. A second ball is fired at an angle of 90°. Using the conservation of energy principle, the maximum height reached by the first ball is",
+  "options": [
+   "5.92 x 10 m 4",
+   "1.85 x 10 m 4",
+   "3.22 x 10 m 4",
+   "2.52 x 10 m 4"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 8,
+  "n": 59,
+  "page": 69,
+  "stem": "A 75 kg man climbs a wall of a building of height 6 m. His potential energy has increased by:",
+  "options": [
+   "4.4 kJ",
+   "15.23 kJ",
+   "5.15 kJ",
+   "6.62 kJ"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 8,
+  "n": 60,
+  "page": 69,
+  "stem": "Three identical balls are thrown from the top of a building, all with the same initial speed as shown in the Figure. The correct statement for the speed of balls at the instant each hits the ground is:",
+  "options": [
+   "V1<V2<V3",
+   "V1>V2>V3",
+   "V1>V2<V3",
+   "V1=V2=V3"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 8,
+  "n": 61,
+  "page": 70,
+  "stem": "A block starts from rest at the top of a frictionless incline of height 20 m and angle 20° is sliding on a frictionless surface. At the bottom of the incline, The block encounters a horizontal surface where the coefficient of kinetic friction between the block and the ground is 0.21. How far does the block travel on the horizontal surface before coming to rest?",
+  "options": [
+   "82.1 m",
+   "95.2 m",
+   "101.4 m",
+   "78.7 m"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 8,
+  "n": 62,
+  "page": 70,
+  "stem": "What does the slope of a graph of U(x) versus x represent?",
+  "options": [
+   "the magnitude of the force on the object.",
+   "the negative of the magnitude of the force on the object.",
+   "the x component of the force on the object.",
+   "the negative of the x component of the force on the object."
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 8,
+  "n": 63,
+  "page": 70,
+  "stem": "A boy on a bicycle traveling at 10 m/s on a horizontal road stops pedaling as he starts up a hill inclined at 3 to the horizontal. If friction forces are ignored, how far up the hill does he travel before stopping? o",
+  "options": [
+   "97.4 m",
+   "81.7 m",
+   "27.3 m",
+   "32.3 m"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 8,
+  "n": 64,
+  "page": 71,
+  "stem": "A 75 kg man climbs the stairs to the fifth floor of a building of height 16 m. His potential energy has increased by:",
+  "options": [
+   "11.76 kJ",
+   "15.23 kJ",
+   "27.17 kJ",
+   "18.04 kJ"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 8,
+  "n": 65,
+  "page": 71,
+  "stem": "Swimmers slide on two frictionless water slides as shown in the figure. Both of them drop over the same height, h, slide 1 is straight while slide 2 is curved. What is the relation between the final velocities v1 and v2?",
+  "options": [
+   "v1 = v2",
+   "v1 > v2",
+   "v1 <v2",
+   "v1 = 2 v2"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 8,
+  "n": 66,
+  "page": 71,
+  "stem": "A spring (k = 600 N/m) is placed in a vertical position with its lower end supported by a horizontal surface. The upper end is depressed 20 cm, and a 4 kg block is placed on the depressed spring. The system is then released from rest. How far above the point of release will the block rise?",
+  "options": [
+   "0.27 m",
+   "0.36 m",
+   "0.22 m",
+   "0.31 m"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 8,
+  "n": 67,
+  "page": 72,
+  "stem": "When a ball rises vertically to a height h and returns to its original point of projection, the work done by the gravitational force is:",
+  "options": [
+   "0",
+   "mgh",
+   "2mgh",
+   "-mgh"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 8,
+  "n": 68,
+  "page": 72,
+  "stem": "The block of mass 0.5 kg is released from rest when the spring is stretched a distance d=10 cm. If k = 50 N/m, and the coefficient of kinetic friction between the block and the horizontal surface is equal to 0.25, the speed of the block when it passes through unstretched point is:",
+  "options": [
+   "0.71 m/s",
+   "0.61 m/s",
+   "0.92 m/s",
+   "0.82 m/s"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 8,
+  "n": 69,
+  "page": 72,
+  "stem": "A block of mass 0.25 kg is placed on top of a light vertical spring of force constant 5000 N/m and pushed downward, so that the spring is compressed by 0.12 m. After the block is released from rest it travels upward and then leaves the spring. The maximum height (above the point of release) the block will rise is:",
+  "options": [
+   "10.2 m",
+   "20.4 m",
+   "14.7 m",
+   "30.6 m"
+  ],
+  "ans": 2
+ },
+ {
+  "ch": 8,
+  "n": 70,
+  "page": 73,
+  "stem": "A child of mass m (25 kg) rides on an irregularly curved slide of height h (2.4 m) as shown in the figure. A force of kinetic friction act on the child. The child starts from rest at the top when it reaches to the bottom; his velocity is 4 mis. The mechanical energy lose by the system is:",
+  "options": [
+   "290 J",
+   "535 J",
+   "388 J",
+   "168 J"
+  ],
+  "ans": 2
+ },
+ {
+  "ch": 9,
+  "n": 1,
+  "page": 75,
+  "stem": "A tennis player receives a shot with the ball (0.06 kg) traveling horizontally at 50 m/s and returns the shot with the ball traveling horizontally at 40 m/s in the opposite direction. the impulse delivered to the ball by the racquet is:",
+  "options": [
+   "4.5 N.s",
+   "3.6 N.s",
+   "2.1 N.s",
+   "5.4 N.s"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 9,
+  "n": 2,
+  "page": 75,
+  "stem": "A 0.1 kg ball is thrown straight up into the air with an initial speed of 16 m/s. The momentum of the ball at halfway up to its maximum height is:",
+  "options": [
+   "1.1 kg.m/s",
+   "0.85 kg.m/s",
+   "1.4 kg.m/s",
+   "1.9 kg.m/s"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 9,
+  "n": 3,
+  "page": 75,
+  "stem": "A billiard ball moving at 6 m/s strikes a stationary ball of the same mass. After the collision, the first ball moves at 4.33 m/s, at an angle of 30.0° with respect to the original line of motion. Assuming an elastic collision, the struck ball's velocity after the collision is:",
+  "options": [
+   "2.3 m/s",
+   "1.4 m/s",
+   "3.1 m/s",
+   "4.8 m/s"
+  ],
+  "ans": 2
+ },
+ {
+  "ch": 9,
+  "n": 4,
+  "page": 76,
+  "stem": "Two objects have equal kinetic energies. How do the magnitudes of their momenta compare?",
+  "options": [
+   "P1 < P2",
+   "P1 = P2.",
+   "P1 > P2",
+   "not enough information to tell"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 9,
+  "n": 5,
+  "page": 76,
+  "stem": "Two blocks of masses M and 3M are placed on a horizontal, frictionless surface. A light spring is attached to one of them, and the blocks are pushed together with the spring between them. A cord initially holding the blocks together is burned; after this, the block of mass 3M moves to the right with a speed of 2.00 m/s. The original elastic potential energy in the spring if M = 0.5 kg?",
+  "options": [
+   "20 J",
+   "10 J",
+   "24 J",
+   "12 J"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 9,
+  "n": 6,
+  "page": 76,
+  "stem": "Two bodies A and B have the same kinetic energies and mA = 4 mB . If PA and PB are their momenta magnitudes, which of the following relations is the correct one?",
+  "options": [
+   "PA = 2PB",
+   "PA = 4PB",
+   "PA = PB /2",
+   "PA = PB /4"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 9,
+  "n": 7,
+  "page": 77,
+  "stem": "A 3.00-kg steel ball strikes a wall with a speed of 10.0 m/s at an angle of 60.0° with the surface. It bounces off with the same speed and angle. If the ball is in contact with the wall for 0.3 s, what is the magnitude of average force exerted by the wall on the ball?",
+  "options": [
+   "183 N",
+   "173 N",
+   "163 N",
+   "100 N"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 9,
+  "n": 8,
+  "page": 77,
+  "stem": "An object of mass 3 kg, with an initial velocity of 5i m/s, collides with and sticks to an object of mass 2 kg, with an initial velocity of −3j m/s. The final velocity of the composite object is (in m/s)?",
+  "options": [
+   "3i − 1.2j",
+   "2.1i + 1.2j",
+   "1.2i − 3j",
+   "4.3i − 2.6j"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 9,
+  "n": 9,
+  "page": 77,
+  "stem": "In the figure, a bullet of mass 5 g, moving with a speed of 400 m/s, hits and passes through a 1 kg block. The block, initially at rest on a frictionless horizontal surface, is connected to a spring of force constant 900 N/m. If the block moves 5 cm to the right after impact, the speed at which the bullet emerges from the block:",
+  "options": [
+   "50 m/s",
+   "200 m/s",
+   "150 m/s",
+   "100 m/s"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 9,
+  "n": 10,
+  "page": 78,
+  "stem": "An 8 kg object moving with velocity 4 m/s in the positive x-direction has a one- dimensional collision with a 2 kg object moving 3 m/s in the opposite direction. The final velocity of the 8 kg object is 2 m/s in the positive x-direction. The total kinetic energy of the two-mass system after the collision is:",
+  "options": [
+   "25 J",
+   "41 J",
+   "16 J",
+   "35 J"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 9,
+  "n": 11,
+  "page": 78,
+  "stem": "A car and a large truck traveling at the same speed make a head-on collision and stick together. Which vehicle experiences the larger change in the magnitude of momentum?",
+  "options": [
+   "both vehicles.",
+   "the car",
+   "the truck .",
+   "impossible to determine."
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 9,
+  "n": 12,
+  "page": 78,
+  "stem": "Two boxes are moving away from each other on a horizonal frictionless surface as shown in the Figure. The total kinetic energy and the total momentum of the two boxes are:",
+  "options": [
+   "54 J, 24 kg.m/s",
+   "18 J, 0 kg.m/s",
+   "18 J, 24 kg.m/s",
+   "54 J, 0 kg.m/s"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 9,
+  "n": 13,
+  "page": 79,
+  "stem": "A mass has a momentum of 70 kg.m/s slides on a horizontal frictionless surface. It hits a spring and compresses it till it stops in 3 sec. The magnitude of the spring average force during this time is:",
+  "options": [
+   "210.6 N",
+   "105.1 N",
+   "23.3 N",
+   "17.5 N"
+  ],
+  "ans": 2
+ },
+ {
+  "ch": 9,
+  "n": 14,
+  "page": 79,
+  "stem": "A 10 gram bullet is fired into a stationary block of wood (m2 = 5 kg). The bullet embeds in the block. The speed of the bullet-plus-wood combination immediately after the collision is 0.6 m/s. The original speed of the bullet is:",
+  "options": [
+   "152 m/s",
+   "188 m/s",
+   "256 m/s",
+   "301 m/s"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 9,
+  "n": 15,
+  "page": 79,
+  "stem": "A 1500 kg car traveling east with a speed of 25 m/s collides at an intersection with a 2500 kg van traveling north at a speed of 20 m/s, as shown in the Figure. Find the magnitude of the velocity of the wreckage after the collision, assuming that the vehicles undergo a perfectly inelastic collision:",
+  "options": [
+   "15.6 m/s",
+   "19.2 m/s",
+   "25.3 m/s",
+   "28.1 m/s"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 9,
+  "n": 16,
+  "page": 80,
+  "stem": "If a particle of mass m moves with momentum P, the kinetic energy of the particle (K) is:",
+  "options": [
+   "m /2p 2",
+   "P /m 2",
+   "P/2m",
+   "P /2m 2"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 9,
+  "n": 17,
+  "page": 80,
+  "stem": "The figures show dropping different balls onto different surfaces. In figure (a), a hard steel ball will completely rebound to its original height after striking a hard surface. In figure(b), a basketball will partially rebound after striking a soft surface. In Figure (c), a basketball will not rebound at all. In which of these figures the collision is elastic:",
+  "options": [
+   "Figures (b & c)",
+   "Figure (a)",
+   "Figure (c)",
+   "Figure (b)"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 9,
+  "n": 18,
+  "page": 80,
+  "stem": "A ball of mass m1 = 5 kg, moving to the right at a velocity of 2 m/s on a frictionless table, collides head-on with a stationary ball of mass m2 = 7.5kg. If the collision is perfect inelastic, the final velocity of the two balls after collision is:",
+  "options": [
+   "0.4 m/s",
+   "1.6 m/s",
+   "2.3 m/s",
+   "0.8 m/s"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 9,
+  "n": 19,
+  "page": 81,
+  "stem": "A golf ball strikes a hard, smooth floor at an angle of 30° and rebounds at the same angle (as in the figure). The mass of the ball is 0.047 kg, and its speed is 45 m/s just before and after striking the floor. The magnitude of the impulse applied to the golf ball by the floor is:",
+  "options": [
+   "2.8 N.s",
+   "3.7 N.s",
+   "2.8 N.s",
+   "5.6 N.s"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 9,
+  "n": 20,
+  "page": 81,
+  "stem": "A 0.5 kg sphere moving with a velocity (2 i – 3j) m/s strikes another sphere of mass 1.5 kg moving with a velocity (- i + 2 j) m/s. If the velocity of the 0.5 kg sphere after the collision is (- i + 3j) m/s, the magnitude of the final velocity of 1.5 kg sphere is:",
+  "options": [
+   "1.9 m/s",
+   "2.4 m/s",
+   "1.4 m/s",
+   "0 m/s"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 9,
+  "n": 21,
+  "page": 81,
+  "stem": "A 5 Kg object moving with velocity 7 m/s collides with and sticks to an 8 kg object initially at rest. The magnitude of the velocity of the system after the collision is:",
+  "options": [
+   "1.9 m/s",
+   "2.7 m/s",
+   "1.4 m/s",
+   "1.7 m/s"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 9,
+  "n": 22,
+  "page": 82,
+  "stem": "When two bodies of different masses collide, the impulses they exert on each other are:",
+  "options": [
+   "equal for all collisions",
+   "equal but opposite only for elastic collisions.",
+   "equal but opposite for all collisions.",
+   "equal but opposite only for inelastic collisions."
+  ],
+  "ans": 2
+ },
+ {
+  "ch": 9,
+  "n": 23,
+  "page": 82,
+  "stem": "In a perfectly inelastic one-dimensional collision between two objects, what condition alone is necessary so that all of the original kinetic energy of the system is gone after the collision?",
+  "options": [
+   "The objects must have momenta with the same magnitude but opposite directions.",
+   "The objects must have the same mass.",
+   "The objects must have the same velocity.",
+   "None"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 9,
+  "n": 24,
+  "page": 82,
+  "stem": "An 8 kg object moving with velocity 4 m/s in the positive x direction has a one dimensional collision with a 2 kg object moving 3 m/s in the opposite direction. The final velocity of the 8 kg object is 2 m/s in the positive x direction. The total kinetic energy of the two-mass system after the collision is:",
+  "options": [
+   "35 J",
+   "25 J",
+   "29 J",
+   "41 J"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 9,
+  "n": 25,
+  "page": 83,
+  "stem": "A 7 Kg object moving with velocity 3 m/s collides with and sticks to an 8 kg object initially at rest. The magnitude of the velocity of the system after the collision is:",
+  "options": [
+   "1.9 m/s",
+   "2.4 m/s",
+   "1.4 m/s",
+   "1.7 m/s"
+  ],
+  "ans": 2
+ },
+ {
+  "ch": 9,
+  "n": 26,
+  "page": 83,
+  "stem": "A 0.5 kg rocket splits into two pieces of equal masses at an instant when it is traveling straight up at 10 m/s. If one half shoots off horizontally to the left at 20 m/s, what is the velocity of the other half immediately after the splitting?",
+  "options": [
+   "(10i - 20j) m/s",
+   "(-20i - 20j) m/s",
+   "(- 20i + 20j) m/s",
+   "(20i + 20j) m/s"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 9,
+  "n": 27,
+  "page": 83,
+  "stem": "A billiard ball moving at 5m/s strikes a stationary ball of the same mass. after the collision, the first ball moves, at 4.33 m/s, at an angle of 30° with respect to the original line of motion. Assuming an elastic glancing collision (and neglect friction), the struck ball s velocity (v ) after the collision is: 2f",
+  "options": [
+   "4.5 m/s",
+   "2.5 m/s",
+   "1.4 m/s",
+   "1.7 m/s"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 9,
+  "n": 28,
+  "page": 84,
+  "stem": "A box (m1= 3.2 kg) slides on a horizontal frictionless table and collides with an another box (m2= 2 kg) initially at rest on the edge of the table, at height h= 0.4 m. The speed of the box m1 is 3 m/s just before the collision. If the two boxes stick together, what is their kinetic energy just before they strike the floor?",
+  "options": [
+   "20 J",
+   "36 J",
+   "42 J",
+   "29 J"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 9,
+  "n": 29,
+  "page": 84,
+  "stem": "A table-tennis ball is thrown at a stationary bowling ball .The table- tennis ball makes a one dimensional elastic collision and bounces back (all ss) along the same line. After the collision the table-tennis ball (compared to the bowling ball) has",
+  "options": [
+   "a larger magnitude of momentum and more kinetic energy.",
+   "a smaller magnitude of momentum and more kinetic energy.",
+   "a larger magnitude of momentum and less kinetic energy.",
+   "None"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 9,
+  "n": 30,
+  "page": 84,
+  "stem": "A 10 g bullet is fired into a stationary block of wood (m = 5 kg). The relative motion of the bullet stops inside the block. The speed of the bullet-plus-wood combination immediately after the collision is 0.6 m/s. the original speed of the bullet is:",
+  "options": [
+   "301 m/s",
+   "2.5 m/s",
+   "233 m/s",
+   "1.7 m/s"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 9,
+  "n": 31,
+  "page": 85,
+  "stem": "A 4 kg mass moving east with a velocity of 4 m/s, when it explodes into two equal 2 kg masses. After the explosion one of the masses has a velocity of 3 m/s at a angle of 60° north of east. The magnitude of the velocity of the other mass after the explosion is:",
+  "options": [
+   "7.9 m/s",
+   "8.9 m/s",
+   "5.9 m/s",
+   "7.0 m/s"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 9,
+  "n": 32,
+  "page": 85,
+  "stem": "A 3 kg ball with an initial velocity of (4i + 3j) m/s collides with a wall and rebounds with a velocity of (-4i +3j) m/s. The impulse exerted on the ball by the wall is:",
+  "options": [
+   "+24i Ns",
+   "-24i N s",
+   "+18j Ns",
+   "-18j Ns"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 9,
+  "n": 33,
+  "page": 85,
+  "stem": "Two objects have equal kinetic energies. How do the magnitudes of their momenta compare?",
+  "options": [
+   "Not enough informations",
+   "P1=P2.",
+   "P1>P2",
+   "P1:SP2"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 9,
+  "n": 35,
+  "page": 86,
+  "stem": "A tennis player receives a shot with the ball (0.04 kg) traveling horizontally at 50 m/s and returns the shot with the ball traveling horizontally at 40 mis in the opposite direction. the impulse delivered to the ball by the racquet is:",
+  "options": [
+   "4.5 N.s",
+   "3.6 N.s",
+   "+18j Ns",
+   "-18j Ns"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 9,
+  "n": 36,
+  "page": 86,
+  "stem": "The final momentum of a system is the same as the initial momentum, if there are no",
+  "options": [
+   "inelastic collisions between particles of the system",
+   "net external forces acting on particles of the system",
+   "internal forces acting between particles within the system",
+   "elastic collisions between particles within the system F - 36 - S"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 9,
+  "n": 38,
+  "page": 87,
+  "stem": "A 2 kg object moving with a speed of 8 m/s collides perpendicularly with a wall and returns with a speed of 6 m/s in the opposite direction. If the object is in contact with the wall for 2 x 10 s, the magnitude of the average force on the object by the wall is: -3",
+  "options": [
+   "14 KN",
+   "7 kN",
+   "12 kN",
+   "10 KN"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 9,
+  "n": 39,
+  "page": 87,
+  "stem": "A 20 g bullet is fired into a stationary block of wood (m=5 kg). The bullet stops inside the block. The speed of the bullet-plus-wood combination immediately after the collision is 0.6 m/s. The original speed of the bullet is:",
+  "options": [
+   "301 m/s",
+   "240 m/s",
+   "151 m/s",
+   "203 m/s F - 36 - S"
+  ],
+  "ans": 2
+ },
+ {
+  "ch": 9,
+  "n": 43,
+  "page": 89,
+  "stem": "A 1.2-kg object moving with a speed of 8.0 m/s collides perpendicularly with a wall and emerges with a speed of 8.0 m/s in the opposite direction. If the object is in contact with the wall for 2.0 ms, what is the magnitude of the average force on the object by the wall?",
+  "options": [
+   "6.8 kN",
+   "8.4 kN",
+   "9.6 kN",
+   "10.8 kN"
+  ],
+  "ans": 2
+ },
+ {
+  "ch": 9,
+  "n": 44,
+  "page": 89,
+  "stem": "A 3.0-kg object moving in the positive x direction has a one-dimensional elastic collision with another object (having the same mass as the first one) initially at rest. After the collision the second object has a velocity of 6.0 m/s in the positive x direction. What was the initial speed of the first 3.0 kg object?",
+  "options": [
+   "4.5 m/s",
+   "7.0 m/s",
+   "6.0 m/s",
+   "8.0 m/s"
+  ],
+  "ans": 2
+ },
+ {
+  "ch": 9,
+  "n": 45,
+  "page": 89,
+  "stem": "Considering a collision of two isolated bodies; which one of the following statements is wrong:",
+  "options": [
+   "The total momentum in an elastic collision is conserved",
+   "The total momentum in an inelastic collision is not conserved",
+   "The total kinetic energy in an elastic collision is conserved",
+   "None F - 36 - 1"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 9,
+  "n": 46,
+  "page": 90,
+  "stem": "Two moving cars have the same mass of 1000 kg. On using the same system of Cartesian coordinates for the two cars, one car is seen travelling at a speed of (30i + 80j) km/hr and the other is travelling at (50i-20 j) km/hr. The two cars collide and stick together. What is magnitude of the resultant speed of the joined mass?",
+  "options": [
+   "50 km/hr",
+   "45 km/hr",
+   "68 km/hr",
+   "90 km/hr"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 9,
+  "n": 47,
+  "page": 90,
+  "stem": "A cord of 1 m length suspends vertically a wooden block of mass 999 g. A 1 g bullet travelling horizontally hits the block. If the bullet stays inside the block and the cord moves up, making a maximum angle of 60° to the vertical what was the speed ofthe bullet.",
+  "options": [
+   "3130 m/s",
+   "254 m/s",
+   "6.0 m/s",
+   "557/s"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 10,
+  "n": 1,
+  "page": 92,
+  "stem": "A rotating wheel requires 3 s to rotate through 37 revolutions. Its angular speed at the end of the 3 s interval is 98 rad/s. The angular acceleration of the wheel is:",
+  "options": [
+   "11.7 rad/s2",
+   "4.8 rad/s2",
+   "16.5 rad/s2",
+   "13.7 rad/s2"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 10,
+  "n": 2,
+  "page": 92,
+  "stem": "A uniform rod of length L= 1 m and mass M, is attached at one end to a frictionless pivot and is free to rotate about the pivot in the vertical plan (as shown in the figure). The rod is released from rest in the horizontal position, the initial angular acceleration of the rod is: (take I = 1 3 ML ) 2",
+  "options": [
+   "3.8 rad/s2",
+   "14.7 rad/s2",
+   "9.8 rad/s2",
+   "7.4 rad/s2"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 10,
+  "n": 6,
+  "page": 93,
+  "stem": "car accelerates uniformly from rest and reaches a speed of 22 m/s in 9 s. If the diameter of tire is 58 cm, find the number of revolutions the tire makes during this motion, assuming no slipping occurs:",
+  "options": [
+   "11.5",
+   "0.29",
+   "99",
+   "54.3"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 10,
+  "n": 7,
+  "page": 94,
+  "stem": "If a torque of 500 N.m is needed to turn a nut using a 0.5 m long wrench. The minimum force required is:",
+  "options": [
+   "500 N",
+   "750 N",
+   "250 N",
+   "1000 N"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 10,
+  "n": 8,
+  "page": 94,
+  "stem": "A uniform rod of mass M = 1.5 kg and length L = 1 m lying on a frictionless horizontal plane is free to pivot about a vertical axis through one end. If the moment of inertia of the rod, is I = 1/3 ML and the force F = 5 N acting perpendicular to the rod in the upward direction. The resulting angular acceleration about the pivot point in rad/s is: 2 2",
+  "options": [
+   "5",
+   "15",
+   "10",
+   "20"
+  ],
+  "ans": 2
+ },
+ {
+  "ch": 10,
+  "n": 9,
+  "page": 94,
+  "stem": "Four particles ( as shown in the Figure) are connected by rigid rods of negligible mass. The origin is at the center of the rectangle. If the system rotates in the xy plane about the z axis with an angular speed of 6 rad/s, the moment of inertia (I) of the system about the z axis is:",
+  "options": [
+   "39 kg.m2",
+   "78 kg.m2",
+   "120 kg.m2",
+   "143 kg.m2"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 10,
+  "n": 10,
+  "page": 95,
+  "stem": "A rigid object is rotating in a counterclockwise sense around a fixed axis. Each of the following pairs of quantities represents an initial angular position and a final angular position of the rigid object. Which of the sets can only occur if the rigid object rotates through more than 90°?",
+  "options": [
+   "3 rad, 3.4 rad",
+   "2.4 rad, 4.5 rad",
+   "1 rad, 1 rad",
+   "1 rad, 2 rad"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 10,
+  "n": 11,
+  "page": 95,
+  "stem": "electric motor rotating a grinding wheel at 100 rev/min is switched off. With a constant negative angular acceleration of magnitude 2 rad/s , through how many radians does it turn while it is slowing down? 2",
+  "options": [
+   "74.2 rad",
+   "27.4 rad",
+   "25.6 rad",
+   "34.8 rad"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 10,
+  "n": 12,
+  "page": 95,
+  "stem": "An applied force produces a total torque of 36 N.m on a wheel rotating about a fixed axis. The applied force acts for 6 sec. During this time the angular speed of the wheel increases from zero to 10 rad/s. The moment of inertia (I) of the wheel is:",
+  "options": [
+   "21.6 kg.m2",
+   "35.4 kg.m2",
+   "48.2 kg.m2",
+   "62.3 kg.m2"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 10,
+  "n": 13,
+  "page": 96,
+  "stem": "A 15 kg object and a 10 kg object are suspended, joined by a cord that passes over a pulley with a radius of 10 cm and a mass of 3 kg (as in the Figure). The cord has a negligible mass and does not slip on the pulley. The pulley rotates on its axis without friction. The objects start from rest 3 m apart. Treat the pulley as a uniform disk (take the moment of inertia I = MR ), and determine the speeds of the two objects as they pass each other 2",
+  "options": [
+   "2.36 m/s",
+   "1.45 m/s",
+   "5.33 m/s",
+   "8.11 m/s"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 10,
+  "n": 14,
+  "page": 96,
+  "stem": "A boy and his cat sit on a seesaw The cat has a mass of 2 kg and sits 2 m from the center of rotation. If the boy has a mass of 15 kg, where should he sit so that the seesaw will balance?",
+  "options": [
+   "0.27 m",
+   "0.44 m",
+   "0.17 m",
+   "0.64 m"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 10,
+  "n": 15,
+  "page": 96,
+  "stem": "A cable is wrapped around a solid cylinder of mass 50 kg and radius 0.06 m. We pull the free end of the cable with a constant 9N force as it turns the cylinder without friction. The cylinder is initially at rest. If the moment of inertia is MR , its angular acceleration is: 2",
+  "options": [
+   "9 rad/s2",
+   "5 rad/s2",
+   "6 rad/s2",
+   "8 rad/s2 F - 40 - 2 F - 40 - 2 F - 45 - 1"
+  ],
+  "ans": 2
+ },
+ {
+  "ch": 10,
+  "n": 16,
+  "page": 97,
+  "stem": "Amr and Omar are riding on a merry-go-round , Amr rides on a horse at the outer rim of the circular platform, twice as far from the center of the circular platform as Omar, who rides on an inner horse. When the merry-go-round is rotating at a constant angular speed, Amr s angular speed is:",
+  "options": [
+   "twice Omar s",
+   "the same as Omar",
+   "half as Omar s",
+   "triple Omar s"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 10,
+  "n": 17,
+  "page": 97,
+  "stem": "A rotating wheel requires 3 s to rotate through 35 revolutions. Its angular speed at the end of the 3 s interval is 98 rad/s. The constant angular acceleration of the wheel is:",
+  "options": [
+   "16.45 rad/s2",
+   "13.21 rad/s 2",
+   "8.11 rad/s 2",
+   "23.5 rad/s2"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 10,
+  "n": 18,
+  "page": 97,
+  "stem": "A model airplane with mass 0.75 kg is tethered by a wire so that it flies in a circle 40 m in radius. The airplane engine provides a net thrust of 0.80 N perpendicular to the tethering wire. The angular acceleration of the airplane when it is in level flight is:",
+  "options": [
+   "0.12 rad/s2",
+   "0.81 rad/s2",
+   "0.037 rad/s2",
+   "0.027 rad/s2"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 10,
+  "n": 19,
+  "page": 98,
+  "stem": "An 80 N force acts at the end of a 12 cm wrench (see the figure). The torque is:",
+  "options": [
+   "1.36 N.m",
+   "11.24 N.m",
+   "8.31 N.m",
+   "4.23 N.m"
+  ],
+  "ans": 2
+ },
+ {
+  "ch": 10,
+  "n": 20,
+  "page": 98,
+  "stem": "Four particles are connected by rigid rods of negligible mass. The origin is at the center of the rectangle. If the system rotates in the xy plane about the z axis with an angular speed of 6 rad/s, The rotational kinetic energy of the system is:",
+  "options": [
+   "3.7 kJ",
+   "1.62 kJ",
+   "1.32 kJ",
+   "2.57 kJ"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 10,
+  "n": 21,
+  "page": 98,
+  "stem": "A rotating wheel requires 3 s to rotate through 37 revolutions. Its angular speed at the end of the 3 s interval is 95 rad/s. The angular acceleration of the wheel is:",
+  "options": [
+   "11.67 rad/s2",
+   "16.21 rad/s2",
+   "8.11 rad/s2",
+   "13.36 rad/s2"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 10,
+  "n": 22,
+  "page": 99,
+  "stem": "The body in Fig. is pivoted at O, and two forces act on it. If r1=1.3 m, r2 = 2.15 m, F1 = 4.2 N, F2 = 4.9 N, angle 1 = 75°, and angle 2 = 60°, what is the net torque about the pivot?",
+  "options": [
+   "-3.85 N.m",
+   "-4.5 N.m",
+   "3.66 N.m",
+   "-2.5 N.m"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 10,
+  "n": 23,
+  "page": 99,
+  "stem": "According to Newton's second law, the angular acceleration experienced by an object is directly proportional to",
+  "options": [
+   "the object's size",
+   "its moment of inertia",
+   "the net applied torque",
+   "the object mass"
+  ],
+  "ans": 2
+ },
+ {
+  "ch": 10,
+  "n": 24,
+  "page": 99,
+  "stem": "If a 3000 J work is done in accelerating a fan of radius 1.5 m from rest to a linear velocity of 300 m/s. The moment of inertia of the fan is:",
+  "options": [
+   "1.3 kg.m2",
+   "3.2 kg.m2",
+   "1.5 kg.m2",
+   "0.15 kg.m2"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 10,
+  "n": 25,
+  "page": 100,
+  "stem": "A wheel starts from rest and rotates with constant angular acceleration to reach an angular speed of 12 rad/s in 3 s. The angle in radians through which it rotates in this time is:",
+  "options": [
+   "20 rad",
+   "18 rad",
+   "12 rad",
+   "24 rad"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 10,
+  "n": 26,
+  "page": 100,
+  "stem": "The rigid body shown is rotated about an axis perpendicular to the paper and through the point P. If M = 0.40 kg, a = 30 cm, and b = 50 cm, the work required to take the body from rest to an angular speed of 5 rad/s is: (Neglect the mass of the connecting rods and treat the masses as particles)",
+  "options": [
+   "2.9 J",
+   "2.6 J",
+   "3.1 J",
+   "3.4 J"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 10,
+  "n": 27,
+  "page": 100,
+  "stem": "A uniform rod of mass M= 1.2 kg and length L = 0.8 m, lying on a frictionless horizontal plane, is free to pivot about a vertical axis through one end, as shown. If a force (F=5 N, angle= 40°) acts as shown in the figure, the resulting angular Pivot acceleration about the pivot point is :",
+  "options": [
+   "10 rad/s2",
+   "12 rad/s2",
+   "14 rad/s2",
+   "16 rad/s2"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 10,
+  "n": 28,
+  "page": 101,
+  "stem": "A wheel rotates about a fixed axis with an initial angular velocity of 20 rad/s. During a 5 s interval the angular velocity decreases to 10 rad/s. Assume that the angular acceleration is constant during the 5 s interval. The radians that the wheel turn through during the 5 s interval is:",
+  "options": [
+   "65 rad",
+   "18 rad",
+   "12 rad",
+   "75 rad"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 10,
+  "n": 29,
+  "page": 101,
+  "stem": "A rotating wheel requires 3 s to rotate through 37 revolutions. Its angular speed at the end of the 3 s interval is 95 rad/s. The angular acceleration of the wheel is:",
+  "options": [
+   "11.7rad/s2",
+   "4.8rad/s2",
+   "16.5rad/s2",
+   "13.7rad/s2"
+  ],
+  "ans": 0
+ },
+ {
+  "ch": 10,
+  "n": 30,
+  "page": 101,
+  "stem": "A uniform rod of length L= 2 m and mass M, is attached at one end to a frictionless pivot and is free to rotate about the pivot in the vertical plan (as shown in the figure). The rod is released from rest in the horizontal position, the initial angular acceleration of the rod Pivot is: (take I = ML ) 2",
+  "options": [
+   "3.8 rad/s2",
+   "12 rad/s2",
+   "9.8 rad/s2",
+   "7.4 rad/s2"
+  ],
+  "ans": 3
+ },
+ {
+  "ch": 10,
+  "n": 31,
+  "page": 102,
+  "stem": "A boy and his cat sit on a seesaw. The cat has a mass of 2 kg and sits 2 m from the center of rotation. If the boy has a mass of 9 kg, where should he sit so that the seesaw will balance?",
+  "options": [
+   "0.36 m",
+   "0.44 m",
+   "0.64 m",
+   "0.55 m"
+  ],
+  "ans": 1
+ },
+ {
+  "ch": 10,
+  "n": 34,
+  "page": 103,
+  "stem": "A seesaw supports two people who weigh 400 N and 500 N. The fulcrum ( ) is under the center of the board. The heavier person is 1.50 m from the center. Where does the smaller person sit so the seesaw is balanced?",
+  "options": [
+   "1.73 m",
+   "1.25 m",
+   "1.88 m",
+   "2.14 m"
+  ],
+  "ans": 2
+ },
+ {
+  "ch": 10,
+  "n": 38,
+  "page": 104,
+  "stem": "The following particles are fastened together and to a rotation axis. Consider m = 1.2 kg and d = 40 cm What is the moment of inertia of the system about O (in kg*m )? 2",
+  "options": [
+   "1.69",
+   "3.58",
+   "2.69",
+   "4.0"
+  ],
+  "ans": 2
+ }
+]

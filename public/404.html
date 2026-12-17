@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <title>مَدار | فيز 103</title>
+    <script>
+      // Redirect direct deep links on GitHub Pages (e.g. /repo/lesson/ch4-projectile) to HashRouter (#/lesson/ch4-projectile)
+      (function () {
+        var l = window.location;
+        var parts = l.pathname.split('/').filter(Boolean);
+        // First segment on github.io project pages is the repo name
+        var repoBase = l.hostname.endsWith('github.io') && parts.length > 0 ? '/' + parts[0] + '/' : '/';
+        var subPath = l.pathname.startsWith(repoBase) ? l.pathname.slice(repoBase.length) : '';
+        if (subPath) {
+          l.replace(l.origin + repoBase + '#/' + subPath + l.search);
+        } else {
+          l.replace(l.origin + repoBase);
+        }
+      })();
+    </script>
+  </head>
+  <body></body>
+</html>
